@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #10. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #10 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar senja, menara pancar riak gelombang
+YUSUF (misteri): Apa Jadi Kalau Gelombang Radio Hilang dari Dunia?
+# scene senyap | Riak padam dari tengah bandar, ikon wireless jadi kelabu
+YUSUF (berat): Bayangkan semua benda yang wireless dalam dunia ni... tiba-tiba, semua jadi senyap.
+# scene phone | Phone besar atas meja, bar signal jatuh
+YUSUF (risau): Phone korang terus takde signal. Takde call, takde mesej, takde data.
+# scene rumah | Ruang tamu, router menyala, Wi-Fi putus
+YUSUF (pelik): Dekat rumah, router Wi-Fi masih menyala, tapi takde satu phone pun yang boleh connect.
+# scene parking | Parking, kunci kereta tak respon
+YUSUF (terkejut): Kat parking, tekan kunci kereta banyak kali pun, kereta langsung tak respon.
+# scene langit | Kapal terbang dan menara kawalan terputus
+YUSUF (tegang): Dekat langit, juruterbang dah tak boleh bercakap dengan menara kawalan.
+# scene ambulans | Jalan malam, ambulans, walkie-talkie diam
+YUSUF (seram): Ambulans dan bomba pun susah nak dihubungi, sebab walkie-talkie dorang... semua diam.
+# scene soalan | Bandar malam dari atas, tanda soal
+YUSUF (suspen): Tapi kalau benda ni penting sangat, kenapa kita tak pernah nampak pun gelombang tu?
+# scene antena | Dua antena, riak bawa mesej
+YUSUF (kagum): Sebab gelombang radio ni sebenarnya cahaya yang mata kita tak boleh nak nampak. Ia terbang laju gila, dia bawa mesej dari satu antena ke antena lain.
+# scene lorong | Empat lorong gelombang, saiz berbeza
+YUSUF (jelas): Wi-Fi, Bluetooth, signal phone, GPS... semuanya guna gelombang yang sama, cuma lalu lorong yang berbeza.
+# scene kabel | Kabel bawah laut, lompatan terakhir hilang
+YUSUF (twist): Yang peliknya, internet tak mati sepenuhnya. Kabel bawah laut masih jalan, cuma lompatan terakhir ke phone korang je yang hilang.
+# scene akhir | Bandar menyala semula, Yusuf CTA
+YUSUF (ceria): Kalau semua wireless hilang sehari, benda apa korang paling takut? Komen bawah!

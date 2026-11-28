@@ -1,0 +1,1101 @@
+{
+ "total": 75.18,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Gelombang Radio Hilang dari Dunia?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.239,
+   "speech_start": 0.2,
+   "speech_end": 3.292,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.447
+    },
+    {
+     "text": "Jadi",
+     "start": 0.447,
+     "end": 0.756
+    },
+    {
+     "text": "Kalau",
+     "start": 0.756,
+     "end": 1.127
+    },
+    {
+     "text": "Gelombang",
+     "start": 1.127,
+     "end": 1.746
+    },
+    {
+     "text": "Radio",
+     "start": 1.746,
+     "end": 2.117
+    },
+    {
+     "text": "Hilang",
+     "start": 2.117,
+     "end": 2.55
+    },
+    {
+     "text": "dari",
+     "start": 2.55,
+     "end": 2.859
+    },
+    {
+     "text": "Dunia?",
+     "start": 2.859,
+     "end": 3.292
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "senyap",
+   "text": "Bayangkan semua benda yang wireless dalam dunia ni... tiba-tiba, semua jadi senyap.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.692,
+   "file_dur": 5.878,
+   "speech_start": 3.692,
+   "speech_end": 9.29,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 3.692,
+     "end": 4.246
+    },
+    {
+     "text": "semua",
+     "start": 4.246,
+     "end": 4.852
+    },
+    {
+     "text": "benda",
+     "start": 4.852,
+     "end": 5.184
+    },
+    {
+     "text": "yang",
+     "start": 5.184,
+     "end": 5.461
+    },
+    {
+     "text": "wireless",
+     "start": 5.461,
+     "end": 5.959
+    },
+    {
+     "text": "dalam",
+     "start": 5.959,
+     "end": 6.291
+    },
+    {
+     "text": "dunia",
+     "start": 6.291,
+     "end": 6.623
+    },
+    {
+     "text": "ni...",
+     "start": 6.623,
+     "end": 7.298
+    },
+    {
+     "text": "tiba-tiba,",
+     "start": 7.298,
+     "end": 7.907
+    },
+    {
+     "text": "semua",
+     "start": 7.907,
+     "end": 8.57
+    },
+    {
+     "text": "jadi",
+     "start": 8.57,
+     "end": 8.847
+    },
+    {
+     "text": "senyap.",
+     "start": 8.847,
+     "end": 9.29
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Phone korang terus takde signal. Takde call, takde mesej, takde data.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 9.64,
+   "file_dur": 5.146,
+   "speech_start": 9.64,
+   "speech_end": 14.617,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Phone",
+     "start": 9.64,
+     "end": 9.991
+    },
+    {
+     "text": "korang",
+     "start": 9.991,
+     "end": 10.55
+    },
+    {
+     "text": "terus",
+     "start": 10.55,
+     "end": 10.901
+    },
+    {
+     "text": "takde",
+     "start": 10.901,
+     "end": 11.251
+    },
+    {
+     "text": "signal.",
+     "start": 11.251,
+     "end": 12.111
+    },
+    {
+     "text": "Takde",
+     "start": 12.111,
+     "end": 12.582
+    },
+    {
+     "text": "call,",
+     "start": 12.582,
+     "end": 12.933
+    },
+    {
+     "text": "takde",
+     "start": 12.933,
+     "end": 13.283
+    },
+    {
+     "text": "mesej,",
+     "start": 13.283,
+     "end": 13.916
+    },
+    {
+     "text": "takde",
+     "start": 13.916,
+     "end": 14.266
+    },
+    {
+     "text": "data.",
+     "start": 14.266,
+     "end": 14.617
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "rumah",
+   "text": "Dekat rumah, router Wi-Fi masih menyala, tapi takde satu phone pun yang boleh connect.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 14.967,
+   "file_dur": 5.251,
+   "speech_start": 14.967,
+   "speech_end": 20.091,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 14.967,
+     "end": 15.347
+    },
+    {
+     "text": "rumah,",
+     "start": 15.347,
+     "end": 15.79
+    },
+    {
+     "text": "router",
+     "start": 16.019,
+     "end": 16.423
+    },
+    {
+     "text": "Wi-Fi",
+     "start": 16.423,
+     "end": 16.769
+    },
+    {
+     "text": "masih",
+     "start": 16.769,
+     "end": 17.116
+    },
+    {
+     "text": "menyala,",
+     "start": 17.116,
+     "end": 17.635
+    },
+    {
+     "text": "tapi",
+     "start": 17.96,
+     "end": 18.192
+    },
+    {
+     "text": "takde",
+     "start": 18.192,
+     "end": 18.47
+    },
+    {
+     "text": "satu",
+     "start": 18.47,
+     "end": 18.701
+    },
+    {
+     "text": "phone",
+     "start": 18.701,
+     "end": 18.979
+    },
+    {
+     "text": "pun",
+     "start": 18.979,
+     "end": 19.165
+    },
+    {
+     "text": "yang",
+     "start": 19.165,
+     "end": 19.396
+    },
+    {
+     "text": "boleh",
+     "start": 19.396,
+     "end": 19.674
+    },
+    {
+     "text": "connect.",
+     "start": 19.674,
+     "end": 20.091
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "parking",
+   "text": "Kat parking, tekan kunci kereta banyak kali pun, kereta langsung tak respon.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 20.441,
+   "file_dur": 4.989,
+   "speech_start": 20.441,
+   "speech_end": 25.248,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kat",
+     "start": 20.441,
+     "end": 20.701
+    },
+    {
+     "text": "parking,",
+     "start": 20.701,
+     "end": 21.285
+    },
+    {
+     "text": "tekan",
+     "start": 21.529,
+     "end": 21.86
+    },
+    {
+     "text": "kunci",
+     "start": 21.86,
+     "end": 22.191
+    },
+    {
+     "text": "kereta",
+     "start": 22.191,
+     "end": 22.576
+    },
+    {
+     "text": "banyak",
+     "start": 22.576,
+     "end": 22.962
+    },
+    {
+     "text": "kali",
+     "start": 22.962,
+     "end": 23.238
+    },
+    {
+     "text": "pun,",
+     "start": 23.238,
+     "end": 23.513
+    },
+    {
+     "text": "kereta",
+     "start": 23.729,
+     "end": 24.109
+    },
+    {
+     "text": "langsung",
+     "start": 24.109,
+     "end": 24.597
+    },
+    {
+     "text": "tak",
+     "start": 24.597,
+     "end": 24.814
+    },
+    {
+     "text": "respon.",
+     "start": 24.814,
+     "end": 25.248
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "langit",
+   "text": "Dekat langit, juruterbang dah tak boleh bercakap dengan menara kawalan.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 25.598,
+   "file_dur": 4.206,
+   "speech_start": 25.598,
+   "speech_end": 29.661,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 25.598,
+     "end": 25.897
+    },
+    {
+     "text": "langit,",
+     "start": 25.897,
+     "end": 26.295
+    },
+    {
+     "text": "juruterbang",
+     "start": 26.295,
+     "end": 27.25
+    },
+    {
+     "text": "dah",
+     "start": 27.25,
+     "end": 27.449
+    },
+    {
+     "text": "tak",
+     "start": 27.449,
+     "end": 27.648
+    },
+    {
+     "text": "boleh",
+     "start": 27.648,
+     "end": 27.946
+    },
+    {
+     "text": "bercakap",
+     "start": 27.946,
+     "end": 28.517
+    },
+    {
+     "text": "dengan",
+     "start": 28.517,
+     "end": 28.865
+    },
+    {
+     "text": "menara",
+     "start": 28.865,
+     "end": 29.214
+    },
+    {
+     "text": "kawalan.",
+     "start": 29.214,
+     "end": 29.661
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "ambulans",
+   "text": "Ambulans dan bomba pun susah nak dihubungi, sebab walkie-talkie dorang... semua diam.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 30.011,
+   "file_dur": 6.113,
+   "speech_start": 30.011,
+   "speech_end": 35.942,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Ambulans",
+     "start": 30.011,
+     "end": 30.583
+    },
+    {
+     "text": "dan",
+     "start": 30.583,
+     "end": 30.837
+    },
+    {
+     "text": "bomba",
+     "start": 30.837,
+     "end": 31.219
+    },
+    {
+     "text": "pun",
+     "start": 31.219,
+     "end": 31.473
+    },
+    {
+     "text": "susah",
+     "start": 31.473,
+     "end": 31.855
+    },
+    {
+     "text": "nak",
+     "start": 31.855,
+     "end": 32.109
+    },
+    {
+     "text": "dihubungi,",
+     "start": 32.109,
+     "end": 32.808
+    },
+    {
+     "text": "sebab",
+     "start": 33.197,
+     "end": 33.512
+    },
+    {
+     "text": "walkie-talkie",
+     "start": 33.512,
+     "end": 34.247
+    },
+    {
+     "text": "dorang...",
+     "start": 34.247,
+     "end": 34.772
+    },
+    {
+     "text": "semua",
+     "start": 35.07,
+     "end": 35.506
+    },
+    {
+     "text": "diam.",
+     "start": 35.506,
+     "end": 35.942
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kalau benda ni penting sangat, kenapa kita tak pernah nampak pun gelombang tu?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 36.392,
+   "file_dur": 4.989,
+   "speech_start": 36.392,
+   "speech_end": 41.233,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 36.392,
+     "end": 36.636
+    },
+    {
+     "text": "kalau",
+     "start": 36.636,
+     "end": 36.929
+    },
+    {
+     "text": "benda",
+     "start": 36.929,
+     "end": 37.42
+    },
+    {
+     "text": "ni",
+     "start": 37.42,
+     "end": 37.567
+    },
+    {
+     "text": "penting",
+     "start": 37.567,
+     "end": 38.136
+    },
+    {
+     "text": "sangat,",
+     "start": 38.136,
+     "end": 38.526
+    },
+    {
+     "text": "kenapa",
+     "start": 38.526,
+     "end": 39.23
+    },
+    {
+     "text": "kita",
+     "start": 39.23,
+     "end": 39.474
+    },
+    {
+     "text": "tak",
+     "start": 39.474,
+     "end": 39.669
+    },
+    {
+     "text": "pernah",
+     "start": 39.669,
+     "end": 40.011
+    },
+    {
+     "text": "nampak",
+     "start": 40.011,
+     "end": 40.353
+    },
+    {
+     "text": "pun",
+     "start": 40.353,
+     "end": 40.549
+    },
+    {
+     "text": "gelombang",
+     "start": 40.549,
+     "end": 41.037
+    },
+    {
+     "text": "tu?",
+     "start": 41.037,
+     "end": 41.233
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "antena",
+   "text": "Sebab gelombang radio ni sebenarnya cahaya yang mata kita tak boleh nak nampak. Ia terbang laju gila, dia bawa mesej dari satu antena ke antena lain.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 41.683,
+   "file_dur": 10.109,
+   "speech_start": 41.683,
+   "speech_end": 51.667,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sebab",
+     "start": 41.683,
+     "end": 42.047
+    },
+    {
+     "text": "gelombang",
+     "start": 42.047,
+     "end": 42.655
+    },
+    {
+     "text": "radio",
+     "start": 42.655,
+     "end": 43.019
+    },
+    {
+     "text": "ni",
+     "start": 43.019,
+     "end": 43.201
+    },
+    {
+     "text": "sebenarnya",
+     "start": 43.201,
+     "end": 43.869
+    },
+    {
+     "text": "cahaya",
+     "start": 43.869,
+     "end": 44.295
+    },
+    {
+     "text": "yang",
+     "start": 44.295,
+     "end": 44.598
+    },
+    {
+     "text": "mata",
+     "start": 44.598,
+     "end": 44.902
+    },
+    {
+     "text": "kita",
+     "start": 44.902,
+     "end": 45.206
+    },
+    {
+     "text": "tak",
+     "start": 45.206,
+     "end": 45.449
+    },
+    {
+     "text": "boleh",
+     "start": 45.449,
+     "end": 45.813
+    },
+    {
+     "text": "nak",
+     "start": 45.813,
+     "end": 46.056
+    },
+    {
+     "text": "nampak.",
+     "start": 46.056,
+     "end": 47.023
+    },
+    {
+     "text": "Ia",
+     "start": 47.023,
+     "end": 47.205
+    },
+    {
+     "text": "terbang",
+     "start": 47.205,
+     "end": 47.691
+    },
+    {
+     "text": "laju",
+     "start": 47.691,
+     "end": 47.995
+    },
+    {
+     "text": "gila,",
+     "start": 47.995,
+     "end": 48.627
+    },
+    {
+     "text": "dia",
+     "start": 48.627,
+     "end": 48.87
+    },
+    {
+     "text": "bawa",
+     "start": 48.87,
+     "end": 49.174
+    },
+    {
+     "text": "mesej",
+     "start": 49.174,
+     "end": 49.538
+    },
+    {
+     "text": "dari",
+     "start": 49.538,
+     "end": 49.842
+    },
+    {
+     "text": "satu",
+     "start": 49.842,
+     "end": 50.146
+    },
+    {
+     "text": "antena",
+     "start": 50.146,
+     "end": 50.571
+    },
+    {
+     "text": "ke",
+     "start": 50.571,
+     "end": 50.877
+    },
+    {
+     "text": "antena",
+     "start": 50.877,
+     "end": 51.302
+    },
+    {
+     "text": "lain.",
+     "start": 51.302,
+     "end": 51.667
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "lorong",
+   "text": "Wi-Fi, Bluetooth, signal phone, GPS... semuanya guna gelombang yang sama, cuma lalu lorong yang berbeza.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 52.017,
+   "file_dur": 8.046,
+   "speech_start": 52.017,
+   "speech_end": 59.857,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Wi-Fi,",
+     "start": 52.017,
+     "end": 52.482
+    },
+    {
+     "text": "Bluetooth,",
+     "start": 52.482,
+     "end": 53.212
+    },
+    {
+     "text": "signal",
+     "start": 53.212,
+     "end": 53.89
+    },
+    {
+     "text": "phone,",
+     "start": 53.89,
+     "end": 54.355
+    },
+    {
+     "text": "GPS...",
+     "start": 54.355,
+     "end": 54.82
+    },
+    {
+     "text": "semuanya",
+     "start": 54.82,
+     "end": 55.417
+    },
+    {
+     "text": "guna",
+     "start": 55.417,
+     "end": 56.128
+    },
+    {
+     "text": "gelombang",
+     "start": 56.128,
+     "end": 56.792
+    },
+    {
+     "text": "yang",
+     "start": 56.792,
+     "end": 57.124
+    },
+    {
+     "text": "sama,",
+     "start": 57.124,
+     "end": 57.523
+    },
+    {
+     "text": "cuma",
+     "start": 57.523,
+     "end": 57.855
+    },
+    {
+     "text": "lalu",
+     "start": 57.855,
+     "end": 58.463
+    },
+    {
+     "text": "lorong",
+     "start": 58.463,
+     "end": 58.927
+    },
+    {
+     "text": "yang",
+     "start": 58.927,
+     "end": 59.259
+    },
+    {
+     "text": "berbeza.",
+     "start": 59.259,
+     "end": 59.857
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "kabel",
+   "text": "Yang peliknya, internet tak mati sepenuhnya. Kabel bawah laut masih jalan, cuma lompatan terakhir ke phone korang je yang hilang.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 60.207,
+   "file_dur": 8.359,
+   "speech_start": 60.207,
+   "speech_end": 68.424,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Yang",
+     "start": 60.207,
+     "end": 60.59
+    },
+    {
+     "text": "peliknya,",
+     "start": 60.59,
+     "end": 61.355
+    },
+    {
+     "text": "internet",
+     "start": 61.598,
+     "end": 62.088
+    },
+    {
+     "text": "tak",
+     "start": 62.088,
+     "end": 62.306
+    },
+    {
+     "text": "mati",
+     "start": 62.306,
+     "end": 62.578
+    },
+    {
+     "text": "sepenuhnya.",
+     "start": 62.578,
+     "end": 63.231
+    },
+    {
+     "text": "Kabel",
+     "start": 63.635,
+     "end": 63.98
+    },
+    {
+     "text": "bawah",
+     "start": 63.98,
+     "end": 64.324
+    },
+    {
+     "text": "laut",
+     "start": 64.324,
+     "end": 64.611
+    },
+    {
+     "text": "masih",
+     "start": 64.611,
+     "end": 64.956
+    },
+    {
+     "text": "jalan,",
+     "start": 64.956,
+     "end": 65.357
+    },
+    {
+     "text": "cuma",
+     "start": 65.652,
+     "end": 65.904
+    },
+    {
+     "text": "lompatan",
+     "start": 65.904,
+     "end": 66.357
+    },
+    {
+     "text": "terakhir",
+     "start": 66.357,
+     "end": 66.811
+    },
+    {
+     "text": "ke",
+     "start": 66.811,
+     "end": 66.962
+    },
+    {
+     "text": "phone",
+     "start": 66.962,
+     "end": 67.265
+    },
+    {
+     "text": "korang",
+     "start": 67.265,
+     "end": 67.618
+    },
+    {
+     "text": "je",
+     "start": 67.618,
+     "end": 67.769
+    },
+    {
+     "text": "yang",
+     "start": 67.769,
+     "end": 68.021
+    },
+    {
+     "text": "hilang.",
+     "start": 68.021,
+     "end": 68.424
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau semua wireless hilang sehari, benda apa korang paling takut? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 68.824,
+   "file_dur": 4.989,
+   "speech_start": 68.824,
+   "speech_end": 73.678,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 68.824,
+     "end": 69.168
+    },
+    {
+     "text": "semua",
+     "start": 69.168,
+     "end": 69.513
+    },
+    {
+     "text": "wireless",
+     "start": 69.513,
+     "end": 70.029
+    },
+    {
+     "text": "hilang",
+     "start": 70.029,
+     "end": 70.431
+    },
+    {
+     "text": "sehari,",
+     "start": 70.431,
+     "end": 70.89
+    },
+    {
+     "text": "benda",
+     "start": 71.272,
+     "end": 71.53
+    },
+    {
+     "text": "apa",
+     "start": 71.53,
+     "end": 71.702
+    },
+    {
+     "text": "korang",
+     "start": 71.702,
+     "end": 72.003
+    },
+    {
+     "text": "paling",
+     "start": 72.003,
+     "end": 72.304
+    },
+    {
+     "text": "takut?",
+     "start": 72.304,
+     "end": 72.605
+    },
+    {
+     "text": "Komen",
+     "start": 73.062,
+     "end": 73.346
+    },
+    {
+     "text": "bawah!",
+     "start": 73.346,
+     "end": 73.678
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.49
+  },
+  {
+   "id": "senyap",
+   "start": 3.49,
+   "lines": [
+    2
+   ],
+   "duration": 5.97
+  },
+  {
+   "id": "phone",
+   "start": 9.46,
+   "lines": [
+    3
+   ],
+   "duration": 5.33
+  },
+  {
+   "id": "rumah",
+   "start": 14.79,
+   "lines": [
+    4
+   ],
+   "duration": 5.48
+  },
+  {
+   "id": "parking",
+   "start": 20.27,
+   "lines": [
+    5
+   ],
+   "duration": 5.15
+  },
+  {
+   "id": "langit",
+   "start": 25.42,
+   "lines": [
+    6
+   ],
+   "duration": 4.42
+  },
+  {
+   "id": "ambulans",
+   "start": 29.84,
+   "lines": [
+    7
+   ],
+   "duration": 6.33
+  },
+  {
+   "id": "soalan",
+   "start": 36.17,
+   "lines": [
+    8
+   ],
+   "duration": 5.29
+  },
+  {
+   "id": "antena",
+   "start": 41.46,
+   "lines": [
+    9
+   ],
+   "duration": 10.38
+  },
+  {
+   "id": "lorong",
+   "start": 51.84,
+   "lines": [
+    10
+   ],
+   "duration": 8.19
+  },
+  {
+   "id": "kabel",
+   "start": 60.03,
+   "lines": [
+    11
+   ],
+   "duration": 8.59
+  },
+  {
+   "id": "akhir",
+   "start": 68.62,
+   "lines": [
+    12
+   ],
+   "duration": 6.56
+  }
+ ]
+}

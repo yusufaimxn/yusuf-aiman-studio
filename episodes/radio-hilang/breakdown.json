@@ -1,0 +1,174 @@
+{
+ "slug": "radio-hilang",
+ "total_duration_s": 75.18,
+ "scenes": [
+  {
+   "id": "tajuk",
+   "purpose": "hook",
+   "start_s": 0.0,
+   "duration_s": 3.49,
+   "visual": "Bandar senja, menara telco pancar riak gelombang ke semua rumah",
+   "chip": "APA JADI KALAU / GELOMBANG RADIO HILANG?",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Apa Jadi Kalau Gelombang Radio Hilang dari Dunia?"
+    }
+   ]
+  },
+  {
+   "id": "senyap",
+   "purpose": "setup",
+   "start_s": 3.49,
+   "duration_s": 5.97,
+   "visual": "Ikon wireless muncul; riak padam dari tengah bandar, ikon jadi kelabu",
+   "chip": "SEMUA SENYAP",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Bayangkan semua benda yang wireless dalam dunia ni... tiba-tiba, semua jadi senyap."
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "purpose": "example",
+   "start_s": 9.46,
+   "duration_s": 5.33,
+   "visual": "Phone besar: bar signal jatuh, call/mesej/data dipangkah",
+   "chip": "TAKDE SIGNAL",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Phone korang terus takde signal. Takde call, takde mesej, takde data."
+    }
+   ]
+  },
+  {
+   "id": "rumah",
+   "purpose": "example",
+   "start_s": 14.79,
+   "duration_s": 5.48,
+   "visual": "Router masih menyala, arc Wi-Fi pecah separuh jalan, phone tak connect",
+   "chip": "WI-FI PUTUS",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Dekat rumah, router Wi-Fi masih menyala, tapi takde satu phone pun yang boleh connect."
+    }
+   ]
+  },
+  {
+   "id": "parking",
+   "purpose": "example",
+   "start_s": 20.27,
+   "duration_s": 5.15,
+   "visual": "Kunci kereta ditekan berkali-kali, riak mati, kereta tak berkelip",
+   "chip": "KUNCI TAK RESPON",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Kat parking, tekan kunci kereta banyak kali pun, kereta langsung tak respon."
+    }
+   ]
+  },
+  {
+   "id": "langit",
+   "purpose": "example",
+   "start_s": 25.42,
+   "duration_s": 4.42,
+   "visual": "Gelembung suara antara kapal terbang dan menara kawalan terhenti",
+   "chip": "MENARA SENYAP",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Dekat langit, juruterbang dah tak boleh bercakap dengan menara kawalan."
+    }
+   ]
+  },
+  {
+   "id": "ambulans",
+   "purpose": "example",
+   "start_s": 29.84,
+   "duration_s": 6.33,
+   "visual": "Ambulans + bomba, walkie-talkie cuba hantar, kemudian diam",
+   "chip": "BANTUAN TERPUTUS",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Ambulans dan bomba pun susah nak dihubungi, sebab walkie-talkie dorang... semua diam."
+    }
+   ]
+  },
+  {
+   "id": "soalan",
+   "purpose": "setup",
+   "start_s": 36.17,
+   "duration_s": 5.29,
+   "visual": "Bandar malam dari atas, tanda soal besar",
+   "chip": "KENAPA TAK NAMPAK?",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Tapi kalau benda ni penting sangat, kenapa kita tak pernah nampak pun gelombang tu?"
+    }
+   ]
+  },
+  {
+   "id": "antena",
+   "purpose": "explain",
+   "start_s": 41.46,
+   "duration_s": 10.38,
+   "visual": "Gelombang didedahkan antara dua antena; mata berpangkah; mesej menunggang gelombang",
+   "chip": "CAHAYA HALIMUNAN",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Sebab gelombang radio ni sebenarnya cahaya yang mata kita tak boleh nak nampak. Ia terbang laju gila, dia bawa mesej dari satu antena ke antena lain."
+    }
+   ]
+  },
+  {
+   "id": "lorong",
+   "purpose": "explain",
+   "start_s": 51.84,
+   "duration_s": 8.19,
+   "visual": "Empat lorong gelombang (Wi-Fi, audio wireless, signal phone, GPS) saiz berbeza",
+   "chip": "SATU GELOMBANG",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Wi-Fi, Bluetooth, signal phone, GPS... semuanya guna gelombang yang sama, cuma lalu lorong yang berbeza."
+    }
+   ]
+  },
+  {
+   "id": "kabel",
+   "purpose": "takeaway",
+   "start_s": 60.03,
+   "duration_s": 8.59,
+   "visual": "Kabel bawah laut masih alirkan data ke menara; lompatan terakhir ke phone hilang",
+   "chip": "KABEL MASIH JALAN",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Yang peliknya, internet tak mati sepenuhnya. Kabel bawah laut masih jalan, cuma lompatan terakhir ke phone korang je yang hilang."
+    }
+   ]
+  },
+  {
+   "id": "akhir",
+   "purpose": "outro",
+   "start_s": 68.62,
+   "duration_s": 6.56,
+   "visual": "Bandar menyala dengan riak semula; Yusuf CTA",
+   "chip": "KOMEN",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Kalau semua wireless hilang sehari, benda apa korang paling takut? Komen bawah!"
+    }
+   ]
+  }
+ ]
+}
