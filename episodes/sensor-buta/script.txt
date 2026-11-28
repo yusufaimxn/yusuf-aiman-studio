@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #12. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #12 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar senja, titik sensor berdenyut macam radar
+YUSUF (misteri): Apa Jadi Kalau Semua Sensor dalam Dunia Jadi Buta?
+# scene bandar | Denyut radar berhenti, titik sensor padam jadi pangkah
+YUSUF (pelik): Bayangkan satu pagi, semua mesin dalam dunia ni... tiba-tiba tak boleh detect apa-apa.
+# scene phone | Jari tekan skrin, takde respon, grid sensor merah
+YUSUF (hairan): Korang sentuh skrin phone, tapi takde apa-apa jadi. Sebab skrin tu sendiri sebenarnya sensor.
+# scene pintu | Pintu kaca mall kekal tutup depan orang
+YUSUF (lucu): Pintu automatik kat mall pun tak terbukak, sebab dia dah tak boleh nampak korang.
+# scene parking | Kereta undur, sensor parking diam, langgar tiang
+YUSUF (tegang): Kereta yang tengah undur pun, sensor parking tu diam je... sampailah, dum! Terlanggar.
+# scene dapur | Asap penuh dapur, alarm asap senyap
+YUSUF (risau): Kat dapur pulak, alarm asap senyap je, walaupun asap dah penuh satu rumah.
+# scene langit | Kapal terbang atas awan, meter tinggi "?"
+YUSUF (serius): Kapal terbang kat atas sana pun, tak tahu dia tengah terbang setinggi mana.
+# scene soalan | Cip sensor kecil, tanda soal besar
+YUSUF (ingin tahu): Tapi sensor ni sebenarnya apa? Kenapa semua benda bergantung kat dia?
+# scene deria | Cip sensor dengan ikon mata, telinga, kulit
+YUSUF (menerangkan): Sensor ni macam deria untuk mesin. Mata, telinga, kulit... tapi dalam bentuk cip kecik.
+# scene isyarat | Cahaya/haba/sentuhan/gerakan jadi denyut elektrik ke cip
+YUSUF (kagum): Dia tukar cahaya, sentuhan, haba dan gerakan jadi isyarat elektrik, yang cip boleh faham.
+# scene otak | Cip otak, wayar sensor putus, berkelip keliru
+YUSUF (serius): Tanpa sensor, komputer yang paling pandai pun... ibarat macam otak yang takde mata. Dia tak tahu langsung apa jadi kat luar.
+# scene akhir | Bandar menyala balik, Yusuf CTA
+YUSUF (mesra): Kalau sensor jadi buta, benda apa yang korang paling risau? Komen bawah!
