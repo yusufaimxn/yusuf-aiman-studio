@@ -1,0 +1,1026 @@
+{
+ "total": 70.02,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Semua Elektronik dalam Dunia ni Berhenti Berfungsi?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 4.362,
+   "speech_start": 0.2,
+   "speech_end": 4.44,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.453
+    },
+    {
+     "text": "Jadi",
+     "start": 0.453,
+     "end": 0.77
+    },
+    {
+     "text": "Kalau",
+     "start": 0.77,
+     "end": 1.149
+    },
+    {
+     "text": "Semua",
+     "start": 1.149,
+     "end": 1.529
+    },
+    {
+     "text": "Elektronik",
+     "start": 1.529,
+     "end": 2.225
+    },
+    {
+     "text": "dalam",
+     "start": 2.225,
+     "end": 2.605
+    },
+    {
+     "text": "Dunia",
+     "start": 2.605,
+     "end": 2.985
+    },
+    {
+     "text": "ni",
+     "start": 2.985,
+     "end": 3.174
+    },
+    {
+     "text": "Berhenti",
+     "start": 3.174,
+     "end": 3.744
+    },
+    {
+     "text": "Berfungsi?",
+     "start": 3.744,
+     "end": 4.44
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "serentak",
+   "text": "Bayangkan phone, kereta, komputer dan mesin... semua tiba tiba mati serentak.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 4.84,
+   "file_dur": 6.034,
+   "speech_start": 4.84,
+   "speech_end": 10.661,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 4.84,
+     "end": 5.525
+    },
+    {
+     "text": "phone,",
+     "start": 5.525,
+     "end": 6.004
+    },
+    {
+     "text": "kereta,",
+     "start": 6.004,
+     "end": 6.552
+    },
+    {
+     "text": "komputer",
+     "start": 6.552,
+     "end": 7.169
+    },
+    {
+     "text": "dan",
+     "start": 7.169,
+     "end": 7.443
+    },
+    {
+     "text": "mesin...",
+     "start": 7.443,
+     "end": 8.059
+    },
+    {
+     "text": "semua",
+     "start": 8.059,
+     "end": 8.804
+    },
+    {
+     "text": "tiba",
+     "start": 8.804,
+     "end": 9.146
+    },
+    {
+     "text": "tiba",
+     "start": 9.146,
+     "end": 9.489
+    },
+    {
+     "text": "mati",
+     "start": 9.489,
+     "end": 9.831
+    },
+    {
+     "text": "serentak.",
+     "start": 9.831,
+     "end": 10.661
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Phone korang terus gelap. Takde call, takde mesej, takde siapa boleh dihubungi.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 11.011,
+   "file_dur": 5.564,
+   "speech_start": 11.011,
+   "speech_end": 16.375,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Phone",
+     "start": 11.011,
+     "end": 11.338
+    },
+    {
+     "text": "korang",
+     "start": 11.338,
+     "end": 11.72
+    },
+    {
+     "text": "terus",
+     "start": 11.72,
+     "end": 12.198
+    },
+    {
+     "text": "gelap.",
+     "start": 12.198,
+     "end": 13.044
+    },
+    {
+     "text": "Takde",
+     "start": 13.044,
+     "end": 13.371
+    },
+    {
+     "text": "call,",
+     "start": 13.371,
+     "end": 13.698
+    },
+    {
+     "text": "takde",
+     "start": 13.698,
+     "end": 14.026
+    },
+    {
+     "text": "mesej,",
+     "start": 14.026,
+     "end": 14.408
+    },
+    {
+     "text": "takde",
+     "start": 14.408,
+     "end": 14.988
+    },
+    {
+     "text": "siapa",
+     "start": 14.988,
+     "end": 15.448
+    },
+    {
+     "text": "boleh",
+     "start": 15.448,
+     "end": 15.775
+    },
+    {
+     "text": "dihubungi.",
+     "start": 15.775,
+     "end": 16.375
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "kereta",
+   "text": "Dekat jalan raya, kereta pun berhenti, sebab enjin kereta moden dikawal oleh komputer.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 16.725,
+   "file_dur": 6.034,
+   "speech_start": 16.725,
+   "speech_end": 22.569,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 16.725,
+     "end": 17.104
+    },
+    {
+     "text": "jalan",
+     "start": 17.104,
+     "end": 17.482
+    },
+    {
+     "text": "raya,",
+     "start": 17.482,
+     "end": 17.861
+    },
+    {
+     "text": "kereta",
+     "start": 18.096,
+     "end": 18.495
+    },
+    {
+     "text": "pun",
+     "start": 18.495,
+     "end": 18.723
+    },
+    {
+     "text": "berhenti,",
+     "start": 18.723,
+     "end": 19.292
+    },
+    {
+     "text": "sebab",
+     "start": 19.615,
+     "end": 19.984
+    },
+    {
+     "text": "enjin",
+     "start": 19.984,
+     "end": 20.353
+    },
+    {
+     "text": "kereta",
+     "start": 20.353,
+     "end": 20.784
+    },
+    {
+     "text": "moden",
+     "start": 20.784,
+     "end": 21.153
+    },
+    {
+     "text": "dikawal",
+     "start": 21.153,
+     "end": 21.646
+    },
+    {
+     "text": "oleh",
+     "start": 21.646,
+     "end": 21.953
+    },
+    {
+     "text": "komputer.",
+     "start": 21.953,
+     "end": 22.569
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "gelap",
+   "text": "Waktu malam, satu bandar jadi gelap. Lampu jalan, lif, semua padam.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 22.919,
+   "file_dur": 5.799,
+   "speech_start": 22.919,
+   "speech_end": 28.521,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Waktu",
+     "start": 22.919,
+     "end": 23.332
+    },
+    {
+     "text": "malam,",
+     "start": 23.332,
+     "end": 23.814
+    },
+    {
+     "text": "satu",
+     "start": 24.044,
+     "end": 24.324
+    },
+    {
+     "text": "bandar",
+     "start": 24.324,
+     "end": 24.716
+    },
+    {
+     "text": "jadi",
+     "start": 24.716,
+     "end": 24.996
+    },
+    {
+     "text": "gelap.",
+     "start": 24.996,
+     "end": 25.388
+    },
+    {
+     "text": "Lampu",
+     "start": 25.874,
+     "end": 26.307
+    },
+    {
+     "text": "jalan,",
+     "start": 26.307,
+     "end": 26.813
+    },
+    {
+     "text": "lif,",
+     "start": 26.956,
+     "end": 27.404
+    },
+    {
+     "text": "semua",
+     "start": 27.565,
+     "end": 28.006
+    },
+    {
+     "text": "padam.",
+     "start": 28.006,
+     "end": 28.521
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "air",
+   "text": "Paip air pun perlahan-lahan kering, sebab pam air pun guna elektronik.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 28.871,
+   "file_dur": 4.833,
+   "speech_start": 28.871,
+   "speech_end": 33.561,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Paip",
+     "start": 28.871,
+     "end": 29.174
+    },
+    {
+     "text": "air",
+     "start": 29.174,
+     "end": 29.416
+    },
+    {
+     "text": "pun",
+     "start": 29.416,
+     "end": 29.659
+    },
+    {
+     "text": "perlahan-lahan",
+     "start": 29.659,
+     "end": 30.568
+    },
+    {
+     "text": "kering,",
+     "start": 30.568,
+     "end": 31.053
+    },
+    {
+     "text": "sebab",
+     "start": 31.053,
+     "end": 31.678
+    },
+    {
+     "text": "pam",
+     "start": 31.678,
+     "end": 32.045
+    },
+    {
+     "text": "air",
+     "start": 32.045,
+     "end": 32.288
+    },
+    {
+     "text": "pun",
+     "start": 32.288,
+     "end": 32.53
+    },
+    {
+     "text": "guna",
+     "start": 32.53,
+     "end": 32.833
+    },
+    {
+     "text": "elektronik.",
+     "start": 32.833,
+     "end": 33.561
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "hospital",
+   "text": "Dekat hospital, mesin yang jaga pesakit pun... tak berfungsi.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 33.911,
+   "file_dur": 4.519,
+   "speech_start": 33.911,
+   "speech_end": 38.283,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 33.911,
+     "end": 34.277
+    },
+    {
+     "text": "hospital,",
+     "start": 34.277,
+     "end": 34.887
+    },
+    {
+     "text": "mesin",
+     "start": 34.887,
+     "end": 35.389
+    },
+    {
+     "text": "yang",
+     "start": 35.389,
+     "end": 35.694
+    },
+    {
+     "text": "jaga",
+     "start": 35.694,
+     "end": 35.999
+    },
+    {
+     "text": "pesakit",
+     "start": 35.999,
+     "end": 36.608
+    },
+    {
+     "text": "pun...",
+     "start": 36.608,
+     "end": 37.368
+    },
+    {
+     "text": "tak",
+     "start": 37.368,
+     "end": 37.612
+    },
+    {
+     "text": "berfungsi.",
+     "start": 37.612,
+     "end": 38.283
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kenapa satu benda kecil macam ni je, boleh hentikan satu dunia?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 38.733,
+   "file_dur": 4.833,
+   "speech_start": 38.733,
+   "speech_end": 43.419,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 38.733,
+     "end": 39.045
+    },
+    {
+     "text": "kenapa",
+     "start": 39.045,
+     "end": 39.693
+    },
+    {
+     "text": "satu",
+     "start": 39.693,
+     "end": 40.005
+    },
+    {
+     "text": "benda",
+     "start": 40.005,
+     "end": 40.379
+    },
+    {
+     "text": "kecil",
+     "start": 40.379,
+     "end": 40.754
+    },
+    {
+     "text": "macam",
+     "start": 40.754,
+     "end": 41.128
+    },
+    {
+     "text": "ni",
+     "start": 41.128,
+     "end": 41.316
+    },
+    {
+     "text": "je,",
+     "start": 41.316,
+     "end": 41.565
+    },
+    {
+     "text": "boleh",
+     "start": 41.565,
+     "end": 42.108
+    },
+    {
+     "text": "hentikan",
+     "start": 42.108,
+     "end": 42.67
+    },
+    {
+     "text": "satu",
+     "start": 42.67,
+     "end": 42.982
+    },
+    {
+     "text": "dunia?",
+     "start": 42.982,
+     "end": 43.419
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "cip",
+   "text": "Sebab dalam setiap elektronik tu, ada satu cip kecik. Cip ni macam otak, yang kawal ke mana elektrik nak mengalir.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 43.869,
+   "file_dur": 7.811,
+   "speech_start": 43.869,
+   "speech_end": 51.68,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sebab",
+     "start": 43.869,
+     "end": 44.211
+    },
+    {
+     "text": "dalam",
+     "start": 44.211,
+     "end": 44.553
+    },
+    {
+     "text": "setiap",
+     "start": 44.553,
+     "end": 44.952
+    },
+    {
+     "text": "elektronik",
+     "start": 44.952,
+     "end": 45.578
+    },
+    {
+     "text": "tu,",
+     "start": 45.578,
+     "end": 45.806
+    },
+    {
+     "text": "ada",
+     "start": 45.806,
+     "end": 46.182
+    },
+    {
+     "text": "satu",
+     "start": 46.182,
+     "end": 46.466
+    },
+    {
+     "text": "cip",
+     "start": 46.466,
+     "end": 46.819
+    },
+    {
+     "text": "kecik.",
+     "start": 46.819,
+     "end": 47.218
+    },
+    {
+     "text": "Cip",
+     "start": 47.218,
+     "end": 47.938
+    },
+    {
+     "text": "ni",
+     "start": 47.938,
+     "end": 48.109
+    },
+    {
+     "text": "macam",
+     "start": 48.109,
+     "end": 48.45
+    },
+    {
+     "text": "otak,",
+     "start": 48.45,
+     "end": 48.792
+    },
+    {
+     "text": "yang",
+     "start": 48.792,
+     "end": 49.431
+    },
+    {
+     "text": "kawal",
+     "start": 49.431,
+     "end": 49.773
+    },
+    {
+     "text": "ke",
+     "start": 49.773,
+     "end": 49.944
+    },
+    {
+     "text": "mana",
+     "start": 49.944,
+     "end": 50.229
+    },
+    {
+     "text": "elektrik",
+     "start": 50.229,
+     "end": 50.742
+    },
+    {
+     "text": "nak",
+     "start": 50.742,
+     "end": 50.969
+    },
+    {
+     "text": "mengalir.",
+     "start": 50.969,
+     "end": 51.68
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "arahan",
+   "text": "Jadi bila cip tu berhenti, takde siapa yang akan bagi arahan. Semua benda pun akan terus diam.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 52.03,
+   "file_dur": 6.191,
+   "speech_start": 52.03,
+   "speech_end": 58.034,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 52.03,
+     "end": 52.369
+    },
+    {
+     "text": "bila",
+     "start": 52.369,
+     "end": 52.707
+    },
+    {
+     "text": "cip",
+     "start": 52.707,
+     "end": 52.978
+    },
+    {
+     "text": "tu",
+     "start": 52.978,
+     "end": 53.182
+    },
+    {
+     "text": "berhenti,",
+     "start": 53.182,
+     "end": 53.859
+    },
+    {
+     "text": "takde",
+     "start": 54.158,
+     "end": 54.451
+    },
+    {
+     "text": "siapa",
+     "start": 54.451,
+     "end": 54.744
+    },
+    {
+     "text": "yang",
+     "start": 54.744,
+     "end": 54.989
+    },
+    {
+     "text": "akan",
+     "start": 54.989,
+     "end": 55.233
+    },
+    {
+     "text": "bagi",
+     "start": 55.233,
+     "end": 55.477
+    },
+    {
+     "text": "arahan.",
+     "start": 55.477,
+     "end": 55.868
+    },
+    {
+     "text": "Semua",
+     "start": 56.207,
+     "end": 56.539
+    },
+    {
+     "text": "benda",
+     "start": 56.539,
+     "end": 56.871
+    },
+    {
+     "text": "pun",
+     "start": 56.871,
+     "end": 57.093
+    },
+    {
+     "text": "akan",
+     "start": 57.093,
+     "end": 57.369
+    },
+    {
+     "text": "terus",
+     "start": 57.369,
+     "end": 57.702
+    },
+    {
+     "text": "diam.",
+     "start": 57.702,
+     "end": 58.034
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "nampak",
+   "text": "Jadi sebenarnya, dunia kita ni bergerak sebab cip-cip kecik yang kita tak nampak tu.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 58.384,
+   "file_dur": 5.251,
+   "speech_start": 58.384,
+   "speech_end": 63.503,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 58.384,
+     "end": 58.742
+    },
+    {
+     "text": "sebenarnya,",
+     "start": 58.742,
+     "end": 59.601
+    },
+    {
+     "text": "dunia",
+     "start": 59.842,
+     "end": 60.165
+    },
+    {
+     "text": "kita",
+     "start": 60.165,
+     "end": 60.434
+    },
+    {
+     "text": "ni",
+     "start": 60.434,
+     "end": 60.595
+    },
+    {
+     "text": "bergerak",
+     "start": 60.595,
+     "end": 61.08
+    },
+    {
+     "text": "sebab",
+     "start": 61.08,
+     "end": 61.403
+    },
+    {
+     "text": "cip-cip",
+     "start": 61.403,
+     "end": 61.834
+    },
+    {
+     "text": "kecik",
+     "start": 61.834,
+     "end": 62.157
+    },
+    {
+     "text": "yang",
+     "start": 62.157,
+     "end": 62.426
+    },
+    {
+     "text": "kita",
+     "start": 62.426,
+     "end": 62.695
+    },
+    {
+     "text": "tak",
+     "start": 62.695,
+     "end": 62.911
+    },
+    {
+     "text": "nampak",
+     "start": 62.911,
+     "end": 63.287
+    },
+    {
+     "text": "tu.",
+     "start": 63.287,
+     "end": 63.503
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau elektronik mati sehari, benda apa korang paling takut? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 63.903,
+   "file_dur": 4.754,
+   "speech_start": 63.903,
+   "speech_end": 68.522,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 63.903,
+     "end": 64.268
+    },
+    {
+     "text": "elektronik",
+     "start": 64.268,
+     "end": 64.938
+    },
+    {
+     "text": "mati",
+     "start": 64.938,
+     "end": 65.242
+    },
+    {
+     "text": "sehari,",
+     "start": 65.242,
+     "end": 65.729
+    },
+    {
+     "text": "benda",
+     "start": 66.003,
+     "end": 66.286
+    },
+    {
+     "text": "apa",
+     "start": 66.286,
+     "end": 66.474
+    },
+    {
+     "text": "korang",
+     "start": 66.474,
+     "end": 66.804
+    },
+    {
+     "text": "paling",
+     "start": 66.804,
+     "end": 67.135
+    },
+    {
+     "text": "takut?",
+     "start": 67.135,
+     "end": 67.465
+    },
+    {
+     "text": "Komen",
+     "start": 67.9,
+     "end": 68.187
+    },
+    {
+     "text": "bawah!",
+     "start": 68.187,
+     "end": 68.522
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 4.64
+  },
+  {
+   "id": "serentak",
+   "start": 4.64,
+   "lines": [
+    2
+   ],
+   "duration": 6.2
+  },
+  {
+   "id": "phone",
+   "start": 10.84,
+   "lines": [
+    3
+   ],
+   "duration": 5.71
+  },
+  {
+   "id": "kereta",
+   "start": 16.55,
+   "lines": [
+    4
+   ],
+   "duration": 6.19
+  },
+  {
+   "id": "gelap",
+   "start": 22.74,
+   "lines": [
+    5
+   ],
+   "duration": 5.96
+  },
+  {
+   "id": "air",
+   "start": 28.7,
+   "lines": [
+    6
+   ],
+   "duration": 5.04
+  },
+  {
+   "id": "hospital",
+   "start": 33.74,
+   "lines": [
+    7
+   ],
+   "duration": 4.77
+  },
+  {
+   "id": "soalan",
+   "start": 38.51,
+   "lines": [
+    8
+   ],
+   "duration": 5.13
+  },
+  {
+   "id": "cip",
+   "start": 43.64,
+   "lines": [
+    9
+   ],
+   "duration": 8.22
+  },
+  {
+   "id": "arahan",
+   "start": 51.86,
+   "lines": [
+    10
+   ],
+   "duration": 6.35
+  },
+  {
+   "id": "nampak",
+   "start": 58.21,
+   "lines": [
+    11
+   ],
+   "duration": 5.49
+  },
+  {
+   "id": "akhir",
+   "start": 63.7,
+   "lines": [
+    12
+   ],
+   "duration": 6.32
+  }
+ ]
+}

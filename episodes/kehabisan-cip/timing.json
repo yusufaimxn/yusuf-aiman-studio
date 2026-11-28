@@ -1,0 +1,1156 @@
+{
+ "total": 74.05,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Dunia Kehabisan Cip?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 2.691,
+   "speech_start": 0.2,
+   "speech_end": 2.736,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.468
+    },
+    {
+     "text": "Jadi",
+     "start": 0.468,
+     "end": 0.804
+    },
+    {
+     "text": "Kalau",
+     "start": 0.804,
+     "end": 1.206
+    },
+    {
+     "text": "Dunia",
+     "start": 1.206,
+     "end": 1.609
+    },
+    {
+     "text": "Kehabisan",
+     "start": 1.609,
+     "end": 2.28
+    },
+    {
+     "text": "Cip?",
+     "start": 2.28,
+     "end": 2.736
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "kilang",
+   "text": "Bayangkan satu hari, semua kilang cip berhenti... dan stok cip yang ada, semuanya habis.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.136,
+   "file_dur": 6.766,
+   "speech_start": 3.136,
+   "speech_end": 9.713,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 3.136,
+     "end": 3.789
+    },
+    {
+     "text": "satu",
+     "start": 3.789,
+     "end": 4.116
+    },
+    {
+     "text": "hari,",
+     "start": 4.116,
+     "end": 4.507
+    },
+    {
+     "text": "semua",
+     "start": 4.83,
+     "end": 5.173
+    },
+    {
+     "text": "kilang",
+     "start": 5.173,
+     "end": 5.573
+    },
+    {
+     "text": "cip",
+     "start": 5.573,
+     "end": 5.801
+    },
+    {
+     "text": "berhenti...",
+     "start": 5.801,
+     "end": 6.487
+    },
+    {
+     "text": "dan",
+     "start": 6.962,
+     "end": 7.195
+    },
+    {
+     "text": "stok",
+     "start": 7.195,
+     "end": 7.487
+    },
+    {
+     "text": "cip",
+     "start": 7.487,
+     "end": 7.72
+    },
+    {
+     "text": "yang",
+     "start": 7.72,
+     "end": 8.011
+    },
+    {
+     "text": "ada,",
+     "start": 8.011,
+     "end": 8.303
+    },
+    {
+     "text": "semuanya",
+     "start": 8.513,
+     "end": 9.188
+    },
+    {
+     "text": "habis.",
+     "start": 9.188,
+     "end": 9.713
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Kedai phone pun mula kosong. Phone baru takde, phone rosak pun takde alat ganti.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 10.063,
+   "file_dur": 5.564,
+   "speech_start": 10.063,
+   "speech_end": 15.41,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kedai",
+     "start": 10.063,
+     "end": 10.41
+    },
+    {
+     "text": "phone",
+     "start": 10.41,
+     "end": 10.757
+    },
+    {
+     "text": "pun",
+     "start": 10.757,
+     "end": 10.988
+    },
+    {
+     "text": "mula",
+     "start": 10.988,
+     "end": 11.277
+    },
+    {
+     "text": "kosong.",
+     "start": 11.277,
+     "end": 11.74
+    },
+    {
+     "text": "Phone",
+     "start": 12.083,
+     "end": 12.461
+    },
+    {
+     "text": "baru",
+     "start": 12.461,
+     "end": 12.776
+    },
+    {
+     "text": "takde,",
+     "start": 12.776,
+     "end": 13.218
+    },
+    {
+     "text": "phone",
+     "start": 13.428,
+     "end": 13.778
+    },
+    {
+     "text": "rosak",
+     "start": 13.778,
+     "end": 14.127
+    },
+    {
+     "text": "pun",
+     "start": 14.127,
+     "end": 14.361
+    },
+    {
+     "text": "takde",
+     "start": 14.361,
+     "end": 14.71
+    },
+    {
+     "text": "alat",
+     "start": 14.71,
+     "end": 15.002
+    },
+    {
+     "text": "ganti.",
+     "start": 15.002,
+     "end": 15.41
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "kereta",
+   "text": "Kilang kereta penuh dengan kereta siap, tapi tak boleh nak jual, sebab satu cip kecik tu tak sampai.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 15.76,
+   "file_dur": 6.531,
+   "speech_start": 15.76,
+   "speech_end": 22.13,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kilang",
+     "start": 15.76,
+     "end": 16.112
+    },
+    {
+     "text": "kereta",
+     "start": 16.112,
+     "end": 16.464
+    },
+    {
+     "text": "penuh",
+     "start": 16.464,
+     "end": 16.943
+    },
+    {
+     "text": "dengan",
+     "start": 16.943,
+     "end": 17.295
+    },
+    {
+     "text": "kereta",
+     "start": 17.295,
+     "end": 17.647
+    },
+    {
+     "text": "siap,",
+     "start": 17.647,
+     "end": 18.354
+    },
+    {
+     "text": "tapi",
+     "start": 18.354,
+     "end": 18.605
+    },
+    {
+     "text": "tak",
+     "start": 18.605,
+     "end": 18.806
+    },
+    {
+     "text": "boleh",
+     "start": 18.806,
+     "end": 19.108
+    },
+    {
+     "text": "nak",
+     "start": 19.108,
+     "end": 19.309
+    },
+    {
+     "text": "jual,",
+     "start": 19.309,
+     "end": 19.919
+    },
+    {
+     "text": "sebab",
+     "start": 19.919,
+     "end": 20.221
+    },
+    {
+     "text": "satu",
+     "start": 20.221,
+     "end": 20.623
+    },
+    {
+     "text": "cip",
+     "start": 20.623,
+     "end": 20.946
+    },
+    {
+     "text": "kecik",
+     "start": 20.946,
+     "end": 21.376
+    },
+    {
+     "text": "tu",
+     "start": 21.376,
+     "end": 21.527
+    },
+    {
+     "text": "tak",
+     "start": 21.527,
+     "end": 21.728
+    },
+    {
+     "text": "sampai.",
+     "start": 21.728,
+     "end": 22.13
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "kad",
+   "text": "Kad bank yang baru pun tak boleh nak dibuat, sebab kad tu pun ada cip jugak.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 22.48,
+   "file_dur": 4.676,
+   "speech_start": 22.48,
+   "speech_end": 27.018,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kad",
+     "start": 22.48,
+     "end": 22.686
+    },
+    {
+     "text": "bank",
+     "start": 22.686,
+     "end": 22.942
+    },
+    {
+     "text": "yang",
+     "start": 22.942,
+     "end": 23.199
+    },
+    {
+     "text": "baru",
+     "start": 23.199,
+     "end": 23.456
+    },
+    {
+     "text": "pun",
+     "start": 23.456,
+     "end": 23.662
+    },
+    {
+     "text": "tak",
+     "start": 23.662,
+     "end": 23.867
+    },
+    {
+     "text": "boleh",
+     "start": 23.867,
+     "end": 24.176
+    },
+    {
+     "text": "nak",
+     "start": 24.176,
+     "end": 24.381
+    },
+    {
+     "text": "dibuat,",
+     "start": 24.381,
+     "end": 24.792
+    },
+    {
+     "text": "sebab",
+     "start": 25.14,
+     "end": 25.492
+    },
+    {
+     "text": "kad",
+     "start": 25.492,
+     "end": 25.727
+    },
+    {
+     "text": "tu",
+     "start": 25.727,
+     "end": 25.903
+    },
+    {
+     "text": "pun",
+     "start": 25.903,
+     "end": 26.138
+    },
+    {
+     "text": "ada",
+     "start": 26.138,
+     "end": 26.372
+    },
+    {
+     "text": "cip",
+     "start": 26.372,
+     "end": 26.607
+    },
+    {
+     "text": "jugak.",
+     "start": 26.607,
+     "end": 27.018
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "rumah",
+   "text": "Mesin basuh, aircond, game console... bila rosak, takde siapa pun boleh baiki.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 27.368,
+   "file_dur": 6.113,
+   "speech_start": 27.368,
+   "speech_end": 33.481,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Mesin",
+     "start": 27.368,
+     "end": 27.976
+    },
+    {
+     "text": "basuh,",
+     "start": 27.976,
+     "end": 28.686
+    },
+    {
+     "text": "aircond,",
+     "start": 28.827,
+     "end": 30.368
+    },
+    {
+     "text": "game",
+     "start": 30.797,
+     "end": 31.011
+    },
+    {
+     "text": "console...",
+     "start": 31.011,
+     "end": 31.482
+    },
+    {
+     "text": "bila",
+     "start": 31.804,
+     "end": 31.994
+    },
+    {
+     "text": "rosak,",
+     "start": 31.994,
+     "end": 32.26
+    },
+    {
+     "text": "takde",
+     "start": 32.41,
+     "end": 32.631
+    },
+    {
+     "text": "siapa",
+     "start": 32.631,
+     "end": 32.853
+    },
+    {
+     "text": "pun",
+     "start": 32.853,
+     "end": 33.0
+    },
+    {
+     "text": "boleh",
+     "start": 33.0,
+     "end": 33.222
+    },
+    {
+     "text": "baiki.",
+     "start": 33.222,
+     "end": 33.481
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "harga",
+   "text": "Harga barang elektronik pun akan naik, dan orang pun akan mula berebut dengan apa yang tinggal.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 33.831,
+   "file_dur": 5.564,
+   "speech_start": 33.831,
+   "speech_end": 39.178,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Harga",
+     "start": 33.831,
+     "end": 34.14
+    },
+    {
+     "text": "barang",
+     "start": 34.14,
+     "end": 34.501
+    },
+    {
+     "text": "elektronik",
+     "start": 34.501,
+     "end": 35.068
+    },
+    {
+     "text": "pun",
+     "start": 35.068,
+     "end": 35.274
+    },
+    {
+     "text": "akan",
+     "start": 35.274,
+     "end": 35.531
+    },
+    {
+     "text": "naik,",
+     "start": 35.531,
+     "end": 35.841
+    },
+    {
+     "text": "dan",
+     "start": 36.211,
+     "end": 36.419
+    },
+    {
+     "text": "orang",
+     "start": 36.419,
+     "end": 36.731
+    },
+    {
+     "text": "pun",
+     "start": 36.731,
+     "end": 36.94
+    },
+    {
+     "text": "akan",
+     "start": 36.94,
+     "end": 37.2
+    },
+    {
+     "text": "mula",
+     "start": 37.2,
+     "end": 37.46
+    },
+    {
+     "text": "berebut",
+     "start": 37.46,
+     "end": 37.877
+    },
+    {
+     "text": "dengan",
+     "start": 37.877,
+     "end": 38.241
+    },
+    {
+     "text": "apa",
+     "start": 38.241,
+     "end": 38.449
+    },
+    {
+     "text": "yang",
+     "start": 38.449,
+     "end": 38.709
+    },
+    {
+     "text": "tinggal.",
+     "start": 38.709,
+     "end": 39.178
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kalau cip ni penting sangat, kenapa tak buat je banyak-banyak?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 39.628,
+   "file_dur": 4.127,
+   "speech_start": 39.628,
+   "speech_end": 43.606,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 39.628,
+     "end": 39.882
+    },
+    {
+     "text": "kalau",
+     "start": 39.882,
+     "end": 40.311
+    },
+    {
+     "text": "cip",
+     "start": 40.311,
+     "end": 40.514
+    },
+    {
+     "text": "ni",
+     "start": 40.514,
+     "end": 40.667
+    },
+    {
+     "text": "penting",
+     "start": 40.667,
+     "end": 41.073
+    },
+    {
+     "text": "sangat,",
+     "start": 41.073,
+     "end": 41.479
+    },
+    {
+     "text": "kenapa",
+     "start": 41.479,
+     "end": 42.235
+    },
+    {
+     "text": "tak",
+     "start": 42.235,
+     "end": 42.438
+    },
+    {
+     "text": "buat",
+     "start": 42.438,
+     "end": 42.692
+    },
+    {
+     "text": "je",
+     "start": 42.692,
+     "end": 42.844
+    },
+    {
+     "text": "banyak-banyak?",
+     "start": 42.844,
+     "end": 43.606
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "pasir",
+   "text": "Sebab cip ni diperbuat dari pasir. Pasir tu ditapis jadi silikon yang sangat tulen, lepas tu, ia dipotong jadi kepingan nipis.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 44.056,
+   "file_dur": 9.326,
+   "speech_start": 44.056,
+   "speech_end": 53.198,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sebab",
+     "start": 44.056,
+     "end": 44.426
+    },
+    {
+     "text": "cip",
+     "start": 44.426,
+     "end": 44.672
+    },
+    {
+     "text": "ni",
+     "start": 44.672,
+     "end": 44.857
+    },
+    {
+     "text": "diperbuat",
+     "start": 44.857,
+     "end": 45.473
+    },
+    {
+     "text": "dari",
+     "start": 45.473,
+     "end": 45.781
+    },
+    {
+     "text": "pasir.",
+     "start": 45.781,
+     "end": 46.213
+    },
+    {
+     "text": "Pasir",
+     "start": 46.213,
+     "end": 47.054
+    },
+    {
+     "text": "tu",
+     "start": 47.054,
+     "end": 47.239
+    },
+    {
+     "text": "ditapis",
+     "start": 47.239,
+     "end": 47.732
+    },
+    {
+     "text": "jadi",
+     "start": 47.732,
+     "end": 48.168
+    },
+    {
+     "text": "silikon",
+     "start": 48.168,
+     "end": 48.661
+    },
+    {
+     "text": "yang",
+     "start": 48.661,
+     "end": 48.969
+    },
+    {
+     "text": "sangat",
+     "start": 48.969,
+     "end": 49.4
+    },
+    {
+     "text": "tulen,",
+     "start": 49.4,
+     "end": 49.832
+    },
+    {
+     "text": "lepas",
+     "start": 49.832,
+     "end": 50.527
+    },
+    {
+     "text": "tu,",
+     "start": 50.527,
+     "end": 50.774
+    },
+    {
+     "text": "ia",
+     "start": 50.774,
+     "end": 50.958
+    },
+    {
+     "text": "dipotong",
+     "start": 50.958,
+     "end": 51.904
+    },
+    {
+     "text": "jadi",
+     "start": 51.904,
+     "end": 52.212
+    },
+    {
+     "text": "kepingan",
+     "start": 52.212,
+     "end": 52.767
+    },
+    {
+     "text": "nipis.",
+     "start": 52.767,
+     "end": 53.198
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "cahaya",
+   "text": "Atas kepingan tu pulak, cahaya ukir berbilion suis kecil, dalam bilik yang lebih bersih daripada bilik bedah.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 53.548,
+   "file_dur": 7.079,
+   "speech_start": 53.548,
+   "speech_end": 60.485,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Atas",
+     "start": 53.548,
+     "end": 53.826
+    },
+    {
+     "text": "kepingan",
+     "start": 53.826,
+     "end": 54.326
+    },
+    {
+     "text": "tu",
+     "start": 54.326,
+     "end": 54.493
+    },
+    {
+     "text": "pulak,",
+     "start": 54.493,
+     "end": 54.882
+    },
+    {
+     "text": "cahaya",
+     "start": 55.265,
+     "end": 55.748
+    },
+    {
+     "text": "ukir",
+     "start": 55.748,
+     "end": 56.093
+    },
+    {
+     "text": "berbilion",
+     "start": 56.093,
+     "end": 56.783
+    },
+    {
+     "text": "suis",
+     "start": 56.783,
+     "end": 57.128
+    },
+    {
+     "text": "kecil,",
+     "start": 57.128,
+     "end": 57.61
+    },
+    {
+     "text": "dalam",
+     "start": 57.935,
+     "end": 58.229
+    },
+    {
+     "text": "bilik",
+     "start": 58.229,
+     "end": 58.523
+    },
+    {
+     "text": "yang",
+     "start": 58.523,
+     "end": 58.768
+    },
+    {
+     "text": "lebih",
+     "start": 58.768,
+     "end": 59.063
+    },
+    {
+     "text": "bersih",
+     "start": 59.063,
+     "end": 59.406
+    },
+    {
+     "text": "daripada",
+     "start": 59.406,
+     "end": 59.847
+    },
+    {
+     "text": "bilik",
+     "start": 59.847,
+     "end": 60.142
+    },
+    {
+     "text": "bedah.",
+     "start": 60.142,
+     "end": 60.485
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "dunia",
+   "text": "Dan kilang yang mampu buat cip macam ni, cuma ada beberapa je dalam dunia ni. Nak bina yang baru pun, bertahun-tahun.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 60.835,
+   "file_dur": 7.811,
+   "speech_start": 60.835,
+   "speech_end": 68.496,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 60.835,
+     "end": 61.061
+    },
+    {
+     "text": "kilang",
+     "start": 61.061,
+     "end": 61.458
+    },
+    {
+     "text": "yang",
+     "start": 61.458,
+     "end": 61.741
+    },
+    {
+     "text": "mampu",
+     "start": 61.741,
+     "end": 62.08
+    },
+    {
+     "text": "buat",
+     "start": 62.08,
+     "end": 62.363
+    },
+    {
+     "text": "cip",
+     "start": 62.363,
+     "end": 62.59
+    },
+    {
+     "text": "macam",
+     "start": 62.59,
+     "end": 62.929
+    },
+    {
+     "text": "ni,",
+     "start": 62.929,
+     "end": 63.343
+    },
+    {
+     "text": "cuma",
+     "start": 63.343,
+     "end": 63.626
+    },
+    {
+     "text": "ada",
+     "start": 63.626,
+     "end": 63.853
+    },
+    {
+     "text": "beberapa",
+     "start": 63.853,
+     "end": 64.501
+    },
+    {
+     "text": "je",
+     "start": 64.501,
+     "end": 64.671
+    },
+    {
+     "text": "dalam",
+     "start": 64.671,
+     "end": 65.011
+    },
+    {
+     "text": "dunia",
+     "start": 65.011,
+     "end": 65.35
+    },
+    {
+     "text": "ni.",
+     "start": 65.35,
+     "end": 66.042
+    },
+    {
+     "text": "Nak",
+     "start": 66.042,
+     "end": 66.268
+    },
+    {
+     "text": "bina",
+     "start": 66.268,
+     "end": 66.551
+    },
+    {
+     "text": "yang",
+     "start": 66.551,
+     "end": 66.834
+    },
+    {
+     "text": "baru",
+     "start": 66.834,
+     "end": 67.117
+    },
+    {
+     "text": "pun,",
+     "start": 67.117,
+     "end": 67.59
+    },
+    {
+     "text": "bertahun-tahun.",
+     "start": 67.59,
+     "end": 68.496
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau cip ni habis, apa yang korang akan buat? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 68.896,
+   "file_dur": 3.788,
+   "speech_start": 68.896,
+   "speech_end": 72.555,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 68.896,
+     "end": 69.275
+    },
+    {
+     "text": "cip",
+     "start": 69.275,
+     "end": 69.527
+    },
+    {
+     "text": "ni",
+     "start": 69.527,
+     "end": 69.716
+    },
+    {
+     "text": "habis,",
+     "start": 69.716,
+     "end": 70.158
+    },
+    {
+     "text": "apa",
+     "start": 70.413,
+     "end": 70.566
+    },
+    {
+     "text": "yang",
+     "start": 70.566,
+     "end": 70.758
+    },
+    {
+     "text": "korang",
+     "start": 70.758,
+     "end": 71.026
+    },
+    {
+     "text": "akan",
+     "start": 71.026,
+     "end": 71.218
+    },
+    {
+     "text": "buat?",
+     "start": 71.218,
+     "end": 71.448
+    },
+    {
+     "text": "Komen",
+     "start": 71.918,
+     "end": 72.212
+    },
+    {
+     "text": "bawah!",
+     "start": 72.212,
+     "end": 72.555
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 2.94
+  },
+  {
+   "id": "kilang",
+   "start": 2.94,
+   "lines": [
+    2
+   ],
+   "duration": 6.95
+  },
+  {
+   "id": "phone",
+   "start": 9.89,
+   "lines": [
+    3
+   ],
+   "duration": 5.7
+  },
+  {
+   "id": "kereta",
+   "start": 15.59,
+   "lines": [
+    4
+   ],
+   "duration": 6.71
+  },
+  {
+   "id": "kad",
+   "start": 22.3,
+   "lines": [
+    5
+   ],
+   "duration": 4.89
+  },
+  {
+   "id": "rumah",
+   "start": 27.19,
+   "lines": [
+    6
+   ],
+   "duration": 6.47
+  },
+  {
+   "id": "harga",
+   "start": 33.66,
+   "lines": [
+    7
+   ],
+   "duration": 5.74
+  },
+  {
+   "id": "soalan",
+   "start": 39.4,
+   "lines": [
+    8
+   ],
+   "duration": 4.43
+  },
+  {
+   "id": "pasir",
+   "start": 43.83,
+   "lines": [
+    9
+   ],
+   "duration": 9.54
+  },
+  {
+   "id": "cahaya",
+   "start": 53.37,
+   "lines": [
+    10
+   ],
+   "duration": 7.29
+  },
+  {
+   "id": "dunia",
+   "start": 60.66,
+   "lines": [
+    11
+   ],
+   "duration": 8.04
+  },
+  {
+   "id": "akhir",
+   "start": 68.7,
+   "lines": [
+    12
+   ],
+   "duration": 5.35
+  }
+ ]
+}

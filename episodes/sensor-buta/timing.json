@@ -1,0 +1,1076 @@
+{
+ "total": 72.22,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Semua Sensor dalam Dunia Jadi Buta?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.788,
+   "speech_start": 0.2,
+   "speech_end": 3.988,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.497
+    },
+    {
+     "text": "Jadi",
+     "start": 0.497,
+     "end": 0.868
+    },
+    {
+     "text": "Kalau",
+     "start": 0.868,
+     "end": 1.314
+    },
+    {
+     "text": "Semua",
+     "start": 1.314,
+     "end": 1.76
+    },
+    {
+     "text": "Sensor",
+     "start": 1.76,
+     "end": 2.28
+    },
+    {
+     "text": "dalam",
+     "start": 2.28,
+     "end": 2.725
+    },
+    {
+     "text": "Dunia",
+     "start": 2.725,
+     "end": 3.171
+    },
+    {
+     "text": "Jadi",
+     "start": 3.171,
+     "end": 3.542
+    },
+    {
+     "text": "Buta?",
+     "start": 3.542,
+     "end": 3.988
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "bandar",
+   "text": "Bayangkan satu pagi, semua mesin dalam dunia ni... tiba-tiba tak boleh detect apa-apa.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 4.388,
+   "file_dur": 5.878,
+   "speech_start": 4.388,
+   "speech_end": 10.079,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 4.388,
+     "end": 4.943
+    },
+    {
+     "text": "satu",
+     "start": 4.943,
+     "end": 5.221
+    },
+    {
+     "text": "pagi,",
+     "start": 5.221,
+     "end": 5.554
+    },
+    {
+     "text": "semua",
+     "start": 5.554,
+     "end": 6.206
+    },
+    {
+     "text": "mesin",
+     "start": 6.206,
+     "end": 6.539
+    },
+    {
+     "text": "dalam",
+     "start": 6.539,
+     "end": 6.873
+    },
+    {
+     "text": "dunia",
+     "start": 6.873,
+     "end": 7.206
+    },
+    {
+     "text": "ni...",
+     "start": 7.206,
+     "end": 7.539
+    },
+    {
+     "text": "tiba-tiba",
+     "start": 7.539,
+     "end": 8.425
+    },
+    {
+     "text": "tak",
+     "start": 8.425,
+     "end": 8.647
+    },
+    {
+     "text": "boleh",
+     "start": 8.647,
+     "end": 9.19
+    },
+    {
+     "text": "detect",
+     "start": 9.19,
+     "end": 9.579
+    },
+    {
+     "text": "apa-apa.",
+     "start": 9.579,
+     "end": 10.079
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Korang sentuh skrin phone, tapi takde apa-apa jadi. Sebab skrin tu sendiri sebenarnya sensor.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 10.429,
+   "file_dur": 6.191,
+   "speech_start": 10.429,
+   "speech_end": 16.492,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Korang",
+     "start": 10.429,
+     "end": 10.812
+    },
+    {
+     "text": "sentuh",
+     "start": 10.812,
+     "end": 11.194
+    },
+    {
+     "text": "skrin",
+     "start": 11.194,
+     "end": 11.522
+    },
+    {
+     "text": "phone,",
+     "start": 11.522,
+     "end": 11.905
+    },
+    {
+     "text": "tapi",
+     "start": 12.14,
+     "end": 12.441
+    },
+    {
+     "text": "takde",
+     "start": 12.441,
+     "end": 12.802
+    },
+    {
+     "text": "apa-apa",
+     "start": 12.802,
+     "end": 13.283
+    },
+    {
+     "text": "jadi.",
+     "start": 13.283,
+     "end": 13.644
+    },
+    {
+     "text": "Sebab",
+     "start": 13.965,
+     "end": 14.326
+    },
+    {
+     "text": "skrin",
+     "start": 14.326,
+     "end": 14.687
+    },
+    {
+     "text": "tu",
+     "start": 14.687,
+     "end": 14.868
+    },
+    {
+     "text": "sendiri",
+     "start": 14.868,
+     "end": 15.349
+    },
+    {
+     "text": "sebenarnya",
+     "start": 15.349,
+     "end": 16.01
+    },
+    {
+     "text": "sensor.",
+     "start": 16.01,
+     "end": 16.492
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "pintu",
+   "text": "Pintu automatik kat mall pun tak terbukak, sebab dia dah tak boleh nampak korang.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 16.842,
+   "file_dur": 4.911,
+   "speech_start": 16.842,
+   "speech_end": 21.598,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Pintu",
+     "start": 16.842,
+     "end": 17.144
+    },
+    {
+     "text": "automatik",
+     "start": 17.144,
+     "end": 17.648
+    },
+    {
+     "text": "kat",
+     "start": 17.648,
+     "end": 17.849
+    },
+    {
+     "text": "mall",
+     "start": 17.849,
+     "end": 18.101
+    },
+    {
+     "text": "pun",
+     "start": 18.101,
+     "end": 18.302
+    },
+    {
+     "text": "tak",
+     "start": 18.302,
+     "end": 18.504
+    },
+    {
+     "text": "terbukak,",
+     "start": 18.504,
+     "end": 19.007
+    },
+    {
+     "text": "sebab",
+     "start": 19.007,
+     "end": 19.741
+    },
+    {
+     "text": "dia",
+     "start": 19.741,
+     "end": 19.942
+    },
+    {
+     "text": "dah",
+     "start": 19.942,
+     "end": 20.339
+    },
+    {
+     "text": "tak",
+     "start": 20.339,
+     "end": 20.541
+    },
+    {
+     "text": "boleh",
+     "start": 20.541,
+     "end": 20.843
+    },
+    {
+     "text": "nampak",
+     "start": 20.843,
+     "end": 21.195
+    },
+    {
+     "text": "korang.",
+     "start": 21.195,
+     "end": 21.598
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "parking",
+   "text": "Kereta yang tengah undur pun, sensor parking tu diam je... sampailah, dum! Terlanggar.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 21.948,
+   "file_dur": 6.687,
+   "speech_start": 21.948,
+   "speech_end": 28.471,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kereta",
+     "start": 21.948,
+     "end": 22.347
+    },
+    {
+     "text": "yang",
+     "start": 22.347,
+     "end": 22.632
+    },
+    {
+     "text": "tengah",
+     "start": 22.632,
+     "end": 23.031
+    },
+    {
+     "text": "undur",
+     "start": 23.031,
+     "end": 23.373
+    },
+    {
+     "text": "pun,",
+     "start": 23.373,
+     "end": 23.658
+    },
+    {
+     "text": "sensor",
+     "start": 23.779,
+     "end": 24.225
+    },
+    {
+     "text": "parking",
+     "start": 24.225,
+     "end": 24.735
+    },
+    {
+     "text": "tu",
+     "start": 24.735,
+     "end": 24.926
+    },
+    {
+     "text": "diam",
+     "start": 24.926,
+     "end": 25.244
+    },
+    {
+     "text": "je...",
+     "start": 25.244,
+     "end": 25.627
+    },
+    {
+     "text": "sampailah,",
+     "start": 25.964,
+     "end": 26.869
+    },
+    {
+     "text": "dum!",
+     "start": 27.143,
+     "end": 27.482
+    },
+    {
+     "text": "Terlanggar.",
+     "start": 27.884,
+     "end": 28.471
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "dapur",
+   "text": "Kat dapur pulak, alarm asap senyap je, walaupun asap dah penuh satu rumah.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 28.821,
+   "file_dur": 5.486,
+   "speech_start": 28.821,
+   "speech_end": 34.083,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kat",
+     "start": 28.821,
+     "end": 29.046
+    },
+    {
+     "text": "dapur",
+     "start": 29.046,
+     "end": 29.382
+    },
+    {
+     "text": "pulak,",
+     "start": 29.382,
+     "end": 29.775
+    },
+    {
+     "text": "alarm",
+     "start": 30.074,
+     "end": 30.522
+    },
+    {
+     "text": "asap",
+     "start": 30.522,
+     "end": 30.895
+    },
+    {
+     "text": "senyap",
+     "start": 30.895,
+     "end": 31.418
+    },
+    {
+     "text": "je,",
+     "start": 31.418,
+     "end": 31.716
+    },
+    {
+     "text": "walaupun",
+     "start": 32.022,
+     "end": 32.537
+    },
+    {
+     "text": "asap",
+     "start": 32.537,
+     "end": 32.823
+    },
+    {
+     "text": "dah",
+     "start": 32.823,
+     "end": 33.052
+    },
+    {
+     "text": "penuh",
+     "start": 33.052,
+     "end": 33.396
+    },
+    {
+     "text": "satu",
+     "start": 33.396,
+     "end": 33.682
+    },
+    {
+     "text": "rumah.",
+     "start": 33.682,
+     "end": 34.083
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "langit",
+   "text": "Kapal terbang kat atas sana pun, tak tahu dia tengah terbang setinggi mana.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 34.433,
+   "file_dur": 4.206,
+   "speech_start": 34.433,
+   "speech_end": 38.48,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kapal",
+     "start": 34.433,
+     "end": 34.775
+    },
+    {
+     "text": "terbang",
+     "start": 34.775,
+     "end": 35.231
+    },
+    {
+     "text": "kat",
+     "start": 35.231,
+     "end": 35.459
+    },
+    {
+     "text": "atas",
+     "start": 35.459,
+     "end": 35.745
+    },
+    {
+     "text": "sana",
+     "start": 35.745,
+     "end": 36.03
+    },
+    {
+     "text": "pun,",
+     "start": 36.03,
+     "end": 36.315
+    },
+    {
+     "text": "tak",
+     "start": 36.478,
+     "end": 36.664
+    },
+    {
+     "text": "tahu",
+     "start": 36.664,
+     "end": 36.897
+    },
+    {
+     "text": "dia",
+     "start": 36.897,
+     "end": 37.083
+    },
+    {
+     "text": "tengah",
+     "start": 37.083,
+     "end": 37.409
+    },
+    {
+     "text": "terbang",
+     "start": 37.409,
+     "end": 37.781
+    },
+    {
+     "text": "setinggi",
+     "start": 37.781,
+     "end": 38.2
+    },
+    {
+     "text": "mana.",
+     "start": 38.2,
+     "end": 38.48
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi sensor ni sebenarnya apa? Kenapa semua benda bergantung kat dia?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 38.93,
+   "file_dur": 4.441,
+   "speech_start": 38.93,
+   "speech_end": 43.228,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 38.93,
+     "end": 39.2
+    },
+    {
+     "text": "sensor",
+     "start": 39.2,
+     "end": 39.746
+    },
+    {
+     "text": "ni",
+     "start": 39.746,
+     "end": 39.907
+    },
+    {
+     "text": "sebenarnya",
+     "start": 39.907,
+     "end": 40.501
+    },
+    {
+     "text": "apa?",
+     "start": 40.501,
+     "end": 40.771
+    },
+    {
+     "text": "Kenapa",
+     "start": 40.771,
+     "end": 41.502
+    },
+    {
+     "text": "semua",
+     "start": 41.502,
+     "end": 41.825
+    },
+    {
+     "text": "benda",
+     "start": 41.825,
+     "end": 42.149
+    },
+    {
+     "text": "bergantung",
+     "start": 42.149,
+     "end": 42.742
+    },
+    {
+     "text": "kat",
+     "start": 42.742,
+     "end": 42.958
+    },
+    {
+     "text": "dia?",
+     "start": 42.958,
+     "end": 43.228
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "deria",
+   "text": "Sensor ni macam deria untuk mesin. Mata, telinga, kulit... tapi dalam bentuk cip kecik.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 43.678,
+   "file_dur": 7.157,
+   "speech_start": 43.678,
+   "speech_end": 50.575,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sensor",
+     "start": 43.678,
+     "end": 44.142
+    },
+    {
+     "text": "ni",
+     "start": 44.142,
+     "end": 44.341
+    },
+    {
+     "text": "macam",
+     "start": 44.341,
+     "end": 44.738
+    },
+    {
+     "text": "deria",
+     "start": 44.738,
+     "end": 45.136
+    },
+    {
+     "text": "untuk",
+     "start": 45.136,
+     "end": 45.533
+    },
+    {
+     "text": "mesin.",
+     "start": 45.533,
+     "end": 45.997
+    },
+    {
+     "text": "Mata,",
+     "start": 45.997,
+     "end": 46.967
+    },
+    {
+     "text": "telinga,",
+     "start": 46.967,
+     "end": 47.563
+    },
+    {
+     "text": "kulit...",
+     "start": 47.563,
+     "end": 48.159
+    },
+    {
+     "text": "tapi",
+     "start": 48.159,
+     "end": 48.491
+    },
+    {
+     "text": "dalam",
+     "start": 48.491,
+     "end": 49.382
+    },
+    {
+     "text": "bentuk",
+     "start": 49.382,
+     "end": 49.846
+    },
+    {
+     "text": "cip",
+     "start": 49.846,
+     "end": 50.111
+    },
+    {
+     "text": "kecik.",
+     "start": 50.111,
+     "end": 50.575
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "isyarat",
+   "text": "Dia tukar cahaya, sentuhan, haba dan gerakan jadi isyarat elektrik, yang cip boleh faham.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 50.925,
+   "file_dur": 6.609,
+   "speech_start": 50.925,
+   "speech_end": 57.365,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dia",
+     "start": 50.925,
+     "end": 51.196
+    },
+    {
+     "text": "tukar",
+     "start": 51.196,
+     "end": 51.602
+    },
+    {
+     "text": "cahaya,",
+     "start": 51.602,
+     "end": 52.144
+    },
+    {
+     "text": "sentuhan,",
+     "start": 52.302,
+     "end": 53.125
+    },
+    {
+     "text": "haba",
+     "start": 53.264,
+     "end": 53.573
+    },
+    {
+     "text": "dan",
+     "start": 53.573,
+     "end": 53.821
+    },
+    {
+     "text": "gerakan",
+     "start": 53.821,
+     "end": 54.315
+    },
+    {
+     "text": "jadi",
+     "start": 54.315,
+     "end": 54.625
+    },
+    {
+     "text": "isyarat",
+     "start": 54.625,
+     "end": 55.119
+    },
+    {
+     "text": "elektrik,",
+     "start": 55.119,
+     "end": 55.738
+    },
+    {
+     "text": "yang",
+     "start": 56.082,
+     "end": 56.373
+    },
+    {
+     "text": "cip",
+     "start": 56.373,
+     "end": 56.607
+    },
+    {
+     "text": "boleh",
+     "start": 56.607,
+     "end": 56.957
+    },
+    {
+     "text": "faham.",
+     "start": 56.957,
+     "end": 57.365
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "otak",
+   "text": "Tanpa sensor, komputer yang paling pandai pun... ibarat macam otak yang takde mata. Dia tak tahu langsung apa jadi kat luar.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 57.715,
+   "file_dur": 8.359,
+   "speech_start": 57.715,
+   "speech_end": 65.865,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tanpa",
+     "start": 57.715,
+     "end": 58.043
+    },
+    {
+     "text": "sensor,",
+     "start": 58.043,
+     "end": 58.481
+    },
+    {
+     "text": "komputer",
+     "start": 58.481,
+     "end": 59.264
+    },
+    {
+     "text": "yang",
+     "start": 59.264,
+     "end": 59.538
+    },
+    {
+     "text": "paling",
+     "start": 59.538,
+     "end": 59.921
+    },
+    {
+     "text": "pandai",
+     "start": 59.921,
+     "end": 60.304
+    },
+    {
+     "text": "pun...",
+     "start": 60.304,
+     "end": 60.687
+    },
+    {
+     "text": "ibarat",
+     "start": 60.687,
+     "end": 61.456
+    },
+    {
+     "text": "macam",
+     "start": 61.456,
+     "end": 61.785
+    },
+    {
+     "text": "otak",
+     "start": 61.785,
+     "end": 62.058
+    },
+    {
+     "text": "yang",
+     "start": 62.058,
+     "end": 62.606
+    },
+    {
+     "text": "takde",
+     "start": 62.606,
+     "end": 62.934
+    },
+    {
+     "text": "mata.",
+     "start": 62.934,
+     "end": 63.262
+    },
+    {
+     "text": "Dia",
+     "start": 63.262,
+     "end": 63.481
+    },
+    {
+     "text": "tak",
+     "start": 63.481,
+     "end": 64.06
+    },
+    {
+     "text": "tahu",
+     "start": 64.06,
+     "end": 64.333
+    },
+    {
+     "text": "langsung",
+     "start": 64.333,
+     "end": 64.826
+    },
+    {
+     "text": "apa",
+     "start": 64.826,
+     "end": 65.045
+    },
+    {
+     "text": "jadi",
+     "start": 65.045,
+     "end": 65.318
+    },
+    {
+     "text": "kat",
+     "start": 65.318,
+     "end": 65.537
+    },
+    {
+     "text": "luar.",
+     "start": 65.537,
+     "end": 65.865
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau sensor jadi buta, benda apa yang korang paling risau? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 66.265,
+   "file_dur": 4.598,
+   "speech_start": 66.265,
+   "speech_end": 70.724,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 66.265,
+     "end": 66.646
+    },
+    {
+     "text": "sensor",
+     "start": 66.646,
+     "end": 67.09
+    },
+    {
+     "text": "jadi",
+     "start": 67.09,
+     "end": 67.407
+    },
+    {
+     "text": "buta,",
+     "start": 67.407,
+     "end": 67.787
+    },
+    {
+     "text": "benda",
+     "start": 68.101,
+     "end": 68.367
+    },
+    {
+     "text": "apa",
+     "start": 68.367,
+     "end": 68.544
+    },
+    {
+     "text": "yang",
+     "start": 68.544,
+     "end": 68.766
+    },
+    {
+     "text": "korang",
+     "start": 68.766,
+     "end": 69.076
+    },
+    {
+     "text": "paling",
+     "start": 69.076,
+     "end": 69.386
+    },
+    {
+     "text": "risau?",
+     "start": 69.386,
+     "end": 69.696
+    },
+    {
+     "text": "Komen",
+     "start": 70.103,
+     "end": 70.389
+    },
+    {
+     "text": "bawah!",
+     "start": 70.389,
+     "end": 70.724
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 4.19
+  },
+  {
+   "id": "bandar",
+   "start": 4.19,
+   "lines": [
+    2
+   ],
+   "duration": 6.06
+  },
+  {
+   "id": "phone",
+   "start": 10.25,
+   "lines": [
+    3
+   ],
+   "duration": 6.42
+  },
+  {
+   "id": "pintu",
+   "start": 16.67,
+   "lines": [
+    4
+   ],
+   "duration": 5.1
+  },
+  {
+   "id": "parking",
+   "start": 21.77,
+   "lines": [
+    5
+   ],
+   "duration": 6.88
+  },
+  {
+   "id": "dapur",
+   "start": 28.65,
+   "lines": [
+    6
+   ],
+   "duration": 5.61
+  },
+  {
+   "id": "langit",
+   "start": 34.26,
+   "lines": [
+    7
+   ],
+   "duration": 4.44
+  },
+  {
+   "id": "soalan",
+   "start": 38.7,
+   "lines": [
+    8
+   ],
+   "duration": 4.75
+  },
+  {
+   "id": "deria",
+   "start": 43.45,
+   "lines": [
+    9
+   ],
+   "duration": 7.3
+  },
+  {
+   "id": "isyarat",
+   "start": 50.75,
+   "lines": [
+    10
+   ],
+   "duration": 6.79
+  },
+  {
+   "id": "otak",
+   "start": 57.54,
+   "lines": [
+    11
+   ],
+   "duration": 8.52
+  },
+  {
+   "id": "akhir",
+   "start": 66.06,
+   "lines": [
+    12
+   ],
+   "duration": 6.16
+  }
+ ]
+}
