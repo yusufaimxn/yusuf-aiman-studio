@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #11. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #11 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar senja, ikon bateri penuh terapung
+YUSUF (misteri): Apa Jadi Kalau Semua Bateri dalam Dunia ni Hilang?
+# scene lesap | Bateri kecil keluar dari semua benda dan hancur jadi debu
+YUSUF (berat): Bayangkan, dalam satu saat je, semua bateri lesap. Dari phone, laptop, sampailah ke kereta.
+# scene phone | Meja kerja, phone besar, skrin padam
+YUSUF (terkejut): Phone korang terus jadi gelap, walaupun baru je charge penuh tadi.
+# scene laptop | Meja sama, laptop berwayar, plug tercabut
+YUSUF (risau): Laptop pulak hanya hidup bila wayar dicucuk. Cabut je, terus mati.
+# scene kereta | Jalan raya, EV kaku, kereta minyak tak boleh start
+YUSUF (pelik): Kereta elektrik pulak kaku tepi jalan. Kereta minyak pun tak boleh nak start, sebab enjin perlukan bateri untuk hidup.
+# scene rumah | Rumah cut-away, remote, jam, pengesan asap
+YUSUF (sunyi): Dekat rumah pulak, remote, jam dinding, alat pengesan asap... semuanya senyap.
+# scene hospital | Bandar malam, hospital, lampu kecemasan gagal
+YUSUF (seram): Dan bila elektrik terputus waktu malam, lampu kecemasan dan backup hospital pun tak menyala.
+# scene soalan | Bandar gelap dari atas, bateri bergaris + tanda soal
+YUSUF (suspen): Tapi apa sebenarnya yang ada dalam bateri ni, sampai semua benda bergantung pada dia?
+# scene dalam | Bateri gergasi cut-away, lapisan kimia menyala
+YUSUF (twist): Ramai ingat bateri ni simpan elektrik. Sebenarnya, dia simpan bahan kimia.
+# scene ion | Ion bergerak, elektron ikut wayar, mentol menyala
+YUSUF (kagum): Bila bateri disambung, ion kecik dalam tu bergerak, dan tolak elektron keluar ikut wayar. Tulah elektrik.
+# scene botol | Tarik keluar ke bandar menyala balik
+YUSUF (kagum): Jadi bateri ni macam tenaga dalam botol, yang buat dunia kita boleh bergerak tanpa wayar.
+# scene akhir | Yusuf CTA
+YUSUF (ceria): Kalau bateri hilang esok, gadget mana yang korang paling akan risau? Komen bawah!

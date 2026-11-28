@@ -1,0 +1,1061 @@
+{
+ "total": 71.61,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Semua Bateri dalam Dunia ni Hilang?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.474,
+   "speech_start": 0.2,
+   "speech_end": 3.535,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.462
+    },
+    {
+     "text": "Jadi",
+     "start": 0.462,
+     "end": 0.788
+    },
+    {
+     "text": "Kalau",
+     "start": 0.788,
+     "end": 1.181
+    },
+    {
+     "text": "Semua",
+     "start": 1.181,
+     "end": 1.573
+    },
+    {
+     "text": "Bateri",
+     "start": 1.573,
+     "end": 2.031
+    },
+    {
+     "text": "dalam",
+     "start": 2.031,
+     "end": 2.423
+    },
+    {
+     "text": "Dunia",
+     "start": 2.423,
+     "end": 2.815
+    },
+    {
+     "text": "ni",
+     "start": 2.815,
+     "end": 3.011
+    },
+    {
+     "text": "Hilang?",
+     "start": 3.011,
+     "end": 3.535
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "lesap",
+   "text": "Bayangkan, dalam satu saat je, semua bateri lesap. Dari phone, laptop, sampailah ke kereta.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.935,
+   "file_dur": 7.393,
+   "speech_start": 3.935,
+   "speech_end": 11.158,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bayangkan,",
+     "start": 3.935,
+     "end": 4.608
+    },
+    {
+     "text": "dalam",
+     "start": 4.608,
+     "end": 5.287
+    },
+    {
+     "text": "satu",
+     "start": 5.287,
+     "end": 5.593
+    },
+    {
+     "text": "saat",
+     "start": 5.593,
+     "end": 5.899
+    },
+    {
+     "text": "je,",
+     "start": 5.899,
+     "end": 6.144
+    },
+    {
+     "text": "semua",
+     "start": 6.144,
+     "end": 6.733
+    },
+    {
+     "text": "bateri",
+     "start": 6.733,
+     "end": 7.161
+    },
+    {
+     "text": "lesap.",
+     "start": 7.161,
+     "end": 7.589
+    },
+    {
+     "text": "Dari",
+     "start": 7.589,
+     "end": 8.357
+    },
+    {
+     "text": "phone,",
+     "start": 8.357,
+     "end": 8.786
+    },
+    {
+     "text": "laptop,",
+     "start": 8.786,
+     "end": 9.873
+    },
+    {
+     "text": "sampailah",
+     "start": 9.873,
+     "end": 10.485
+    },
+    {
+     "text": "ke",
+     "start": 10.485,
+     "end": 10.669
+    },
+    {
+     "text": "kereta.",
+     "start": 10.669,
+     "end": 11.158
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Phone korang terus jadi gelap, walaupun baru je charge penuh tadi.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 11.508,
+   "file_dur": 4.049,
+   "speech_start": 11.508,
+   "speech_end": 15.371,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Phone",
+     "start": 11.508,
+     "end": 11.807
+    },
+    {
+     "text": "korang",
+     "start": 11.807,
+     "end": 12.156
+    },
+    {
+     "text": "terus",
+     "start": 12.156,
+     "end": 12.581
+    },
+    {
+     "text": "jadi",
+     "start": 12.581,
+     "end": 12.83
+    },
+    {
+     "text": "gelap,",
+     "start": 12.83,
+     "end": 13.576
+    },
+    {
+     "text": "walaupun",
+     "start": 13.576,
+     "end": 14.025
+    },
+    {
+     "text": "baru",
+     "start": 14.025,
+     "end": 14.274
+    },
+    {
+     "text": "je",
+     "start": 14.274,
+     "end": 14.423
+    },
+    {
+     "text": "charge",
+     "start": 14.423,
+     "end": 14.773
+    },
+    {
+     "text": "penuh",
+     "start": 14.773,
+     "end": 15.072
+    },
+    {
+     "text": "tadi.",
+     "start": 15.072,
+     "end": 15.371
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "laptop",
+   "text": "Laptop pulak hanya hidup bila wayar dicucuk. Cabut je, terus mati.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 15.721,
+   "file_dur": 4.833,
+   "speech_start": 15.721,
+   "speech_end": 20.414,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Laptop",
+     "start": 15.721,
+     "end": 16.257
+    },
+    {
+     "text": "pulak",
+     "start": 16.257,
+     "end": 16.604
+    },
+    {
+     "text": "hanya",
+     "start": 16.604,
+     "end": 16.95
+    },
+    {
+     "text": "hidup",
+     "start": 16.95,
+     "end": 17.297
+    },
+    {
+     "text": "bila",
+     "start": 17.297,
+     "end": 17.586
+    },
+    {
+     "text": "wayar",
+     "start": 17.586,
+     "end": 17.932
+    },
+    {
+     "text": "dicucuk.",
+     "start": 17.932,
+     "end": 18.894
+    },
+    {
+     "text": "Cabut",
+     "start": 18.894,
+     "end": 19.24
+    },
+    {
+     "text": "je,",
+     "start": 19.24,
+     "end": 19.471
+    },
+    {
+     "text": "terus",
+     "start": 19.471,
+     "end": 20.067
+    },
+    {
+     "text": "mati.",
+     "start": 20.067,
+     "end": 20.414
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "kereta",
+   "text": "Kereta elektrik pulak kaku tepi jalan. Kereta minyak pun tak boleh nak start, sebab enjin perlukan bateri untuk hidup.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 20.764,
+   "file_dur": 7.549,
+   "speech_start": 20.764,
+   "speech_end": 28.111,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kereta",
+     "start": 20.764,
+     "end": 21.147
+    },
+    {
+     "text": "elektrik",
+     "start": 21.147,
+     "end": 21.638
+    },
+    {
+     "text": "pulak",
+     "start": 21.638,
+     "end": 21.966
+    },
+    {
+     "text": "kaku",
+     "start": 21.966,
+     "end": 22.402
+    },
+    {
+     "text": "tepi",
+     "start": 22.402,
+     "end": 22.675
+    },
+    {
+     "text": "jalan.",
+     "start": 22.675,
+     "end": 23.058
+    },
+    {
+     "text": "Kereta",
+     "start": 23.058,
+     "end": 23.762
+    },
+    {
+     "text": "minyak",
+     "start": 23.762,
+     "end": 24.145
+    },
+    {
+     "text": "pun",
+     "start": 24.145,
+     "end": 24.363
+    },
+    {
+     "text": "tak",
+     "start": 24.363,
+     "end": 24.582
+    },
+    {
+     "text": "boleh",
+     "start": 24.582,
+     "end": 24.91
+    },
+    {
+     "text": "nak",
+     "start": 24.91,
+     "end": 25.128
+    },
+    {
+     "text": "start,",
+     "start": 25.128,
+     "end": 25.87
+    },
+    {
+     "text": "sebab",
+     "start": 25.87,
+     "end": 26.198
+    },
+    {
+     "text": "enjin",
+     "start": 26.198,
+     "end": 26.526
+    },
+    {
+     "text": "perlukan",
+     "start": 26.526,
+     "end": 27.018
+    },
+    {
+     "text": "bateri",
+     "start": 27.018,
+     "end": 27.401
+    },
+    {
+     "text": "untuk",
+     "start": 27.401,
+     "end": 27.728
+    },
+    {
+     "text": "hidup.",
+     "start": 27.728,
+     "end": 28.111
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "rumah",
+   "text": "Dekat rumah pulak, remote, jam dinding, alat pengesan asap... semuanya senyap.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 28.461,
+   "file_dur": 6.034,
+   "speech_start": 28.461,
+   "speech_end": 34.152,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 28.461,
+     "end": 28.826
+    },
+    {
+     "text": "rumah",
+     "start": 28.826,
+     "end": 29.192
+    },
+    {
+     "text": "pulak,",
+     "start": 29.192,
+     "end": 29.933
+    },
+    {
+     "text": "remote,",
+     "start": 29.933,
+     "end": 30.601
+    },
+    {
+     "text": "jam",
+     "start": 30.601,
+     "end": 30.845
+    },
+    {
+     "text": "dinding,",
+     "start": 30.845,
+     "end": 31.393
+    },
+    {
+     "text": "alat",
+     "start": 31.393,
+     "end": 31.698
+    },
+    {
+     "text": "pengesan",
+     "start": 31.698,
+     "end": 32.246
+    },
+    {
+     "text": "asap...",
+     "start": 32.246,
+     "end": 32.733
+    },
+    {
+     "text": "semuanya",
+     "start": 32.733,
+     "end": 33.664
+    },
+    {
+     "text": "senyap.",
+     "start": 33.664,
+     "end": 34.152
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "hospital",
+   "text": "Dan bila elektrik terputus waktu malam, lampu kecemasan dan backup hospital pun tak menyala.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 34.502,
+   "file_dur": 5.799,
+   "speech_start": 34.502,
+   "speech_end": 40.155,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 34.502,
+     "end": 34.731
+    },
+    {
+     "text": "bila",
+     "start": 34.731,
+     "end": 35.017
+    },
+    {
+     "text": "elektrik",
+     "start": 35.017,
+     "end": 35.533
+    },
+    {
+     "text": "terputus",
+     "start": 35.533,
+     "end": 36.048
+    },
+    {
+     "text": "waktu",
+     "start": 36.048,
+     "end": 36.391
+    },
+    {
+     "text": "malam,",
+     "start": 36.391,
+     "end": 36.792
+    },
+    {
+     "text": "lampu",
+     "start": 37.084,
+     "end": 37.431
+    },
+    {
+     "text": "kecemasan",
+     "start": 37.431,
+     "end": 38.011
+    },
+    {
+     "text": "dan",
+     "start": 38.011,
+     "end": 38.243
+    },
+    {
+     "text": "backup",
+     "start": 38.243,
+     "end": 38.648
+    },
+    {
+     "text": "hospital",
+     "start": 38.648,
+     "end": 39.17
+    },
+    {
+     "text": "pun",
+     "start": 39.17,
+     "end": 39.402
+    },
+    {
+     "text": "tak",
+     "start": 39.402,
+     "end": 39.633
+    },
+    {
+     "text": "menyala.",
+     "start": 39.633,
+     "end": 40.155
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi apa sebenarnya yang ada dalam bateri ni, sampai semua benda bergantung pada dia?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 40.605,
+   "file_dur": 5.799,
+   "speech_start": 40.605,
+   "speech_end": 46.242,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 40.605,
+     "end": 40.893
+    },
+    {
+     "text": "apa",
+     "start": 40.893,
+     "end": 41.124
+    },
+    {
+     "text": "sebenarnya",
+     "start": 41.124,
+     "end": 42.15
+    },
+    {
+     "text": "yang",
+     "start": 42.15,
+     "end": 42.438
+    },
+    {
+     "text": "ada",
+     "start": 42.438,
+     "end": 42.668
+    },
+    {
+     "text": "dalam",
+     "start": 42.668,
+     "end": 43.014
+    },
+    {
+     "text": "bateri",
+     "start": 43.014,
+     "end": 43.418
+    },
+    {
+     "text": "ni,",
+     "start": 43.418,
+     "end": 43.648
+    },
+    {
+     "text": "sampai",
+     "start": 43.648,
+     "end": 44.339
+    },
+    {
+     "text": "semua",
+     "start": 44.339,
+     "end": 44.685
+    },
+    {
+     "text": "benda",
+     "start": 44.685,
+     "end": 45.031
+    },
+    {
+     "text": "bergantung",
+     "start": 45.031,
+     "end": 45.665
+    },
+    {
+     "text": "pada",
+     "start": 45.665,
+     "end": 45.953
+    },
+    {
+     "text": "dia?",
+     "start": 45.953,
+     "end": 46.242
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "dalam",
+   "text": "Ramai ingat bateri ni simpan elektrik. Sebenarnya, dia simpan bahan kimia.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 46.692,
+   "file_dur": 5.251,
+   "speech_start": 46.692,
+   "speech_end": 51.778,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Ramai",
+     "start": 46.692,
+     "end": 47.062
+    },
+    {
+     "text": "ingat",
+     "start": 47.062,
+     "end": 47.433
+    },
+    {
+     "text": "bateri",
+     "start": 47.433,
+     "end": 47.865
+    },
+    {
+     "text": "ni",
+     "start": 47.865,
+     "end": 48.05
+    },
+    {
+     "text": "simpan",
+     "start": 48.05,
+     "end": 48.482
+    },
+    {
+     "text": "elektrik.",
+     "start": 48.482,
+     "end": 49.556
+    },
+    {
+     "text": "Sebenarnya,",
+     "start": 49.556,
+     "end": 50.297
+    },
+    {
+     "text": "dia",
+     "start": 50.297,
+     "end": 50.544
+    },
+    {
+     "text": "simpan",
+     "start": 50.544,
+     "end": 50.976
+    },
+    {
+     "text": "bahan",
+     "start": 50.976,
+     "end": 51.346
+    },
+    {
+     "text": "kimia.",
+     "start": 51.346,
+     "end": 51.778
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "ion",
+   "text": "Bila bateri disambung, ion kecik dalam tu bergerak, dan tolak elektron keluar ikut wayar. Tulah elektrik.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 52.128,
+   "file_dur": 6.922,
+   "speech_start": 52.128,
+   "speech_end": 58.838,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bila",
+     "start": 52.128,
+     "end": 52.437
+    },
+    {
+     "text": "bateri",
+     "start": 52.437,
+     "end": 52.869
+    },
+    {
+     "text": "disambung,",
+     "start": 52.869,
+     "end": 53.548
+    },
+    {
+     "text": "ion",
+     "start": 53.808,
+     "end": 54.013
+    },
+    {
+     "text": "kecik",
+     "start": 54.013,
+     "end": 54.32
+    },
+    {
+     "text": "dalam",
+     "start": 54.32,
+     "end": 54.627
+    },
+    {
+     "text": "tu",
+     "start": 54.627,
+     "end": 54.781
+    },
+    {
+     "text": "bergerak,",
+     "start": 54.781,
+     "end": 55.292
+    },
+    {
+     "text": "dan",
+     "start": 55.636,
+     "end": 55.863
+    },
+    {
+     "text": "tolak",
+     "start": 55.863,
+     "end": 56.204
+    },
+    {
+     "text": "elektron",
+     "start": 56.204,
+     "end": 56.714
+    },
+    {
+     "text": "keluar",
+     "start": 56.714,
+     "end": 57.111
+    },
+    {
+     "text": "ikut",
+     "start": 57.111,
+     "end": 57.395
+    },
+    {
+     "text": "wayar.",
+     "start": 57.395,
+     "end": 57.792
+    },
+    {
+     "text": "Tulah",
+     "start": 58.174,
+     "end": 58.423
+    },
+    {
+     "text": "elektrik.",
+     "start": 58.423,
+     "end": 58.838
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "botol",
+   "text": "Jadi bateri ni macam tenaga dalam botol, yang buat dunia kita boleh bergerak tanpa wayar.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 59.188,
+   "file_dur": 5.878,
+   "speech_start": 59.188,
+   "speech_end": 64.921,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 59.188,
+     "end": 59.54
+    },
+    {
+     "text": "bateri",
+     "start": 59.54,
+     "end": 60.033
+    },
+    {
+     "text": "ni",
+     "start": 60.033,
+     "end": 60.244
+    },
+    {
+     "text": "macam",
+     "start": 60.244,
+     "end": 60.667
+    },
+    {
+     "text": "tenaga",
+     "start": 60.667,
+     "end": 61.16
+    },
+    {
+     "text": "dalam",
+     "start": 61.16,
+     "end": 61.582
+    },
+    {
+     "text": "botol,",
+     "start": 61.582,
+     "end": 62.075
+    },
+    {
+     "text": "yang",
+     "start": 62.398,
+     "end": 62.656
+    },
+    {
+     "text": "buat",
+     "start": 62.656,
+     "end": 62.913
+    },
+    {
+     "text": "dunia",
+     "start": 62.913,
+     "end": 63.222
+    },
+    {
+     "text": "kita",
+     "start": 63.222,
+     "end": 63.479
+    },
+    {
+     "text": "boleh",
+     "start": 63.479,
+     "end": 63.788
+    },
+    {
+     "text": "bergerak",
+     "start": 63.788,
+     "end": 64.252
+    },
+    {
+     "text": "tanpa",
+     "start": 64.252,
+     "end": 64.561
+    },
+    {
+     "text": "wayar.",
+     "start": 64.561,
+     "end": 64.921
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau bateri hilang esok, gadget mana yang korang paling akan risau? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 65.321,
+   "file_dur": 4.911,
+   "speech_start": 65.321,
+   "speech_end": 70.109,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 65.321,
+     "end": 65.655
+    },
+    {
+     "text": "bateri",
+     "start": 65.655,
+     "end": 66.045
+    },
+    {
+     "text": "hilang",
+     "start": 66.045,
+     "end": 66.434
+    },
+    {
+     "text": "esok,",
+     "start": 66.434,
+     "end": 66.768
+    },
+    {
+     "text": "gadget",
+     "start": 67.056,
+     "end": 67.396
+    },
+    {
+     "text": "mana",
+     "start": 67.396,
+     "end": 67.638
+    },
+    {
+     "text": "yang",
+     "start": 67.638,
+     "end": 67.881
+    },
+    {
+     "text": "korang",
+     "start": 67.881,
+     "end": 68.221
+    },
+    {
+     "text": "paling",
+     "start": 68.221,
+     "end": 68.561
+    },
+    {
+     "text": "akan",
+     "start": 68.561,
+     "end": 68.803
+    },
+    {
+     "text": "risau?",
+     "start": 68.803,
+     "end": 69.143
+    },
+    {
+     "text": "Komen",
+     "start": 69.501,
+     "end": 69.781
+    },
+    {
+     "text": "bawah!",
+     "start": 69.781,
+     "end": 70.109
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.74
+  },
+  {
+   "id": "lesap",
+   "start": 3.74,
+   "lines": [
+    2
+   ],
+   "duration": 7.59
+  },
+  {
+   "id": "phone",
+   "start": 11.33,
+   "lines": [
+    3
+   ],
+   "duration": 4.22
+  },
+  {
+   "id": "laptop",
+   "start": 15.55,
+   "lines": [
+    4
+   ],
+   "duration": 5.04
+  },
+  {
+   "id": "kereta",
+   "start": 20.59,
+   "lines": [
+    5
+   ],
+   "duration": 7.7
+  },
+  {
+   "id": "rumah",
+   "start": 28.29,
+   "lines": [
+    6
+   ],
+   "duration": 6.04
+  },
+  {
+   "id": "hospital",
+   "start": 34.33,
+   "lines": [
+    7
+   ],
+   "duration": 6.05
+  },
+  {
+   "id": "soalan",
+   "start": 40.38,
+   "lines": [
+    8
+   ],
+   "duration": 6.09
+  },
+  {
+   "id": "dalam",
+   "start": 46.47,
+   "lines": [
+    9
+   ],
+   "duration": 5.48
+  },
+  {
+   "id": "ion",
+   "start": 51.95,
+   "lines": [
+    10
+   ],
+   "duration": 7.06
+  },
+  {
+   "id": "botol",
+   "start": 59.01,
+   "lines": [
+    11
+   ],
+   "duration": 6.11
+  },
+  {
+   "id": "akhir",
+   "start": 65.12,
+   "lines": [
+    12
+   ],
+   "duration": 6.49
+  }
+ ]
+}
