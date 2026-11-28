@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #08. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #08 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar siang, semua menyala
+YUSUF (misteri): Apa Jadi Kalau Semua Elektronik dalam Dunia ni Berhenti Berfungsi?
+# scene serentak | Gelombang power-down dari tengah bandar
+YUSUF (berat): Bayangkan phone, kereta, komputer dan mesin... semua tiba tiba mati serentak.
+# scene phone | Phone besar atas meja, skrin padam
+YUSUF (risau): Phone korang terus gelap. Takde call, takde mesej, takde siapa boleh dihubungi.
+# scene kereta | Jalan raya, kereta berhenti, ECU padam
+YUSUF (terkejut): Dekat jalan raya, kereta pun berhenti, sebab enjin kereta moden dikawal oleh komputer.
+# scene gelap | Bandar malam padam satu-satu, lif berhenti
+YUSUF (seram): Waktu malam, satu bandar jadi gelap. Lampu jalan, lif, semua padam.
+# scene air | Pam air berhenti, paip kering
+YUSUF (risau): Paip air pun perlahan-lahan kering, sebab pam air pun guna elektronik.
+# scene hospital | Wad hospital, monitor padam
+YUSUF (sedih): Dekat hospital, mesin yang jaga pesakit pun... tak berfungsi.
+# scene soalan | Bandar gelap dari atas, satu titik + tanda soal
+YUSUF (suspen): Tapi kenapa satu benda kecil macam ni je, boleh hentikan satu dunia?
+# scene cip | Zoom ke papan litar dan cip, arus mengalir
+YUSUF (twist): Sebab dalam setiap elektronik tu, ada satu cip kecik. Cip ni macam otak, yang kawal ke mana elektrik nak mengalir.
+# scene arahan | Cip padam, arus berhenti
+YUSUF (jelas): Jadi bila cip tu berhenti, takde siapa yang akan bagi arahan. Semua benda pun akan terus diam.
+# scene nampak | Bandar menyala semula, titik cip dalam semua benda
+YUSUF (kagum): Jadi sebenarnya, dunia kita ni bergerak sebab cip-cip kecik yang kita tak nampak tu.
+# scene akhir | Yusuf CTA
+YUSUF (ceria): Kalau elektronik mati sehari, benda apa korang paling takut? Komen bawah!
