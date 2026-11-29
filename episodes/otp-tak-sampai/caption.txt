@@ -1,0 +1,5 @@
+Apa Jadi Kalau Kod OTP Tak Pernah Sampai?
+
+Tekan "hantar kod" tapi phone senyap: bank tersekat, bayaran online gagal, phone baru tak boleh sahkan akaun dan reset password pun tak guna. Rupanya OTP ialah kunci kedua, sebab password boleh dicuri, dan kod yang buat korang geram tu yang halang scammer masuk. Korang pernah tak tunggu OTP yang tak sampai-sampai? Komen bawah!
+
+#otp #apajadikalau #teknologi

@@ -1,0 +1,1101 @@
+{
+ "total": 74.35,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Kod OTP Tak Pernah Sampai?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.239,
+   "speech_start": 0.2,
+   "speech_end": 3.283,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.494
+    },
+    {
+     "text": "Jadi",
+     "start": 0.494,
+     "end": 0.861
+    },
+    {
+     "text": "Kalau",
+     "start": 0.861,
+     "end": 1.301
+    },
+    {
+     "text": "Kod",
+     "start": 1.301,
+     "end": 1.595
+    },
+    {
+     "text": "OTP",
+     "start": 1.595,
+     "end": 1.888
+    },
+    {
+     "text": "Tak",
+     "start": 1.888,
+     "end": 2.182
+    },
+    {
+     "text": "Pernah",
+     "start": 2.182,
+     "end": 2.696
+    },
+    {
+     "text": "Sampai?",
+     "start": 2.696,
+     "end": 3.283
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "senyap",
+   "text": "Bayangkan, setiap kali korang tekan hantar kod... phone korang senyap. Takde mesej langsung.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.683,
+   "file_dur": 6.191,
+   "speech_start": 3.683,
+   "speech_end": 9.748,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan,",
+     "start": 3.683,
+     "end": 4.35
+    },
+    {
+     "text": "setiap",
+     "start": 4.729,
+     "end": 5.094
+    },
+    {
+     "text": "kali",
+     "start": 5.094,
+     "end": 5.356
+    },
+    {
+     "text": "korang",
+     "start": 5.356,
+     "end": 5.721
+    },
+    {
+     "text": "tekan",
+     "start": 5.721,
+     "end": 6.035
+    },
+    {
+     "text": "hantar",
+     "start": 6.035,
+     "end": 6.401
+    },
+    {
+     "text": "kod...",
+     "start": 6.401,
+     "end": 6.766
+    },
+    {
+     "text": "phone",
+     "start": 7.357,
+     "end": 7.603
+    },
+    {
+     "text": "korang",
+     "start": 7.603,
+     "end": 7.89
+    },
+    {
+     "text": "senyap.",
+     "start": 7.89,
+     "end": 8.218
+    },
+    {
+     "text": "Takde",
+     "start": 8.633,
+     "end": 8.937
+    },
+    {
+     "text": "mesej",
+     "start": 8.937,
+     "end": 9.241
+    },
+    {
+     "text": "langsung.",
+     "start": 9.241,
+     "end": 9.748
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "bank",
+   "text": "Nak masuk app bank? Tersekat kat skrin masukkan kod. Duit sendiri pun tak boleh tengok.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 10.098,
+   "file_dur": 5.564,
+   "speech_start": 10.098,
+   "speech_end": 15.48,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Nak",
+     "start": 10.098,
+     "end": 10.302
+    },
+    {
+     "text": "masuk",
+     "start": 10.302,
+     "end": 10.609
+    },
+    {
+     "text": "app",
+     "start": 10.609,
+     "end": 10.814
+    },
+    {
+     "text": "bank?",
+     "start": 10.814,
+     "end": 11.478
+    },
+    {
+     "text": "Tersekat",
+     "start": 11.478,
+     "end": 12.062
+    },
+    {
+     "text": "kat",
+     "start": 12.062,
+     "end": 12.266
+    },
+    {
+     "text": "skrin",
+     "start": 12.266,
+     "end": 12.573
+    },
+    {
+     "text": "masukkan",
+     "start": 12.573,
+     "end": 13.033
+    },
+    {
+     "text": "kod.",
+     "start": 13.033,
+     "end": 13.288
+    },
+    {
+     "text": "Duit",
+     "start": 13.288,
+     "end": 13.947
+    },
+    {
+     "text": "sendiri",
+     "start": 13.947,
+     "end": 14.356
+    },
+    {
+     "text": "pun",
+     "start": 14.356,
+     "end": 14.56
+    },
+    {
+     "text": "tak",
+     "start": 14.56,
+     "end": 14.764
+    },
+    {
+     "text": "boleh",
+     "start": 14.764,
+     "end": 15.071
+    },
+    {
+     "text": "tengok.",
+     "start": 15.071,
+     "end": 15.48
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "online",
+   "text": "Beli barang online, dah sampai bayaran... gagal. Troli tertinggal macam tu je.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 15.83,
+   "file_dur": 6.191,
+   "speech_start": 15.83,
+   "speech_end": 21.859,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Beli",
+     "start": 15.83,
+     "end": 16.506
+    },
+    {
+     "text": "barang",
+     "start": 16.506,
+     "end": 17.453
+    },
+    {
+     "text": "online,",
+     "start": 17.453,
+     "end": 18.535
+    },
+    {
+     "text": "dah",
+     "start": 18.914,
+     "end": 19.02
+    },
+    {
+     "text": "sampai",
+     "start": 19.02,
+     "end": 19.206
+    },
+    {
+     "text": "bayaran...",
+     "start": 19.206,
+     "end": 19.497
+    },
+    {
+     "text": "gagal.",
+     "start": 19.975,
+     "end": 20.876
+    },
+    {
+     "text": "Troli",
+     "start": 21.107,
+     "end": 21.257
+    },
+    {
+     "text": "tertinggal",
+     "start": 21.257,
+     "end": 21.533
+    },
+    {
+     "text": "macam",
+     "start": 21.533,
+     "end": 21.683
+    },
+    {
+     "text": "tu",
+     "start": 21.683,
+     "end": 21.759
+    },
+    {
+     "text": "je.",
+     "start": 21.759,
+     "end": 21.859
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "baru",
+   "text": "Tukar phone baru? Akaun chat, email, semua tak boleh disahkan.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 22.087,
+   "file_dur": 4.754,
+   "speech_start": 22.209,
+   "speech_end": 26.619,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tukar",
+     "start": 22.209,
+     "end": 22.571
+    },
+    {
+     "text": "phone",
+     "start": 22.571,
+     "end": 22.932
+    },
+    {
+     "text": "baru?",
+     "start": 22.932,
+     "end": 23.66
+    },
+    {
+     "text": "Akaun",
+     "start": 23.66,
+     "end": 24.022
+    },
+    {
+     "text": "chat,",
+     "start": 24.022,
+     "end": 24.63
+    },
+    {
+     "text": "email,",
+     "start": 24.63,
+     "end": 25.052
+    },
+    {
+     "text": "semua",
+     "start": 25.052,
+     "end": 25.414
+    },
+    {
+     "text": "tak",
+     "start": 25.414,
+     "end": 25.655
+    },
+    {
+     "text": "boleh",
+     "start": 25.655,
+     "end": 26.016
+    },
+    {
+     "text": "disahkan.",
+     "start": 26.016,
+     "end": 26.619
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "reset",
+   "text": "Lupa password? Butang reset pun tak guna, sebab kodnya tak pernah sampai.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 26.969,
+   "file_dur": 5.068,
+   "speech_start": 26.969,
+   "speech_end": 31.845,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Lupa",
+     "start": 26.969,
+     "end": 27.261
+    },
+    {
+     "text": "password?",
+     "start": 27.261,
+     "end": 27.844
+    },
+    {
+     "text": "Butang",
+     "start": 28.285,
+     "end": 28.684
+    },
+    {
+     "text": "reset",
+     "start": 28.684,
+     "end": 29.027
+    },
+    {
+     "text": "pun",
+     "start": 29.027,
+     "end": 29.256
+    },
+    {
+     "text": "tak",
+     "start": 29.256,
+     "end": 29.484
+    },
+    {
+     "text": "guna,",
+     "start": 29.484,
+     "end": 29.827
+    },
+    {
+     "text": "sebab",
+     "start": 30.151,
+     "end": 30.468
+    },
+    {
+     "text": "kodnya",
+     "start": 30.468,
+     "end": 30.839
+    },
+    {
+     "text": "tak",
+     "start": 30.839,
+     "end": 31.051
+    },
+    {
+     "text": "pernah",
+     "start": 31.051,
+     "end": 31.421
+    },
+    {
+     "text": "sampai.",
+     "start": 31.421,
+     "end": 31.845
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "bandar",
+   "text": "Malam tu, satu bandar penuh orang terkunci luar akaun sendiri.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 32.195,
+   "file_dur": 4.676,
+   "speech_start": 32.195,
+   "speech_end": 36.704,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Malam",
+     "start": 32.195,
+     "end": 32.583
+    },
+    {
+     "text": "tu,",
+     "start": 32.583,
+     "end": 32.842
+    },
+    {
+     "text": "satu",
+     "start": 32.842,
+     "end": 33.457
+    },
+    {
+     "text": "bandar",
+     "start": 33.457,
+     "end": 34.053
+    },
+    {
+     "text": "penuh",
+     "start": 34.053,
+     "end": 34.441
+    },
+    {
+     "text": "orang",
+     "start": 34.441,
+     "end": 34.829
+    },
+    {
+     "text": "terkunci",
+     "start": 34.829,
+     "end": 35.411
+    },
+    {
+     "text": "luar",
+     "start": 35.411,
+     "end": 35.734
+    },
+    {
+     "text": "akaun",
+     "start": 35.734,
+     "end": 36.122
+    },
+    {
+     "text": "sendiri.",
+     "start": 36.122,
+     "end": 36.704
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kejap... macam mana beberapa nombor kecik je boleh kunci seluruh hidup digital kita?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 37.032,
+   "file_dur": 5.721,
+   "speech_start": 37.155,
+   "speech_end": 42.609,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 37.155,
+     "end": 37.425
+    },
+    {
+     "text": "kejap...",
+     "start": 37.425,
+     "end": 38.341
+    },
+    {
+     "text": "macam",
+     "start": 38.341,
+     "end": 38.666
+    },
+    {
+     "text": "mana",
+     "start": 38.666,
+     "end": 38.937
+    },
+    {
+     "text": "beberapa",
+     "start": 38.937,
+     "end": 39.424
+    },
+    {
+     "text": "nombor",
+     "start": 39.424,
+     "end": 39.957
+    },
+    {
+     "text": "kecik",
+     "start": 39.957,
+     "end": 40.282
+    },
+    {
+     "text": "je",
+     "start": 40.282,
+     "end": 40.444
+    },
+    {
+     "text": "boleh",
+     "start": 40.444,
+     "end": 40.769
+    },
+    {
+     "text": "kunci",
+     "start": 40.769,
+     "end": 41.094
+    },
+    {
+     "text": "seluruh",
+     "start": 41.094,
+     "end": 41.527
+    },
+    {
+     "text": "hidup",
+     "start": 41.527,
+     "end": 41.851
+    },
+    {
+     "text": "digital",
+     "start": 41.851,
+     "end": 42.284
+    },
+    {
+     "text": "kita?",
+     "start": 42.284,
+     "end": 42.609
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "kunci",
+   "text": "Ramai ingat password dah cukup. Sebenarnya, password boleh dicuri. Jadi sistem minta kunci kedua, benda yang cuma korang pegang, phone korang.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 43.059,
+   "file_dur": 9.561,
+   "speech_start": 43.059,
+   "speech_end": 52.472,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Ramai",
+     "start": 43.059,
+     "end": 43.399
+    },
+    {
+     "text": "ingat",
+     "start": 43.399,
+     "end": 43.738
+    },
+    {
+     "text": "password",
+     "start": 43.738,
+     "end": 44.248
+    },
+    {
+     "text": "dah",
+     "start": 44.248,
+     "end": 44.474
+    },
+    {
+     "text": "cukup.",
+     "start": 44.474,
+     "end": 44.871
+    },
+    {
+     "text": "Sebenarnya,",
+     "start": 45.235,
+     "end": 46.044
+    },
+    {
+     "text": "password",
+     "start": 46.218,
+     "end": 46.706
+    },
+    {
+     "text": "boleh",
+     "start": 46.706,
+     "end": 47.032
+    },
+    {
+     "text": "dicuri.",
+     "start": 47.032,
+     "end": 47.467
+    },
+    {
+     "text": "Jadi",
+     "start": 47.877,
+     "end": 48.18
+    },
+    {
+     "text": "sistem",
+     "start": 48.18,
+     "end": 48.603
+    },
+    {
+     "text": "minta",
+     "start": 48.603,
+     "end": 48.966
+    },
+    {
+     "text": "kunci",
+     "start": 48.966,
+     "end": 49.329
+    },
+    {
+     "text": "kedua,",
+     "start": 49.329,
+     "end": 49.753
+    },
+    {
+     "text": "benda",
+     "start": 50.037,
+     "end": 50.321
+    },
+    {
+     "text": "yang",
+     "start": 50.321,
+     "end": 50.557
+    },
+    {
+     "text": "cuma",
+     "start": 50.557,
+     "end": 50.794
+    },
+    {
+     "text": "korang",
+     "start": 50.794,
+     "end": 51.125
+    },
+    {
+     "text": "pegang,",
+     "start": 51.125,
+     "end": 51.504
+    },
+    {
+     "text": "phone",
+     "start": 51.804,
+     "end": 52.09
+    },
+    {
+     "text": "korang.",
+     "start": 52.09,
+     "end": 52.472
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "sekali",
+   "text": "Kod tu dibuat untuk sekali guna, hidup sekejap je, lepas tu mati. Kalau kunci kedua tak sampai, sistem pilih untuk tutup pintu.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 52.822,
+   "file_dur": 8.281,
+   "speech_start": 52.822,
+   "speech_end": 60.9,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kod",
+     "start": 52.822,
+     "end": 53.159
+    },
+    {
+     "text": "tu",
+     "start": 53.159,
+     "end": 53.321
+    },
+    {
+     "text": "dibuat",
+     "start": 53.321,
+     "end": 53.698
+    },
+    {
+     "text": "untuk",
+     "start": 53.698,
+     "end": 54.021
+    },
+    {
+     "text": "sekali",
+     "start": 54.021,
+     "end": 54.399
+    },
+    {
+     "text": "guna,",
+     "start": 54.399,
+     "end": 54.947
+    },
+    {
+     "text": "hidup",
+     "start": 54.947,
+     "end": 55.27
+    },
+    {
+     "text": "sekejap",
+     "start": 55.27,
+     "end": 55.701
+    },
+    {
+     "text": "je,",
+     "start": 55.701,
+     "end": 56.127
+    },
+    {
+     "text": "lepas",
+     "start": 56.127,
+     "end": 56.451
+    },
+    {
+     "text": "tu",
+     "start": 56.451,
+     "end": 56.612
+    },
+    {
+     "text": "mati.",
+     "start": 56.612,
+     "end": 57.384
+    },
+    {
+     "text": "Kalau",
+     "start": 57.384,
+     "end": 57.708
+    },
+    {
+     "text": "kunci",
+     "start": 57.708,
+     "end": 58.031
+    },
+    {
+     "text": "kedua",
+     "start": 58.031,
+     "end": 58.354
+    },
+    {
+     "text": "tak",
+     "start": 58.354,
+     "end": 58.57
+    },
+    {
+     "text": "sampai,",
+     "start": 58.57,
+     "end": 59.175
+    },
+    {
+     "text": "sistem",
+     "start": 59.175,
+     "end": 59.552
+    },
+    {
+     "text": "pilih",
+     "start": 59.552,
+     "end": 59.876
+    },
+    {
+     "text": "untuk",
+     "start": 59.876,
+     "end": 60.199
+    },
+    {
+     "text": "tutup",
+     "start": 60.199,
+     "end": 60.522
+    },
+    {
+     "text": "pintu.",
+     "start": 60.522,
+     "end": 60.9
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "scammer",
+   "text": "Jadi kod yang selalu buat korang geram tu, sebenarnya yang halang scammer masuk rumah digital korang.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 61.25,
+   "file_dur": 6.269,
+   "speech_start": 61.25,
+   "speech_end": 67.519,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 61.25,
+     "end": 61.537
+    },
+    {
+     "text": "kod",
+     "start": 61.537,
+     "end": 61.959
+    },
+    {
+     "text": "yang",
+     "start": 61.959,
+     "end": 62.246
+    },
+    {
+     "text": "selalu",
+     "start": 62.246,
+     "end": 62.647
+    },
+    {
+     "text": "buat",
+     "start": 62.647,
+     "end": 62.934
+    },
+    {
+     "text": "korang",
+     "start": 62.934,
+     "end": 63.335
+    },
+    {
+     "text": "geram",
+     "start": 63.335,
+     "end": 63.679
+    },
+    {
+     "text": "tu,",
+     "start": 63.679,
+     "end": 63.909
+    },
+    {
+     "text": "sebenarnya",
+     "start": 63.909,
+     "end": 64.767
+    },
+    {
+     "text": "yang",
+     "start": 64.767,
+     "end": 65.054
+    },
+    {
+     "text": "halang",
+     "start": 65.054,
+     "end": 65.455
+    },
+    {
+     "text": "scammer",
+     "start": 65.455,
+     "end": 65.914
+    },
+    {
+     "text": "masuk",
+     "start": 65.914,
+     "end": 66.258
+    },
+    {
+     "text": "rumah",
+     "start": 66.258,
+     "end": 66.602
+    },
+    {
+     "text": "digital",
+     "start": 66.602,
+     "end": 67.061
+    },
+    {
+     "text": "korang.",
+     "start": 67.061,
+     "end": 67.519
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Korang pernah tak tunggu OTP yang tak sampai-sampai? Korang buat apa? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 67.919,
+   "file_dur": 5.068,
+   "speech_start": 67.919,
+   "speech_end": 72.852,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Korang",
+     "start": 67.919,
+     "end": 68.254
+    },
+    {
+     "text": "pernah",
+     "start": 68.254,
+     "end": 68.588
+    },
+    {
+     "text": "tak",
+     "start": 68.588,
+     "end": 68.903
+    },
+    {
+     "text": "tunggu",
+     "start": 68.903,
+     "end": 69.238
+    },
+    {
+     "text": "OTP",
+     "start": 69.238,
+     "end": 69.429
+    },
+    {
+     "text": "yang",
+     "start": 69.429,
+     "end": 69.668
+    },
+    {
+     "text": "tak",
+     "start": 69.668,
+     "end": 69.859
+    },
+    {
+     "text": "sampai-sampai?",
+     "start": 69.859,
+     "end": 70.576
+    },
+    {
+     "text": "Korang",
+     "start": 70.576,
+     "end": 71.326
+    },
+    {
+     "text": "buat",
+     "start": 71.326,
+     "end": 71.565
+    },
+    {
+     "text": "apa?",
+     "start": 71.565,
+     "end": 71.804
+    },
+    {
+     "text": "Komen",
+     "start": 71.804,
+     "end": 72.518
+    },
+    {
+     "text": "bawah!",
+     "start": 72.518,
+     "end": 72.852
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.48
+  },
+  {
+   "id": "senyap",
+   "start": 3.48,
+   "lines": [
+    2
+   ],
+   "duration": 6.44
+  },
+  {
+   "id": "bank",
+   "start": 9.92,
+   "lines": [
+    3
+   ],
+   "duration": 5.74
+  },
+  {
+   "id": "online",
+   "start": 15.66,
+   "lines": [
+    4
+   ],
+   "duration": 6.31
+  },
+  {
+   "id": "baru",
+   "start": 21.97,
+   "lines": [
+    5
+   ],
+   "duration": 4.82
+  },
+  {
+   "id": "reset",
+   "start": 26.79,
+   "lines": [
+    6
+   ],
+   "duration": 5.23
+  },
+  {
+   "id": "bandar",
+   "start": 32.02,
+   "lines": [
+    7
+   ],
+   "duration": 4.85
+  },
+  {
+   "id": "soalan",
+   "start": 36.87,
+   "lines": [
+    8
+   ],
+   "duration": 5.96
+  },
+  {
+   "id": "kunci",
+   "start": 42.83,
+   "lines": [
+    9
+   ],
+   "duration": 9.82
+  },
+  {
+   "id": "sekali",
+   "start": 52.65,
+   "lines": [
+    10
+   ],
+   "duration": 8.43
+  },
+  {
+   "id": "scammer",
+   "start": 61.08,
+   "lines": [
+    11
+   ],
+   "duration": 6.64
+  },
+  {
+   "id": "akhir",
+   "start": 67.72,
+   "lines": [
+    12
+   ],
+   "duration": 6.63
+  }
+ ]
+}

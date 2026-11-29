@@ -1,0 +1,117 @@
+1
+00:00:00,200 --> 00:00:03,483
+Apa Jadi Kalau Kod OTP Tak Pernah Sampai?
+
+2
+00:00:03,683 --> 00:00:06,966
+Bayangkan, setiap kali korang tekan hantar
+kod...
+
+3
+00:00:07,357 --> 00:00:08,418
+phone korang senyap.
+
+4
+00:00:08,633 --> 00:00:09,948
+Takde mesej langsung.
+
+5
+00:00:10,098 --> 00:00:11,678
+Nak masuk app bank?
+
+6
+00:00:11,478 --> 00:00:13,488
+Tersekat kat skrin masukkan kod.
+
+7
+00:00:13,288 --> 00:00:15,680
+Duit sendiri pun tak boleh tengok.
+
+8
+00:00:15,830 --> 00:00:19,697
+Beli barang online, dah sampai bayaran...
+
+9
+00:00:19,975 --> 00:00:21,076
+gagal.
+
+10
+00:00:21,107 --> 00:00:22,059
+Troli tertinggal macam tu je.
+
+11
+00:00:22,209 --> 00:00:23,860
+Tukar phone baru?
+
+12
+00:00:23,660 --> 00:00:26,819
+Akaun chat, email, semua tak boleh
+disahkan.
+
+13
+00:00:26,969 --> 00:00:28,044
+Lupa password?
+
+14
+00:00:28,285 --> 00:00:32,045
+Butang reset pun tak guna, sebab kodnya
+tak pernah sampai.
+
+15
+00:00:32,195 --> 00:00:36,904
+Malam tu, satu bandar penuh orang terkunci
+luar akaun sendiri.
+
+16
+00:00:37,155 --> 00:00:38,541
+Tapi kejap...
+
+17
+00:00:38,341 --> 00:00:42,809
+macam mana beberapa nombor kecik je boleh
+kunci seluruh hidup digital kita?
+
+18
+00:00:43,059 --> 00:00:45,071
+Ramai ingat password dah cukup.
+
+19
+00:00:45,235 --> 00:00:47,667
+Sebenarnya, password boleh dicuri.
+
+20
+00:00:47,877 --> 00:00:52,672
+Jadi sistem minta kunci kedua, benda yang
+cuma korang pegang, phone korang.
+
+21
+00:00:52,822 --> 00:00:57,584
+Kod tu dibuat untuk sekali guna, hidup
+sekejap je, lepas tu mati.
+
+22
+00:00:57,384 --> 00:01:01,100
+Kalau kunci kedua tak sampai, sistem pilih
+untuk tutup pintu.
+
+23
+00:01:01,250 --> 00:01:06,114
+Jadi kod yang selalu buat korang geram tu,
+sebenarnya yang halang scammer
+
+24
+00:01:05,914 --> 00:01:07,719
+masuk rumah digital korang.
+
+25
+00:01:07,919 --> 00:01:10,776
+Korang pernah tak tunggu OTP yang tak
+sampai-sampai?
+
+26
+00:01:10,576 --> 00:01:12,004
+Korang buat apa?
+
+27
+00:01:11,804 --> 00:01:13,052
+Komen bawah!

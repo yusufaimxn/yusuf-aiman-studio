@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #15. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #15 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar petang, crane turun ke phone besar di plaza, kotak kod kosong
+YUSUF (misteri): Apa Jadi Kalau Kod OTP Tak Pernah Sampai?
+# scene senyap | Phone sama, tekan hantar kod, bubble pudar, peti mesej kosong
+YUSUF (berat): Bayangkan, setiap kali korang tekan hantar kod... phone korang senyap. Takde mesej langsung.
+# scene bank | Skrin app bank, kotak kod kosong, baki dikunci mangga merah
+YUSUF (hairan): Nak masuk app bank? Tersekat kat skrin masukkan kod. Duit sendiri pun tak boleh tengok.
+# scene online | Kaunter checkout, troli penuh, bayaran gagal, troli tertinggal
+YUSUF (geram): Beli barang online, dah sampai bayaran... gagal. Troli tertinggal macam tu je.
+# scene baru | Meja phone lama dan phone baru, ikon akaun melantun balik
+YUSUF (risau): Tukar phone baru? Akaun chat, email, semua tak boleh disahkan.
+# scene reset | Skrin lupa password, butang reset ditekan berulang, kod tak sampai
+YUSUF (panik): Lupa password? Butang reset pun tak guna, sebab kodnya tak pernah sampai.
+# scene bandar | Bandar malam, mangga merah atas setiap bangunan
+YUSUF (seram): Malam tu, satu bandar penuh orang terkunci luar akaun sendiri.
+# scene soalan | Bandar sama, kotak kod kecil dengan tanda soal
+YUSUF (suspen): Tapi kejap... macam mana beberapa nombor kecik je boleh kunci seluruh hidup digital kita?
+# scene kunci | Rumah digital, pintu dua kunci, pencuri ambil kunci password, kunci kedua ke phone
+YUSUF (twist): Ramai ingat password dah cukup. Sebenarnya, password boleh dicuri. Jadi sistem minta kunci kedua, benda yang cuma korang pegang, phone korang.
+# scene sekali | Pull-out: server, menara, phone; kod hidup sekejap lalu mati; pintu tutup
+YUSUF (jelas): Kod tu dibuat untuk sekali guna, hidup sekejap je, lepas tu mati. Kalau kunci kedua tak sampai, sistem pilih untuk tutup pintu.
+# scene scammer | Rumah sama, pencuri cuba masuk, pintu kekal tutup, perisai hijau
+YUSUF (kagum): Jadi kod yang selalu buat korang geram tu, sebenarnya yang halang scammer masuk rumah digital korang.
+# scene akhir | Bandar malam selamat, Yusuf CTA
+YUSUF (ceria): Korang pernah tak tunggu OTP yang tak sampai-sampai? Korang buat apa? Komen bawah!
