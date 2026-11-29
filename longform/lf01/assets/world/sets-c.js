@@ -187,7 +187,7 @@ export function buildChip(scene, at) {
   }
   const dummy = new THREE.Object3D();
   // the single "teacher" sphere vs 1000
-  const vault = group(root); for (let i = 0; i < 6; i++) { const w = box(12, 9, 0.5, std("#2a3346", { metalness: 0.6 }), vault, 0, 4.5, 0); const ang = (i / 6) * Math.PI * 2; w.position.set(Math.cos(ang) * 9, 4.5, Math.sin(ang) * 9); w.rotation.y = -ang + Math.PI / 2; } vault.visible = false;
+  const vault = group(root); for (let i = 0; i < 6; i++) { const w = box(10, 3.2, 0.5, std("#56627a", { metalness: 0.6, emissive: new THREE.Color("#1a2a44"), emissiveIntensity: 0.4 }), vault, 0, 1.6, 0); const ang = (i / 6) * Math.PI * 2; w.position.set(Math.cos(ang) * 9, 1.6, Math.sin(ang) * 9); w.rotation.y = -ang + Math.PI / 2; } vault.visible = false;
   const fz = fence(root, 7, 5);
   const views = { board: { p: [0, 0.8, 0], h: 22, dir: [1, 1.2, 1] }, die: { p: [0, 1, 0], h: 6, dir: [0.6, 1, 0.8] }, points: { p: [0, 1.2, 0], h: 5.2, dir: [0.3, 1, 0.6] }, brain: { p: [0, 4, 0], h: 10, dir: [0.8, 0.6, 1] }, vault: { p: [0, 2.5, 0], h: 16, dir: [1, 0.8, 1] } };
   function update(t, sc) {
@@ -299,7 +299,7 @@ export function buildExt(scene, at) {
     cars.forEach((c, i) => { const v = i ? 7 : 11; c.position.x = act === "race" ? -16 + ((t - t0) * v) % 36 : -16; });
     scroll.scale.y = act === "petition" ? Math.max(0.05, span(t, t0 + 0.2, t0 + 2.5)) : 1; scroll.position.y = 6 * scroll.scale.y;
     crowd.forEach((p, i) => { p.obj.visible = act === "petition" || act === "crowd" || act === "gate"; p.raise(act === "crowd" ? 0.6 + 0.1 * Math.sin(t * 4 + i) : 0); });
-    door.visible = act === "gate";
+    door.visible = act === "gate"; const crowdAct = act === "petition" || act === "crowd" || act === "gate"; fsign.visible = !crowdAct; scroll.visible = crowdAct;
     return { bg: act === "shanghai" ? "#060b1a" : "#0a1733", night: 0.75 };
   }
   return { root, views, update };

@@ -164,7 +164,7 @@
     .hb { flex: 1; background: #3d6fb6; border-radius: 6px 6px 0 0; } .hb.neg { background: #FF4D5E; } .hb.spike { background: #5cff8a; box-shadow: 0 0 40px #5cff8a; }
     .spikelab { position: absolute; right: 160px; top: 40px; padding: 14px 26px; border-radius: 16px; background: #5cff8a; color: #0B1E3F; font-family: "Sora"; font-weight: 800; font-size: 48px; }
     /* studio */
-    .yus { position: absolute; left: 180px; bottom: 60px; height: 900px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5)); }
+    .yus { position: absolute; left: 200px; bottom: 185px; height: 800px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5)); }
     .sq { position: absolute; left: 960px; right: 140px; top: 300px; font-family: "Sora"; font-weight: 800; font-size: 84px; line-height: 1.1; }
     .brandbug { position: absolute; left: 960px; top: 200px; font-family: "Sora"; font-weight: 800; font-size: 30px; letter-spacing: 0.3em; color: #5cff8a; }
     /* misc */

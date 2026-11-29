@@ -179,7 +179,7 @@ S = {
 "150": dict(ov=studio("yusuf-thinking", "Apa kena-mengena dengan kita?")),
 "151": dict(three=T("map", "asia", "taiwanus", None, hi={"Taiwan": GN, "United States of America": "#2a6fdb"}, arcs=[["taiwan", "usa_w", GN, 0.5, 2.2, 22]])),
 "152": dict(three=T("map", "asia", "sea", None, hi={"Malaysia": GN, "Singapore": GN}, dc=[["kl", 1.2], ["johor", 1.5], ["singapore", 1.8]])),
-"153": dict(three=T("map", "malaysia", "johor", None, hi={"Malaysia": GN}, pins=[["johor", 0.5, GN, "JOHOR"]], dc=[["johor", 0.9]], dcScale=0.35)),
+"153": dict(three=T("map", "malaysia", "johor", None, hi={"Malaysia": GN}, pins=[["johor", 0.5, GN]], dc=[["johor", 0.9]], dcScale=0.6)),
 "154": dict(three=T("map", "sea", "sea", None, hi={"Malaysia": GN}, pawn=["malaysia", 0.6])),
 "155": dict(three=T("map", "sea", "sea", None, hi={"Malaysia": GN, "Singapore": GN}, fence=[["sea", 16, 0.6]])),
 "156": dict(ov=slide("icons", items=[["🏗", "PELABURAN"], ["💼", "KERJA"], ["📱", "SERVIS DIGITAL"]])),

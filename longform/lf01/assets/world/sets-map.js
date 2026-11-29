@@ -39,8 +39,7 @@ export function buildMap(scene, at) {
   const labCache = {};
   const fences = [0, 1].map(() => fence(root, 10, 6));
   const wall = group(root, 180, 0, -25);
-  const wm = mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ color: C.red, transparent: true, opacity: 0.35, side: THREE.DoubleSide, depthWrite: false }), wall, 0, 0, 0, false);
-  wm.rotation.y = Math.PI / 2;
+  const wm = mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ color: C.red, transparent: true, opacity: 0.55, depthWrite: false }), wall, 0, 0, 0, false);
   const pawn = group(root); const pts = [[0, 0], [1.6, 0], [1.6, 0.4], [1.0, 0.7], [0.7, 1.8], [0.5, 2.6], [0.9, 2.9], [0.9, 3.1], [0.4, 3.3], [0.8, 3.9], [0.6, 4.6], [0, 4.8]].map(([x, y]) => new THREE.Vector2(x, y));
   mesh(new THREE.LatheGeometry(pts, 18), glow(C.green, 0.6), pawn); pawn.scale.setScalar(2.2);
   const mag = group(root); mesh(new THREE.TorusGeometry(5, 0.6, 10, 40), std("#cfd8e6", { metalness: 0.5 }), mag, 0, 0, 0); box(1, 1, 7, std("#3b2a1e"), mag, 5.5, 0, 5.5).rotation.y = Math.PI / 4;
@@ -92,7 +91,7 @@ export function buildMap(scene, at) {
     fences.forEach((f) => f.set(0));
     (a.fence || []).forEach(([pl, r = 10, at0 = 0.4], i) => { const f = fences[i]; f.g.position.copy(placeV(pl)); f.g.scale.set(r / 10, 1, r / 10); f.set(span(t, rel(at0), rel(at0 + 0.8))); });
     // wall between US and China in the Pacific
-    const wk = a.wall !== undefined ? span(t, rel(a.wall), rel(a.wall + 0.9)) : 0; wall.visible = wk > 0.01; wm.scale.set(110, Math.max(0.01, 14 * wk), 1); wm.position.y = 7 * wk;
+    const wk = a.wall !== undefined ? span(t, rel(a.wall), rel(a.wall + 0.9)) : 0; wall.visible = wk > 0.01; wm.scale.set(3.5, Math.max(0.01, 14 * wk), 110); wm.position.y = 7 * wk;
     // pawn
     pawn.visible = !!a.pawn; if (a.pawn) { const [pl, at0 = 0.5] = a.pawn; pawn.position.copy(placeV(pl)).add(V(0, 0.9 + 12 * Hs * (1 - span(t, rel(at0), rel(at0 + 0.6))), 0)); pawn.scale.setScalar(2.2 * Hs * 1.4); }
     mag.visible = !!a.mag; if (a.mag) { const v = placeV(a.mag[0]); const u = ease((t - rel(0.3)) / 2.5); mag.position.copy(v).add(V(lerp(-18, 0, u), 6, lerp(10, 0, u))); }
