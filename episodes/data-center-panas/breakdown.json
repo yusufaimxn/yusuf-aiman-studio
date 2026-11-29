@@ -1,0 +1,162 @@
+{
+ "slug": "data-center-panas",
+ "total_duration_s": 75.15,
+ "scenes": [
+  {
+   "id": "tajuk",
+   "purpose": "hook",
+   "start_s": 0.0,
+   "duration_s": 3.26,
+   "visual": "Kampus data center iso siang terik, kipas bumbung berpusing, ombak haba",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Apa Jadi Kalau Semua Data Center Kepanasan?"
+    }
+   ]
+  },
+  {
+   "id": "panas",
+   "purpose": "setup",
+   "start_s": 3.26,
+   "duration_s": 7.32,
+   "visual": "Crane naik: semua bumbung jadi merah serentak, haba naik dari setiap dewan",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Bayangkan, bangunan-bangunan besar yang penuh komputer ni... semua tiba-tiba panas melampau, serentak."
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "purpose": "example",
+   "start_s": 10.58,
+   "duration_s": 5.29,
+   "visual": "Phone atas meja: 9 app jadi spinner, app dibuka tetap loading",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Phone korang masih hidup, tapi semua app cuma pusing loading. Takde apa yang keluar."
+    }
+   ]
+  },
+  {
+   "id": "kedai",
+   "purpose": "example",
+   "start_s": 15.87,
+   "duration_s": 5.22,
+   "visual": "Kaunter kedai: imbas QR e-wallet, MENYAMBUNG, GAGAL; duit tunai keluar, papan CASH ONLY",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Dekat kedai, nak bayar guna e-wallet? Gagal. Kena cari duit tunai."
+    }
+   ]
+  },
+  {
+   "id": "pejabat",
+   "purpose": "example",
+   "start_s": 21.09,
+   "duration_s": 4.79,
+   "visual": "Laptop pejabat: file dalam cloud drive tak boleh buka, inbox kosong",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Dekat pejabat, file dalam cloud tak boleh buka. Email pun tak masuk."
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "purpose": "example",
+   "start_s": 25.88,
+   "duration_s": 5.14,
+   "visual": "Kaunter check-in: papan TERSANGKUT, kiosk ERROR, barisan orang makin panjang",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Dekat airport, sistem check-in tersangkut. Barisan orang makin panjang."
+    }
+   ]
+  },
+  {
+   "id": "senyap",
+   "purpose": "example",
+   "start_s": 31.02,
+   "duration_s": 6.58,
+   "visual": "Bandar malam: ikon notifikasi/video lesap satu-satu, loceng dan play dipangkah",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Malam tu, satu bandar jadi senyap. Takde notifikasi, takde video, takde apa-apa."
+    }
+   ]
+  },
+  {
+   "id": "soalan",
+   "purpose": "explain",
+   "start_s": 37.6,
+   "duration_s": 5.09,
+   "visual": "Kampus malam dari atas, dewan glow merah, tanda soal; zoom ke dewan",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Tapi kejap... macam mana bangunan komputer boleh buat satu dunia tersangkut?"
+    }
+   ]
+  },
+  {
+   "id": "server",
+   "purpose": "explain",
+   "start_s": 42.69,
+   "duration_s": 9.55,
+   "visual": "Awan di langit dipangkah, jatuh atas bumbung; bumbung terangkat; push-in ke rak dan cip panas",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Ramai ingat cloud tu terapung kat langit. Sebenarnya, cloud tu bangunan besar penuh server, dan setiap cip yang bekerja, keluarkan haba."
+    }
+   ]
+  },
+  {
+   "id": "sejuk",
+   "purpose": "explain",
+   "start_s": 52.24,
+   "duration_s": 10.65,
+   "visual": "Dalam dewan: aircond, kipas, paip air sejuk, udara biru; sejuk kalah, cip perlahan lalu shut down",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Sebab tu aircond, kipas dan air sejuk kena jalan tanpa henti. Kalau sejuk kalah, cip akan perlahankan diri, lepas tu shut down untuk lindung diri sendiri."
+    }
+   ]
+  },
+  {
+   "id": "berpeluh",
+   "purpose": "takeaway",
+   "start_s": 62.89,
+   "duration_s": 5.65,
+   "visual": "Tarik keluar ke kampus malam, dewan berpeluh, garis scroll dari rumah ke dewan",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Jadi setiap kali korang scroll, ada satu bilik besar yang tengah berpeluh untuk korang."
+    }
+   ]
+  },
+  {
+   "id": "akhir",
+   "purpose": "outro",
+   "start_s": 68.54,
+   "duration_s": 6.61,
+   "visual": "Yusuf CTA atas kampus",
+   "dialogue": [
+    {
+     "speaker": "yusuf",
+     "text": "Kalau semua cloud tutup sehari, app apa korang paling rindu? Komen bawah!"
+    }
+   ]
+  }
+ ]
+}

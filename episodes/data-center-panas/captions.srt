@@ -1,0 +1,114 @@
+1
+00:00:00,200 --> 00:00:03,262
+Apa Jadi Kalau Semua Data Center
+Kepanasan?
+
+2
+00:00:03,462 --> 00:00:07,858
+Bayangkan, bangunan-bangunan besar yang
+penuh komputer ni...
+
+3
+00:00:07,658 --> 00:00:10,608
+semua tiba-tiba panas melampau, serentak.
+
+4
+00:00:10,758 --> 00:00:14,381
+Phone korang masih hidup, tapi semua app
+cuma pusing loading.
+
+5
+00:00:14,181 --> 00:00:15,896
+Takde apa yang keluar.
+
+6
+00:00:16,046 --> 00:00:18,481
+Dekat kedai, nak bayar guna e-wallet?
+
+7
+00:00:18,717 --> 00:00:19,592
+Gagal.
+
+8
+00:00:19,746 --> 00:00:21,113
+Kena cari duit tunai.
+
+9
+00:00:21,263 --> 00:00:24,388
+Dekat pejabat, file dalam cloud tak boleh
+buka.
+
+10
+00:00:24,542 --> 00:00:25,909
+Email pun tak masuk.
+
+11
+00:00:26,059 --> 00:00:28,900
+Dekat airport, sistem check-in tersangkut.
+
+12
+00:00:29,051 --> 00:00:31,043
+Barisan orang makin panjang.
+
+13
+00:00:31,193 --> 00:00:33,798
+Malam tu, satu bandar jadi senyap.
+
+14
+00:00:34,159 --> 00:00:37,579
+Takde notifikasi, takde video, takde
+apa-apa.
+
+15
+00:00:37,829 --> 00:00:39,316
+Tapi kejap...
+
+16
+00:00:39,116 --> 00:00:42,660
+macam mana bangunan komputer boleh buat
+satu dunia tersangkut?
+
+17
+00:00:42,910 --> 00:00:45,881
+Ramai ingat cloud tu terapung kat langit.
+
+18
+00:00:45,681 --> 00:00:51,119
+Sebenarnya, cloud tu bangunan besar penuh
+server, dan setiap cip yang bekerja,
+
+19
+00:00:50,919 --> 00:00:52,267
+keluarkan haba.
+
+20
+00:00:52,417 --> 00:00:56,655
+Sebab tu aircond, kipas dan air sejuk kena
+jalan tanpa henti.
+
+21
+00:00:56,455 --> 00:01:01,276
+Kalau sejuk kalah, cip akan perlahankan
+diri, lepas tu shut down
+
+22
+00:01:01,076 --> 00:01:02,920
+untuk lindung diri sendiri.
+
+23
+00:01:03,070 --> 00:01:06,578
+Jadi setiap kali korang scroll, ada satu
+bilik besar
+
+24
+00:01:06,378 --> 00:01:08,538
+yang tengah berpeluh untuk korang.
+
+25
+00:01:08,738 --> 00:01:13,166
+Kalau semua cloud tutup sehari, app apa
+korang paling rindu?
+
+26
+00:01:12,966 --> 00:01:13,849
+Komen bawah!

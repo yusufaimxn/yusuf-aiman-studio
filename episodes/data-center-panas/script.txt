@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #14. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #14 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Kampus data center siang terik, kipas bumbung berpusing, udara panas berombak
+YUSUF (misteri): Apa Jadi Kalau Semua Data Center Kepanasan?
+# scene panas | Kampus sama, bumbung jadi merah, wap haba serentak
+YUSUF (berat): Bayangkan, bangunan-bangunan besar yang penuh komputer ni... semua tiba-tiba panas melampau, serentak.
+# scene phone | Phone atas meja, semua app jadi spinner loading
+YUSUF (hairan): Phone korang masih hidup, tapi semua app cuma pusing loading. Takde apa yang keluar.
+# scene kedai | Kaunter kedai, imbas QR gagal, duit tunai
+YUSUF (geram): Dekat kedai, nak bayar guna e-wallet? Gagal. Kena cari duit tunai.
+# scene pejabat | Meja pejabat, laptop: awan retak, inbox kosong
+YUSUF (risau): Dekat pejabat, file dalam cloud tak boleh buka. Email pun tak masuk.
+# scene airport | Dewan airport, kiosk beku, barisan memanjang
+YUSUF (kelam-kabut): Dekat airport, sistem check-in tersangkut. Barisan orang makin panjang.
+# scene senyap | Bandar malam, notifikasi lesap, skrin padam
+YUSUF (seram): Malam tu, satu bandar jadi senyap. Takde notifikasi, takde video, takde apa-apa.
+# scene soalan | Bandar dari atas, kampus glow merah, tanda soal
+YUSUF (suspen): Tapi kejap... macam mana bangunan komputer boleh buat satu dunia tersangkut?
+# scene server | Awan dipangkah jatuh atas bumbung, cut-away rak server, cip keluar haba
+YUSUF (twist): Ramai ingat cloud tu terapung kat langit. Sebenarnya, cloud tu bangunan besar penuh server, dan setiap cip yang bekerja, keluarkan haba.
+# scene sejuk | Bilik server: udara sejuk biru kalah, cip perlahan lalu padam
+YUSUF (jelas): Sebab tu aircond, kipas dan air sejuk kena jalan tanpa henti. Kalau sejuk kalah, cip akan perlahankan diri, lepas tu shut down untuk lindung diri sendiri.
+# scene berpeluh | Tarik keluar ke bandar malam menyala, phone scroll, kampus berpeluh
+YUSUF (kagum): Jadi setiap kali korang scroll, ada satu bilik besar yang tengah berpeluh untuk korang.
+# scene akhir | Yusuf CTA
+YUSUF (ceria): Kalau semua cloud tutup sehari, app apa korang paling rindu? Komen bawah!

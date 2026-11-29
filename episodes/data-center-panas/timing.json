@@ -1,0 +1,1076 @@
+{
+ "total": 75.15,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Semua Data Center Kepanasan?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.004,
+   "speech_start": 0.2,
+   "speech_end": 3.062,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.46
+    },
+    {
+     "text": "Jadi",
+     "start": 0.46,
+     "end": 0.785
+    },
+    {
+     "text": "Kalau",
+     "start": 0.785,
+     "end": 1.176
+    },
+    {
+     "text": "Semua",
+     "start": 1.176,
+     "end": 1.566
+    },
+    {
+     "text": "Data",
+     "start": 1.566,
+     "end": 1.891
+    },
+    {
+     "text": "Center",
+     "start": 1.891,
+     "end": 2.346
+    },
+    {
+     "text": "Kepanasan?",
+     "start": 2.346,
+     "end": 3.062
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "panas",
+   "text": "Bayangkan, bangunan-bangunan besar yang penuh komputer ni... semua tiba-tiba panas melampau, serentak.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.462,
+   "file_dur": 7.157,
+   "speech_start": 3.462,
+   "speech_end": 10.408,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bayangkan,",
+     "start": 3.462,
+     "end": 4.079
+    },
+    {
+     "text": "bangunan-bangunan",
+     "start": 4.079,
+     "end": 5.428
+    },
+    {
+     "text": "besar",
+     "start": 5.428,
+     "end": 5.764
+    },
+    {
+     "text": "yang",
+     "start": 5.764,
+     "end": 6.173
+    },
+    {
+     "text": "penuh",
+     "start": 6.173,
+     "end": 6.51
+    },
+    {
+     "text": "komputer",
+     "start": 6.51,
+     "end": 7.014
+    },
+    {
+     "text": "ni...",
+     "start": 7.014,
+     "end": 7.658
+    },
+    {
+     "text": "semua",
+     "start": 7.658,
+     "end": 7.995
+    },
+    {
+     "text": "tiba-tiba",
+     "start": 7.995,
+     "end": 8.728
+    },
+    {
+     "text": "panas",
+     "start": 8.728,
+     "end": 9.064
+    },
+    {
+     "text": "melampau,",
+     "start": 9.064,
+     "end": 9.625
+    },
+    {
+     "text": "serentak.",
+     "start": 9.625,
+     "end": 10.408
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "phone",
+   "text": "Phone korang masih hidup, tapi semua app cuma pusing loading. Takde apa yang keluar.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 10.758,
+   "file_dur": 5.146,
+   "speech_start": 10.758,
+   "speech_end": 15.696,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Phone",
+     "start": 10.758,
+     "end": 11.051
+    },
+    {
+     "text": "korang",
+     "start": 11.051,
+     "end": 11.393
+    },
+    {
+     "text": "masih",
+     "start": 11.393,
+     "end": 11.686
+    },
+    {
+     "text": "hidup,",
+     "start": 11.686,
+     "end": 12.422
+    },
+    {
+     "text": "tapi",
+     "start": 12.422,
+     "end": 12.666
+    },
+    {
+     "text": "semua",
+     "start": 12.666,
+     "end": 12.96
+    },
+    {
+     "text": "app",
+     "start": 12.96,
+     "end": 13.155
+    },
+    {
+     "text": "cuma",
+     "start": 13.155,
+     "end": 13.399
+    },
+    {
+     "text": "pusing",
+     "start": 13.399,
+     "end": 13.741
+    },
+    {
+     "text": "loading.",
+     "start": 13.741,
+     "end": 14.181
+    },
+    {
+     "text": "Takde",
+     "start": 14.181,
+     "end": 14.73
+    },
+    {
+     "text": "apa",
+     "start": 14.73,
+     "end": 15.06
+    },
+    {
+     "text": "yang",
+     "start": 15.06,
+     "end": 15.305
+    },
+    {
+     "text": "keluar.",
+     "start": 15.305,
+     "end": 15.696
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "kedai",
+   "text": "Dekat kedai, nak bayar guna e-wallet? Gagal. Kena cari duit tunai.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 16.046,
+   "file_dur": 5.068,
+   "speech_start": 16.046,
+   "speech_end": 20.913,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 16.046,
+     "end": 16.407
+    },
+    {
+     "text": "kedai,",
+     "start": 16.407,
+     "end": 16.828
+    },
+    {
+     "text": "nak",
+     "start": 17.083,
+     "end": 17.275
+    },
+    {
+     "text": "bayar",
+     "start": 17.275,
+     "end": 17.562
+    },
+    {
+     "text": "guna",
+     "start": 17.562,
+     "end": 17.802
+    },
+    {
+     "text": "e-wallet?",
+     "start": 17.802,
+     "end": 18.281
+    },
+    {
+     "text": "Gagal.",
+     "start": 18.717,
+     "end": 19.392
+    },
+    {
+     "text": "Kena",
+     "start": 19.746,
+     "end": 20.011
+    },
+    {
+     "text": "cari",
+     "start": 20.011,
+     "end": 20.277
+    },
+    {
+     "text": "duit",
+     "start": 20.277,
+     "end": 20.542
+    },
+    {
+     "text": "tunai.",
+     "start": 20.542,
+     "end": 20.913
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "pejabat",
+   "text": "Dekat pejabat, file dalam cloud tak boleh buka. Email pun tak masuk.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 21.263,
+   "file_dur": 4.598,
+   "speech_start": 21.263,
+   "speech_end": 25.709,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 21.263,
+     "end": 21.606
+    },
+    {
+     "text": "pejabat,",
+     "start": 21.606,
+     "end": 22.12
+    },
+    {
+     "text": "file",
+     "start": 22.295,
+     "end": 22.582
+    },
+    {
+     "text": "dalam",
+     "start": 22.582,
+     "end": 22.926
+    },
+    {
+     "text": "cloud",
+     "start": 22.926,
+     "end": 23.27
+    },
+    {
+     "text": "tak",
+     "start": 23.27,
+     "end": 23.499
+    },
+    {
+     "text": "boleh",
+     "start": 23.499,
+     "end": 23.844
+    },
+    {
+     "text": "buka.",
+     "start": 23.844,
+     "end": 24.188
+    },
+    {
+     "text": "Email",
+     "start": 24.542,
+     "end": 24.875
+    },
+    {
+     "text": "pun",
+     "start": 24.875,
+     "end": 25.098
+    },
+    {
+     "text": "tak",
+     "start": 25.098,
+     "end": 25.32
+    },
+    {
+     "text": "masuk.",
+     "start": 25.32,
+     "end": 25.709
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "airport",
+   "text": "Dekat airport, sistem check-in tersangkut. Barisan orang makin panjang.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 26.059,
+   "file_dur": 4.989,
+   "speech_start": 26.059,
+   "speech_end": 30.843,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 26.059,
+     "end": 26.392
+    },
+    {
+     "text": "airport,",
+     "start": 26.392,
+     "end": 26.891
+    },
+    {
+     "text": "sistem",
+     "start": 27.087,
+     "end": 27.49
+    },
+    {
+     "text": "check-in",
+     "start": 27.49,
+     "end": 28.009
+    },
+    {
+     "text": "tersangkut.",
+     "start": 28.009,
+     "end": 28.7
+    },
+    {
+     "text": "Barisan",
+     "start": 29.051,
+     "end": 29.545
+    },
+    {
+     "text": "orang",
+     "start": 29.545,
+     "end": 29.916
+    },
+    {
+     "text": "makin",
+     "start": 29.916,
+     "end": 30.287
+    },
+    {
+     "text": "panjang.",
+     "start": 30.287,
+     "end": 30.843
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "senyap",
+   "text": "Malam tu, satu bandar jadi senyap. Takde notifikasi, takde video, takde apa-apa.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 31.193,
+   "file_dur": 6.348,
+   "speech_start": 31.193,
+   "speech_end": 37.379,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Malam",
+     "start": 31.193,
+     "end": 31.684
+    },
+    {
+     "text": "tu,",
+     "start": 31.684,
+     "end": 32.012
+    },
+    {
+     "text": "satu",
+     "start": 32.158,
+     "end": 32.446
+    },
+    {
+     "text": "bandar",
+     "start": 32.446,
+     "end": 32.849
+    },
+    {
+     "text": "jadi",
+     "start": 32.849,
+     "end": 33.137
+    },
+    {
+     "text": "senyap.",
+     "start": 33.137,
+     "end": 33.598
+    },
+    {
+     "text": "Takde",
+     "start": 34.159,
+     "end": 34.574
+    },
+    {
+     "text": "notifikasi,",
+     "start": 34.574,
+     "end": 35.403
+    },
+    {
+     "text": "takde",
+     "start": 35.556,
+     "end": 35.972
+    },
+    {
+     "text": "video,",
+     "start": 35.972,
+     "end": 36.457
+    },
+    {
+     "text": "takde",
+     "start": 36.639,
+     "end": 36.935
+    },
+    {
+     "text": "apa-apa.",
+     "start": 36.935,
+     "end": 37.379
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kejap... macam mana bangunan komputer boleh buat satu dunia tersangkut?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 37.829,
+   "file_dur": 4.833,
+   "speech_start": 37.829,
+   "speech_end": 42.46,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 37.829,
+     "end": 38.094
+    },
+    {
+     "text": "kejap...",
+     "start": 38.094,
+     "end": 39.116
+    },
+    {
+     "text": "macam",
+     "start": 39.116,
+     "end": 39.434
+    },
+    {
+     "text": "mana",
+     "start": 39.434,
+     "end": 39.7
+    },
+    {
+     "text": "bangunan",
+     "start": 39.7,
+     "end": 40.177
+    },
+    {
+     "text": "komputer",
+     "start": 40.177,
+     "end": 40.655
+    },
+    {
+     "text": "boleh",
+     "start": 40.655,
+     "end": 40.973
+    },
+    {
+     "text": "buat",
+     "start": 40.973,
+     "end": 41.239
+    },
+    {
+     "text": "satu",
+     "start": 41.239,
+     "end": 41.504
+    },
+    {
+     "text": "dunia",
+     "start": 41.504,
+     "end": 41.823
+    },
+    {
+     "text": "tersangkut?",
+     "start": 41.823,
+     "end": 42.46
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "server",
+   "text": "Ramai ingat cloud tu terapung kat langit. Sebenarnya, cloud tu bangunan besar penuh server, dan setiap cip yang bekerja, keluarkan haba.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 42.91,
+   "file_dur": 9.326,
+   "speech_start": 42.91,
+   "speech_end": 52.067,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Ramai",
+     "start": 42.91,
+     "end": 43.246
+    },
+    {
+     "text": "ingat",
+     "start": 43.246,
+     "end": 43.583
+    },
+    {
+     "text": "cloud",
+     "start": 43.583,
+     "end": 43.919
+    },
+    {
+     "text": "tu",
+     "start": 43.919,
+     "end": 44.087
+    },
+    {
+     "text": "terapung",
+     "start": 44.087,
+     "end": 44.592
+    },
+    {
+     "text": "kat",
+     "start": 44.592,
+     "end": 44.816
+    },
+    {
+     "text": "langit.",
+     "start": 44.816,
+     "end": 45.681
+    },
+    {
+     "text": "Sebenarnya,",
+     "start": 45.681,
+     "end": 46.643
+    },
+    {
+     "text": "cloud",
+     "start": 46.643,
+     "end": 46.98
+    },
+    {
+     "text": "tu",
+     "start": 46.98,
+     "end": 47.148
+    },
+    {
+     "text": "bangunan",
+     "start": 47.148,
+     "end": 47.652
+    },
+    {
+     "text": "besar",
+     "start": 47.652,
+     "end": 47.989
+    },
+    {
+     "text": "penuh",
+     "start": 47.989,
+     "end": 48.46
+    },
+    {
+     "text": "server,",
+     "start": 48.46,
+     "end": 48.909
+    },
+    {
+     "text": "dan",
+     "start": 48.909,
+     "end": 49.518
+    },
+    {
+     "text": "setiap",
+     "start": 49.518,
+     "end": 49.91
+    },
+    {
+     "text": "cip",
+     "start": 49.91,
+     "end": 50.135
+    },
+    {
+     "text": "yang",
+     "start": 50.135,
+     "end": 50.415
+    },
+    {
+     "text": "bekerja,",
+     "start": 50.415,
+     "end": 50.919
+    },
+    {
+     "text": "keluarkan",
+     "start": 50.919,
+     "end": 51.73
+    },
+    {
+     "text": "haba.",
+     "start": 51.73,
+     "end": 52.067
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "sejuk",
+   "text": "Sebab tu aircond, kipas dan air sejuk kena jalan tanpa henti. Kalau sejuk kalah, cip akan perlahankan diri, lepas tu shut down untuk lindung diri sendiri.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 52.417,
+   "file_dur": 10.449,
+   "speech_start": 52.417,
+   "speech_end": 62.72,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sebab",
+     "start": 52.417,
+     "end": 52.769
+    },
+    {
+     "text": "tu",
+     "start": 52.769,
+     "end": 52.945
+    },
+    {
+     "text": "aircond,",
+     "start": 52.945,
+     "end": 53.746
+    },
+    {
+     "text": "kipas",
+     "start": 53.746,
+     "end": 54.098
+    },
+    {
+     "text": "dan",
+     "start": 54.098,
+     "end": 54.459
+    },
+    {
+     "text": "air",
+     "start": 54.459,
+     "end": 54.694
+    },
+    {
+     "text": "sejuk",
+     "start": 54.694,
+     "end": 55.046
+    },
+    {
+     "text": "kena",
+     "start": 55.046,
+     "end": 55.34
+    },
+    {
+     "text": "jalan",
+     "start": 55.34,
+     "end": 55.692
+    },
+    {
+     "text": "tanpa",
+     "start": 55.692,
+     "end": 56.044
+    },
+    {
+     "text": "henti.",
+     "start": 56.044,
+     "end": 56.455
+    },
+    {
+     "text": "Kalau",
+     "start": 56.455,
+     "end": 56.808
+    },
+    {
+     "text": "sejuk",
+     "start": 56.808,
+     "end": 57.587
+    },
+    {
+     "text": "kalah,",
+     "start": 57.587,
+     "end": 57.998
+    },
+    {
+     "text": "cip",
+     "start": 57.998,
+     "end": 58.233
+    },
+    {
+     "text": "akan",
+     "start": 58.233,
+     "end": 58.728
+    },
+    {
+     "text": "perlahankan",
+     "start": 58.728,
+     "end": 59.432
+    },
+    {
+     "text": "diri,",
+     "start": 59.432,
+     "end": 59.785
+    },
+    {
+     "text": "lepas",
+     "start": 59.785,
+     "end": 60.313
+    },
+    {
+     "text": "tu",
+     "start": 60.313,
+     "end": 60.489
+    },
+    {
+     "text": "shut",
+     "start": 60.489,
+     "end": 60.782
+    },
+    {
+     "text": "down",
+     "start": 60.782,
+     "end": 61.076
+    },
+    {
+     "text": "untuk",
+     "start": 61.076,
+     "end": 61.428
+    },
+    {
+     "text": "lindung",
+     "start": 61.428,
+     "end": 61.898
+    },
+    {
+     "text": "diri",
+     "start": 61.898,
+     "end": 62.192
+    },
+    {
+     "text": "sendiri.",
+     "start": 62.192,
+     "end": 62.72
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "berpeluh",
+   "text": "Jadi setiap kali korang scroll, ada satu bilik besar yang tengah berpeluh untuk korang.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 63.07,
+   "file_dur": 5.407,
+   "speech_start": 63.07,
+   "speech_end": 68.338,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 63.07,
+     "end": 63.377
+    },
+    {
+     "text": "setiap",
+     "start": 63.377,
+     "end": 63.806
+    },
+    {
+     "text": "kali",
+     "start": 63.806,
+     "end": 64.112
+    },
+    {
+     "text": "korang",
+     "start": 64.112,
+     "end": 64.542
+    },
+    {
+     "text": "scroll,",
+     "start": 64.542,
+     "end": 65.032
+    },
+    {
+     "text": "ada",
+     "start": 65.202,
+     "end": 65.426
+    },
+    {
+     "text": "satu",
+     "start": 65.426,
+     "end": 65.706
+    },
+    {
+     "text": "bilik",
+     "start": 65.706,
+     "end": 66.042
+    },
+    {
+     "text": "besar",
+     "start": 66.042,
+     "end": 66.378
+    },
+    {
+     "text": "yang",
+     "start": 66.378,
+     "end": 66.658
+    },
+    {
+     "text": "tengah",
+     "start": 66.658,
+     "end": 67.05
+    },
+    {
+     "text": "berpeluh",
+     "start": 67.05,
+     "end": 67.554
+    },
+    {
+     "text": "untuk",
+     "start": 67.554,
+     "end": 67.89
+    },
+    {
+     "text": "korang.",
+     "start": 67.89,
+     "end": 68.338
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau semua cloud tutup sehari, app apa korang paling rindu? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 68.738,
+   "file_dur": 4.911,
+   "speech_start": 68.738,
+   "speech_end": 73.649,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 68.738,
+     "end": 69.053
+    },
+    {
+     "text": "semua",
+     "start": 69.053,
+     "end": 69.369
+    },
+    {
+     "text": "cloud",
+     "start": 69.369,
+     "end": 69.684
+    },
+    {
+     "text": "tutup",
+     "start": 69.684,
+     "end": 69.999
+    },
+    {
+     "text": "sehari,",
+     "start": 69.999,
+     "end": 70.419
+    },
+    {
+     "text": "app",
+     "start": 70.419,
+     "end": 70.63
+    },
+    {
+     "text": "apa",
+     "start": 70.63,
+     "end": 71.365
+    },
+    {
+     "text": "korang",
+     "start": 71.365,
+     "end": 71.867
+    },
+    {
+     "text": "paling",
+     "start": 71.867,
+     "end": 72.235
+    },
+    {
+     "text": "rindu?",
+     "start": 72.235,
+     "end": 72.966
+    },
+    {
+     "text": "Komen",
+     "start": 72.966,
+     "end": 73.281
+    },
+    {
+     "text": "bawah!",
+     "start": 73.281,
+     "end": 73.649
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.26
+  },
+  {
+   "id": "panas",
+   "start": 3.26,
+   "lines": [
+    2
+   ],
+   "duration": 7.32
+  },
+  {
+   "id": "phone",
+   "start": 10.58,
+   "lines": [
+    3
+   ],
+   "duration": 5.29
+  },
+  {
+   "id": "kedai",
+   "start": 15.87,
+   "lines": [
+    4
+   ],
+   "duration": 5.22
+  },
+  {
+   "id": "pejabat",
+   "start": 21.09,
+   "lines": [
+    5
+   ],
+   "duration": 4.79
+  },
+  {
+   "id": "airport",
+   "start": 25.88,
+   "lines": [
+    6
+   ],
+   "duration": 5.14
+  },
+  {
+   "id": "senyap",
+   "start": 31.02,
+   "lines": [
+    7
+   ],
+   "duration": 6.58
+  },
+  {
+   "id": "soalan",
+   "start": 37.6,
+   "lines": [
+    8
+   ],
+   "duration": 5.09
+  },
+  {
+   "id": "server",
+   "start": 42.69,
+   "lines": [
+    9
+   ],
+   "duration": 9.55
+  },
+  {
+   "id": "sejuk",
+   "start": 52.24,
+   "lines": [
+    10
+   ],
+   "duration": 10.65
+  },
+  {
+   "id": "berpeluh",
+   "start": 62.89,
+   "lines": [
+    11
+   ],
+   "duration": 5.65
+  },
+  {
+   "id": "akhir",
+   "start": 68.54,
+   "lines": [
+    12
+   ],
+   "duration": 6.61
+  }
+ ]
+}
