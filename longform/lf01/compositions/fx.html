@@ -1,0 +1,307 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Inter", sans-serif; color: #F5F7FA; }
+    .ab, .scene { position: absolute; inset: 0; }
+    #flash { background: #F5F7FA; }
+    .bug { inset: auto 44px auto auto; top: 34px; font-family: "Sora"; font-weight: 800; font-size: 28px; letter-spacing: 0.18em; color: rgba(245,247,250,0.55); }
+    /* full-screen backgrounds */
+    .bgfull { position: absolute; inset: 0; background: radial-gradient(70% 80% at 50% 40%, #12305e 0%, #0B1E3F 55%, #050d1f 100%); }
+    .bgfull::after { content: ""; position: absolute; inset: 0; opacity: 0.35;
+      background-image: linear-gradient(rgba(92,255,138,0.07) 2px, transparent 2px), linear-gradient(90deg, rgba(92,255,138,0.07) 2px, transparent 2px); background-size: 80px 80px; }
+    .bgfull.studio { background: radial-gradient(60% 70% at 30% 60%, #1a4a2a 0%, #0B1E3F 60%, #050d1f 100%); }
+    .center { position: absolute; left: 0; right: 0; top: 90px; bottom: 200px; display: flex; align-items: center; justify-content: center; gap: 70px; }
+    .col { flex-direction: column; gap: 24px; }
+    .row { flex-direction: row; }
+    /* top keyword chip */
+    .kw { position: absolute; left: 0; right: 0; top: 64px; text-align: center; }
+    .kw span { display: inline-block; padding: 14px 40px 16px; border-radius: 22px; font-family: "Sora"; font-weight: 800; font-size: 50px; letter-spacing: 0.02em;
+      color: #fff; background: rgba(11,30,63,0.9); border: 3px solid rgba(0,194,255,0.7); box-shadow: 0 16px 44px rgba(0,0,0,0.45); white-space: nowrap; }
+    .kw-date span { background: #00C2FF; color: #0B1E3F; border-color: #fff; }
+    .kw-red span { background: #FF4D5E; border-color: rgba(255,255,255,0.8); }
+    .kw-green span { background: #76B900; color: #0B1E3F; border-color: #fff; }
+    .kw-orange span { background: #FF8A00; border-color: rgba(255,255,255,0.8); }
+    /* chapter tag + cards */
+    .ctag { position: absolute; left: 44px; top: 34px; }
+    .ctag span { font-family: "Sora"; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; color: rgba(245,247,250,0.85); padding: 8px 16px; border-left: 4px solid #5cff8a; background: rgba(6,18,38,0.55); }
+    .chcard { position: absolute; inset: 0; background: radial-gradient(60% 70% at 50% 50%, #12305e 0%, #061226 100%); }
+    .ccin { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+    .ccn { font-family: "Sora"; font-weight: 800; font-size: 44px; letter-spacing: 0.3em; color: #5cff8a; }
+    .cct { font-family: "Sora"; font-weight: 800; font-size: 110px; letter-spacing: -0.02em; color: #fff; text-align: center; max-width: 1600px; line-height: 1.05; }
+    .ccl { width: 520px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #76B900, #00C2FF); transform-origin: 0 50%; }
+    /* WATAK */
+    .shade { position: absolute; inset: auto 0 0 0; height: 420px; background: linear-gradient(0deg, rgba(3,10,26,0.75), rgba(3,10,26,0)); }
+    .who { position: absolute; filter: drop-shadow(0 18px 30px rgba(0,0,0,0.55)); transform-origin: 50% 100%; }
+    .namecard { position: absolute; bottom: 330px; padding: 18px 30px 20px; border-radius: 20px; background: rgba(6,18,38,0.88); border-left: 8px solid #5cff8a; box-shadow: 0 18px 44px rgba(0,0,0,0.45); }
+    .namecard .nm { font-family: "Sora"; font-weight: 800; font-size: 58px; letter-spacing: 0.01em; }
+    .namecard .rl { font-family: "Inter"; font-weight: 600; font-size: 28px; color: #9fd8ff; margin-top: 4px; }
+    .stamp { position: absolute; padding: 10px 30px; border: 8px solid; border-radius: 16px; font-family: "Sora"; font-weight: 800; font-size: 64px; letter-spacing: 0.06em; background: rgba(6,18,38,0.55); }
+    .st-red { color: #FF4D5E; border-color: #FF4D5E; } .st-orange { color: #FF8A00; border-color: #FF8A00; } .st-green { color: #5cff8a; border-color: #5cff8a; }
+    .quote { position: absolute; top: 250px; max-width: 760px; padding: 26px 34px; border-radius: 26px; background: #F5F7FA; color: #0B1E3F; font-family: "Sora"; font-weight: 700; font-size: 44px; line-height: 1.2; box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
+    .shield { position: absolute; bottom: 40px; width: 640px; height: 980px; border-radius: 50% 50% 46% 46%; background: radial-gradient(closest-side, rgba(92,255,138,0.35), rgba(92,255,138,0)); border: 6px solid rgba(92,255,138,0.6); }
+    .redglow { position: absolute; bottom: 0; width: 700px; height: 1000px; background: radial-gradient(closest-side, rgba(255,77,94,0.45), rgba(255,77,94,0)); }
+    /* slides */
+    .xw { position: relative; font-family: "Sora"; font-weight: 800; font-size: 150px; color: #fff; }
+    .xline { position: absolute; left: -20px; right: -20px; top: 50%; height: 22px; margin-top: -11px; background: #FF4D5E; border-radius: 11px; transform-origin: 0 50%; transform: rotate(-6deg); }
+    .cards { gap: 36px; perspective: 1200px; }
+    .fcard { width: 330px; height: 380px; border-radius: 30px; background: #F5F7FA; color: #0B1E3F; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+    .fcard .ic { font-size: 120px; line-height: 1; font-family: "Sora"; font-weight: 800; color: #FF4D5E; }
+    .fcard .lb { font-family: "Sora"; font-weight: 800; font-size: 40px; text-align: center; padding: 0 20px; line-height: 1.1; }
+    .kick { font-family: "Sora"; font-weight: 800; font-size: 46px; letter-spacing: 0.3em; color: #FF8A00; }
+    .ttl { font-family: "Sora"; font-weight: 800; font-size: 100px; letter-spacing: -0.02em; text-align: center; line-height: 1.02; }
+    .ttl.g { color: #5cff8a; }
+    .brand { margin-top: 30px; font-family: "Plus Jakarta Sans"; font-weight: 700; font-size: 32px; color: rgba(245,247,250,0.7); }
+    .race { position: absolute; left: 200px; right: 200px; top: 230px; display: flex; flex-direction: column; gap: 80px; }
+    .lane { position: relative; display: flex; align-items: center; gap: 40px; }
+    .lane .who { position: static; width: 430px; font-family: "Sora"; font-weight: 800; font-size: 58px; filter: none; }
+    .lane .who.g { color: #5cff8a; }
+    .bar { flex: 1; height: 70px; border-radius: 35px; background: rgba(255,255,255,0.08); overflow: hidden; }
+    .fill { height: 100%; border-radius: 35px; transform-origin: 0 50%; }
+    .fl { background: #8a97ad; } .fr { background: linear-gradient(90deg, #76B900, #5cff8a); }
+    .racetag { margin-top: 10px; align-self: center; padding: 18px 44px; border-radius: 22px; background: #5cff8a; color: #0B1E3F; font-family: "Sora"; font-weight: 800; font-size: 60px; }
+    .dot1, .dots { display: none; }
+    .beats { gap: 60px; }
+    .beat { width: 440px; padding: 40px 20px; border-radius: 30px; background: rgba(6,18,38,0.75); border: 3px solid rgba(92,255,138,0.5); text-align: center; }
+    .bw { font-family: "Inter"; font-weight: 600; font-size: 34px; color: #9fd8ff; }
+    .bv { font-family: "Sora"; font-weight: 800; font-size: 76px; color: #5cff8a; margin-top: 8px; }
+    .bv.sm { font-size: 48px; color: #fff; }
+    .bi { font-size: 110px; line-height: 1.1; }
+    .hier { gap: 14px; }
+    .hrow { width: 820px; padding: 26px; border-radius: 24px; text-align: center; font-family: "Sora"; font-weight: 800; font-size: 56px; background: rgba(255,255,255,0.08); border: 3px solid rgba(255,255,255,0.15); }
+    .hrow.on { background: #00C2FF; color: #0B1E3F; border-color: #fff; }
+    .harrow { font-size: 44px; color: rgba(245,247,250,0.6); }
+    .neq { gap: 60px; }
+    .nl, .nr { font-family: "Sora"; font-weight: 800; font-size: 120px; }
+    .nl { color: #FF8A00; } .nr { color: #5cff8a; }
+    .ne { font-family: "Sora"; font-weight: 800; font-size: 170px; color: #FF4D5E; }
+    .scalesm { position: absolute; left: 0; right: 0; top: 650px; text-align: center; font-size: 90px; opacity: 0.7; }
+    .def { position: absolute; left: 220px; right: 220px; top: 200px; display: grid; grid-template-columns: 220px 1fr; column-gap: 50px; row-gap: 18px; align-items: center; }
+    .dicon { grid-row: span 3; width: 220px; height: 220px; border-radius: 50%; background: #5cff8a; display: grid; place-items: center; font-size: 120px; }
+    .dterm { font-family: "Sora"; font-weight: 800; font-size: 104px; letter-spacing: -0.01em; color: #fff; }
+    .dsince { font-family: "Sora"; font-weight: 800; font-size: 40px; color: #0B1E3F; background: #00C2FF; padding: 8px 20px; border-radius: 12px; justify-self: start; }
+    .dbody { font-family: "Inter"; font-weight: 600; font-size: 48px; line-height: 1.3; color: #dbe7ff; }
+    .chain { gap: 30px; }
+    .ch { padding: 30px 40px; border-radius: 26px; background: rgba(255,77,94,0.16); border: 4px solid #FF4D5E; font-family: "Sora"; font-weight: 800; font-size: 58px; }
+    .eq { font-family: "Sora"; font-weight: 800; font-size: 80px; color: #FF4D5E; }
+    .bigv { font-family: "Sora"; font-weight: 800; font-size: 250px; letter-spacing: -0.04em; line-height: 1; text-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+    .bigs { font-family: "Inter"; font-weight: 600; font-size: 44px; color: #cfe0ff; text-align: center; }
+    .bigs.low { position: absolute; left: 0; right: 0; top: 760px; }
+    .src2 { font-family: "Inter"; font-weight: 500; font-size: 28px; color: rgba(245,247,250,0.6); }
+    .src2.abs { position: absolute; right: 0; bottom: -40px; }
+    .typebox { position: absolute; left: 200px; right: 200px; top: 190px; padding: 60px 70px; border-radius: 34px; background: #F5F7FA; color: #0B1E3F; box-shadow: 0 30px 70px rgba(0,0,0,0.5); }
+    .tq { position: absolute; left: 24px; top: -40px; font-family: "Sora"; font-weight: 800; font-size: 200px; color: #76B900; line-height: 1; }
+    .ttext { font-family: "Sora"; font-weight: 700; font-size: 66px; line-height: 1.28; }
+    .tw { position: relative; display: inline-block; }
+    .tw.hl { --sw: 0%; background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 85% / var(--sw) 40%; }
+    .tsrc { margin-top: 26px; font-family: "Inter"; font-weight: 600; font-size: 28px; color: #5b6b85; }
+    .cursor { display: inline-block; width: 8px; height: 70px; background: #0B1E3F; vertical-align: middle; }
+    .emptyl { height: 26px; margin-top: 30px; border-radius: 13px; background: #e1e6ee; width: 90%; } .emptyl.s { width: 60%; }
+    .bigstamp { padding: 20px 60px; border: 14px solid var(--c); border-radius: 30px; color: var(--c); font-family: "Sora"; font-weight: 800; font-size: 170px; letter-spacing: 0.04em; background: rgba(6,18,38,0.6); }
+    .bigstamp.sm { font-size: 110px; }
+    .folder { position: absolute; width: 760px; height: 480px; top: 170px; border-radius: 26px; background: #d9b26a; }
+    .ftab { position: absolute; left: 0; top: -40px; width: 260px; height: 60px; border-radius: 18px 18px 0 0; background: #c79a4f; }
+    .fname { position: absolute; left: 40px; bottom: 30px; font-family: "Sora"; font-weight: 800; font-size: 54px; color: #5a3d1a; }
+    .adboard { position: absolute; left: 460px; right: 460px; top: 150px; padding: 50px; border-radius: 30px; background: #F5F7FA; color: #0B1E3F; text-align: center; border: 10px solid #76B900; box-shadow: 0 30px 70px rgba(0,0,0,0.5); }
+    .adk { font-family: "Sora"; font-weight: 800; font-size: 80px; color: #FF4D5E; }
+    .adr { font-family: "Sora"; font-weight: 800; font-size: 200px; line-height: 1; }
+    .adc { font-family: "Sora"; font-weight: 800; font-size: 60px; color: #76B900; letter-spacing: 0.2em; }
+    .adl { font-family: "Inter"; font-weight: 600; font-size: 30px; color: #5b6b85; margin-top: 16px; }
+    .seals { gap: 50px; }
+    .seal { width: 400px; height: 400px; border-radius: 50%; border: 14px double #c9a227; background: #0e2347; display: grid; place-items: center; text-align: center; padding: 50px; font-family: "Sora"; font-weight: 800; font-size: 40px; color: #f1d27a; }
+    .plus { font-family: "Sora"; font-weight: 800; font-size: 120px; color: #fff; }
+    .sigpaper { position: absolute; left: 460px; right: 460px; top: 150px; height: 640px; border-radius: 20px; background: #f5f1e6; padding: 50px; box-shadow: 0 30px 70px rgba(0,0,0,0.5); }
+    .sigpaper .lines i { display: block; height: 18px; margin: 18px 0; border-radius: 9px; background: #d8d1bf; }
+    .signame { position: absolute; left: 60px; right: 60px; bottom: 110px; font-family: "Sora"; font-weight: 800; font-size: 110px; color: #0B1E3F; background: #0B1E3F; -webkit-background-clip: text; background-clip: text; font-style: italic; text-shadow: none; }
+    .sigline { position: absolute; left: 60px; right: 60px; bottom: 96px; height: 6px; background: #0B1E3F; }
+    .cal { position: absolute; left: 160px; right: 160px; top: 260px; display: grid; grid-template-columns: repeat(11, 1fr); gap: 16px; }
+    .day { height: 300px; border-radius: 22px; background: #13294f; border: 3px solid rgba(255,255,255,0.18); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .day b { font-family: "Sora"; font-weight: 800; font-size: 96px; } .day span { font-family: "Inter"; font-weight: 700; font-size: 22px; letter-spacing: 0.2em; opacity: 0.8; }
+    .vs { gap: 60px; } .vst { padding: 20px 46px; border: 12px solid var(--c); border-radius: 26px; color: var(--c); font-family: "Sora"; font-weight: 800; font-size: 96px; background: rgba(6,18,38,0.6); }
+    .vsm { font-family: "Sora"; font-weight: 800; font-size: 70px; color: rgba(245,247,250,0.5); }
+    .nmbig { font-family: "Sora"; font-weight: 800; font-size: 90px; }
+    .swap { position: relative; width: 900px; height: 170px; perspective: 900px; }
+    .sa, .sb { position: absolute; inset: 0; border-radius: 26px; display: grid; place-items: center; font-family: "Sora"; font-weight: 800; font-size: 90px; }
+    .sa { background: #00C2FF; color: #0B1E3F; } .sb { background: #76B900; color: #0B1E3F; opacity: 0; }
+    .debate { gap: 40px; } .dbx { position: relative; width: 640px; padding: 60px 44px 44px; border-radius: 30px; background: #F5F7FA; color: #0B1E3F; font-family: "Sora"; font-weight: 700; font-size: 50px; line-height: 1.2; }
+    .dbx.r { background: #dff7e6; } .dq { position: absolute; left: 24px; top: -30px; font-size: 140px; color: #00C2FF; line-height: 1; } .scl { font-size: 110px; }
+    .search { position: absolute; left: 320px; right: 320px; top: 220px; }
+    .sbar { padding: 30px 40px; border-radius: 60px; background: #F5F7FA; color: #0B1E3F; font-family: "Sora"; font-weight: 700; font-size: 58px; display: flex; gap: 30px; align-items: center; box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+    .q { display: inline-block; font-family: "Sora"; letter-spacing: 0.04em; }
+    .sres { margin-top: 40px; padding: 40px; border-radius: 30px; background: rgba(6,18,38,0.85); border: 3px solid #5cff8a; }
+    .r1 { font-family: "Sora"; font-weight: 800; font-size: 52px; color: #5cff8a; } .r2 { font-family: "Inter"; font-weight: 600; font-size: 46px; margin-top: 12px; } .r2 b { color: #fff; font-family: "Sora"; }
+    .twocol { gap: 50px; align-items: stretch; } .tc { width: 680px; padding: 46px; border-radius: 30px; }
+    .tc h3 { font-family: "Sora"; font-weight: 800; font-size: 50px; margin: 0 0 24px; } .tc p { font-family: "Inter"; font-weight: 600; font-size: 40px; margin: 14px 0; line-height: 1.25; }
+    .tc.ok { background: rgba(92,255,138,0.12); border: 4px solid #5cff8a; } .tc.ok h3 { color: #5cff8a; }
+    .tc.q { background: rgba(255,138,0,0.12); border: 4px solid #FF8A00; } .tc.q h3 { color: #FF8A00; }
+    .tline { position: absolute; left: 120px; right: 120px; top: 280px; height: 400px; }
+    .tbar { position: absolute; left: 8%; right: 8%; top: 100px; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.15); }
+    .tprog { position: absolute; inset: 0; border-radius: 5px; background: linear-gradient(90deg, #76B900, #5cff8a); transform-origin: 0 50%; }
+    .tp { position: absolute; top: 0; width: 300px; margin-left: -150px; text-align: center; }
+    .tdot { width: 46px; height: 46px; margin: 82px auto 0; border-radius: 50%; background: #F5F7FA; border: 8px solid #0B1E3F; }
+    .tdate { margin-top: 26px; font-family: "Sora"; font-weight: 800; font-size: 46px; color: #00C2FF; }
+    .tlab { margin-top: 6px; font-family: "Inter"; font-weight: 600; font-size: 32px; }
+    .tp.q .tdate { color: #FF8A00; font-size: 70px; } .tp.q .tlab { font-family: "Sora"; font-weight: 800; color: #FF8A00; font-size: 40px; }
+    .list3 { position: absolute; left: 260px; right: 260px; top: 130px; }
+    .l3t { font-family: "Sora"; font-weight: 800; font-size: 46px; letter-spacing: 0.3em; color: #5cff8a; margin-bottom: 26px; }
+    .l3 { display: flex; align-items: center; gap: 36px; margin: 22px 0; padding: 22px 30px; border-radius: 26px; background: rgba(6,18,38,0.7); border: 3px solid rgba(255,255,255,0.12); min-height: 140px; }
+    .l3 .n { width: 100px; height: 100px; flex: none; border-radius: 50%; display: grid; place-items: center; font-family: "Sora"; font-weight: 800; font-size: 56px; background: rgba(255,255,255,0.12); }
+    .l3 .n.on { background: #5cff8a; color: #0B1E3F; }
+    .l3 .tx { font-family: "Sora"; font-weight: 700; font-size: 50px; line-height: 1.15; }
+    .subbtn { padding: 30px 80px; border-radius: 22px; background: #FF0033; font-family: "Sora"; font-weight: 800; font-size: 90px; letter-spacing: 0.04em; color: #fff; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
+    .bell { font-size: 110px; }
+    .bigs b { color: #5cff8a; }
+    .nextcard { display: flex; gap: 40px; align-items: center; padding: 50px 60px; border-radius: 30px; background: #120712; border: 4px solid #FF4D5E; font-family: "Sora"; font-weight: 800; font-size: 60px; max-width: 1400px; box-shadow: 0 0 80px rgba(255,77,94,0.35); }
+    .nextcard .lock { font-size: 110px; }
+    /* graf */
+    .chart { position: absolute; left: 260px; top: 170px; width: 1400px; height: 700px; }
+    .clabel { font-family: "Sora"; font-weight: 800; font-size: 44px; margin-bottom: 10px; color: #cfe0ff; }
+    .cval { position: absolute; right: 40px; font-family: "Sora"; font-weight: 800; font-size: 150px; text-shadow: 0 16px 50px rgba(0,0,0,0.6); }
+    .cnt { font-family: "Sora"; font-weight: 800; font-size: 220px; letter-spacing: -0.03em; color: #5cff8a; line-height: 1; text-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+    .tickwall { position: absolute; left: 150px; right: 150px; top: 170px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
+    .tk { height: 260px; border-radius: 22px; background: rgba(6,18,38,0.85); border: 3px solid rgba(255,255,255,0.12); padding: 20px; position: relative; }
+    .tk.big { border-color: #76B900; } .tk .sym { font-family: "Sora"; font-weight: 800; font-size: 40px; color: #76B900; height: 50px; }
+    .tk svg { width: 100%; height: 130px; } .tk .pct { position: absolute; right: 20px; top: 16px; font-size: 40px; }
+    .hist { position: absolute; left: 240px; right: 240px; top: 170px; height: 680px; }
+    .hl { font-family: "Sora"; font-weight: 800; font-size: 40px; color: #cfe0ff; }
+    .hbars { position: absolute; left: 0; right: 0; bottom: 60px; height: 480px; display: flex; align-items: flex-end; gap: 12px; border-bottom: 4px solid rgba(255,255,255,0.3); }
+    .hb { flex: 1; background: #3d6fb6; border-radius: 6px 6px 0 0; } .hb.neg { background: #FF4D5E; } .hb.spike { background: #5cff8a; box-shadow: 0 0 40px #5cff8a; }
+    .spikelab { position: absolute; right: 160px; top: 40px; padding: 14px 26px; border-radius: 16px; background: #5cff8a; color: #0B1E3F; font-family: "Sora"; font-weight: 800; font-size: 48px; }
+    /* studio */
+    .yus { position: absolute; left: 180px; bottom: 60px; height: 900px; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5)); }
+    .sq { position: absolute; left: 960px; right: 140px; top: 300px; font-family: "Sora"; font-weight: 800; font-size: 84px; line-height: 1.1; }
+    .brandbug { position: absolute; left: 960px; top: 200px; font-family: "Sora"; font-weight: 800; font-size: 30px; letter-spacing: 0.3em; color: #5cff8a; }
+    /* misc */
+    .note { position: absolute; left: 60px; bottom: 170px; padding: 18px 30px; border-radius: 18px; background: rgba(6,18,38,0.88); border-left: 8px solid #FF8A00; font-family: "Sora"; font-weight: 700; font-size: 38px; }
+    .signb { position: absolute; left: 0; right: 0; top: 170px; margin: 0 auto; width: max-content; padding: 22px 40px; border-radius: 20px; background: #F5F7FA; color: #0B1E3F; font-family: "Sora"; font-weight: 800; font-size: 50px; border: 6px solid #FF4D5E; }
+    .phone { position: absolute; right: 200px; top: 160px; width: 380px; height: 720px; border-radius: 50px; background: #0b1220; border: 10px solid #2a3346; text-align: center; padding-top: 140px; box-shadow: 0 30px 70px rgba(0,0,0,0.6); }
+    .ptop { font-family: "Inter"; font-weight: 600; font-size: 30px; color: #9fb3d1; } .pname { font-family: "Sora"; font-weight: 800; font-size: 70px; margin-top: 20px; }
+    .pbtn { position: absolute; left: 0; right: 0; bottom: 80px; display: flex; justify-content: space-around; } .pbtn i { width: 110px; height: 110px; border-radius: 50%; background: #FF4D5E; } .pbtn i.g { background: #22C55E; }
+
+  </style>
+  <div id="root" data-composition-id="fx" data-width="1920" data-height="1080">
+        <div id="sc001" class="clip scene" data-start="0.0" data-duration="7.359" data-track-index="2"><div class="kw kw-date" id="kw001"><span>📅 12 NOV</span></div></div>
+    <div id="sc002" class="clip scene" data-start="7.359" data-duration="4.159" data-track-index="1"><div class="bgfull"></div><div class="center row"><div class="xw" id="x002_0">RUGI<div class="xline" id="xl002_0"></div></div><div class="xw" id="x002_1">GAGAL<div class="xline" id="xl002_1"></div></div></div></div>
+    <div id="sc003" class="clip scene" data-start="11.518" data-duration="6.679" data-track-index="2"><div class="bgfull grid"></div><div class="chart"><div class="clabel">Nilai pasaran Nvidia</div>
+        <svg viewBox="-20 0 1060 520" width="1300" height="640"><defs><linearGradient id="gf003" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF4D5E" stop-opacity="0.35"/><stop offset="1" stop-color="#FF4D5E" stop-opacity="0"/></linearGradient></defs>
+        <line x1="0" x2="1000" y1="100" y2="100" stroke="#1d3563" stroke-width="2"/><line x1="0" x2="1000" y1="200" y2="200" stroke="#1d3563" stroke-width="2"/><line x1="0" x2="1000" y1="300" y2="300" stroke="#1d3563" stroke-width="2"/><line x1="0" x2="1000" y1="400" y2="400" stroke="#1d3563" stroke-width="2"/><line x1="0" x2="1000" y1="500" y2="500" stroke="#1d3563" stroke-width="2"/>
+        <path id="ga003" d="M0,120 L120,140 L220,100 L330,170 L430,150 L560,260 L660,230 L800,380 L1000,470 L1000,520 L0,520 Z" fill="url(#gf003)" opacity="0"/><path id="gp003" d="M0,120 L120,140 L220,100 L330,170 L430,150 L560,260 L660,230 L800,380 L1000,470" fill="none" stroke="#FF4D5E" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle id="gd003" cx="1000" cy="470" r="16" fill="#FF4D5E" opacity="0"/></svg>
+        <div class="cval" id="gv003" style="color:#FF4D5E;top:420px">-$855B</div><div class="src2 abs">Sumber: TechCrunch</div></div><div class="kw kw-red" id="kw003"><span>-$855B</span></div></div>
+    <div id="sc005" class="clip scene" data-start="22.278" data-duration="6.261" data-track-index="2"><div class="shade"></div><img class="who" id="im005" src="assets/images/jensen-stand.png" style="right:150px;height:820px;bottom:185px" alt=""><div class="kw kw-plain" id="kw005"><span>11 HARI</span></div></div>
+    <div id="sc007" class="clip scene" data-start="32.307" data-duration="6.563" data-track-index="2"><div class="bgfull"></div><div class="center row cards"><div class="fcard" id="c007_0"><div class="ic">❤</div><div class="lb">CINTA</div></div><div class="fcard" id="c007_1"><div class="ic">🔒</div><div class="lb">RAHSIA CIP</div></div><div class="fcard" id="c007_2"><div class="ic">?</div><div class="lb">DIDAKWA PERISIK</div></div><div class="fcard" id="c007_3"><div class="ic">★</div><div class="lb">PRESIDEN</div></div></div></div>
+    <div id="sc008" class="clip scene" data-start="38.87" data-duration="5.711" data-track-index="1"><div class="bgfull"></div><div class="center col"><div class="kick" id="k008">MACAM MANA</div><div class="ttl" id="t008">CEO NVIDIA LETAK JAWATAN</div><div class="ttl g" id="h008">&amp; KEMBALI DALAM 11 HARI</div><div class="brand" id="b008">YUSUF AIMAN · Technology, Made Understandable.</div></div></div>
+    <div id="sc010" class="clip scene" data-start="51.28" data-duration="7.059" data-track-index="1"><div class="shade"></div><img class="who" id="im010" src="assets/images/jensen-stand.png" style="right:150px;height:820px;bottom:185px" alt=""><div class="namecard" id="nc010" style="right:640px"><div class="nm">JENSEN HUANG</div><div class="rl">Pengasas &amp; CEO Nvidia</div></div></div>
+    <div id="sc011" class="clip scene" data-start="58.339" data-duration="4.499" data-track-index="2"><div class="kw kw-plain" id="kw011"><span>TAIWAN → AS</span></div></div>
+    <div id="sc014" class="clip scene" data-start="71.81" data-duration="7.921" data-track-index="1"><div class="kw kw-plain" id="kw014"><span>1993</span></div></div>
+    <div id="sc016" class="clip scene" data-start="84.465" data-duration="6.328" data-track-index="1"><div class="kw kw-plain" id="kw016"><span>GPU</span></div></div>
+    <div id="sc018" class="clip scene" data-start="97.356" data-duration="5.283" data-track-index="1"><div class="bgfull"></div><div class="race"><div class="lane"><div class="who">1 CIKGU</div><div class="bar"><div class="fill fl" id="rl018"></div></div><div class="dot1"></div></div>
+        <div class="lane"><div class="who g">1,000 BUDAK</div><div class="bar"><div class="fill fr" id="rr018"></div></div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div><div class="kw kw-plain" id="kw018"><span>1 vs 1,000</span></div></div>
+    <div id="sc019" class="clip scene" data-start="102.639" data-duration="4.577" data-track-index="2"><div class="bgfull"></div><div class="race"><div class="lane"><div class="who">1 CIKGU</div><div class="bar"><div class="fill fl" id="rl019"></div></div><div class="dot1"></div></div>
+        <div class="lane"><div class="who g">1,000 BUDAK</div><div class="bar"><div class="fill fr" id="rr019"></div></div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="racetag" id="rt019">= CARA GPU BERFIKIR</div></div></div>
+    <div id="sc020" class="clip scene" data-start="107.216" data-duration="5.138" data-track-index="1"><div class="kw kw-plain" id="kw020"><span>AI</span></div></div>
+    <div id="sc023" class="clip scene" data-start="122.527" data-duration="6.484" data-track-index="2"><div class="bgfull grid"></div><div class="center col"><div class="cnt" id="cn023">$0 TRILION</div><div class="bigs" id="cl023">Syarikat pertama capai nilai ini</div></div></div>
+    <div id="sc024" class="clip scene" data-start="129.011" data-duration="5.701" data-track-index="1"><div class="shade"></div><img class="who" id="im024" src="assets/images/jensen-stand.png" style="right:150px;height:820px;bottom:185px" alt=""><div class="stamp st-green" id="tg024" style="right:600px;top:170px">33 TAHUN</div></div>
+    <div id="sc025" class="clip scene" data-start="134.712" data-duration="6.171" data-track-index="2"><div class="bgfull"></div><div class="center row beats"><div class="beat" id="bt025_0"><div class="bw">Pelabur</div><div class="bv">PERCAYA</div></div><div class="beat" id="bt025_1"><div class="bw">Pekerja</div><div class="bv">SAYANG</div></div><div class="beat" id="bt025_2"><div class="bw">Dunia tech</div><div class="bv">LEGENDA</div></div></div></div>
+    <div id="sc026" class="clip scene" data-start="140.883" data-duration="6.014" data-track-index="1"><div class="bgfull"></div><div class="center col hier"><div class="hrow" id="hr026_0">PEMEGANG SAHAM</div><div class="harrow" id="ha026_0">▼</div><div class="hrow on" id="hr026_1">LEMBAGA PENGARAH</div><div class="harrow" id="ha026_1">▼</div><div class="hrow" id="hr026_2">CEO</div></div><div class="kw kw-orange" id="kw026"><span>SIAPA BOS CEO?</span></div></div>
+    <div id="sc027" class="clip scene" data-start="146.897" data-duration="5.439" data-track-index="2"><div class="bgfull"></div><div class="center col hier"><div class="hrow" id="hr027_0">PEMEGANG SAHAM</div><div class="harrow" id="ha027_0">▼</div><div class="hrow on" id="hr027_1">LEMBAGA PENGARAH</div><div class="harrow" id="ha027_1">▼</div><div class="hrow" id="hr027_2">CEO</div></div></div>
+    <div id="sc029" class="clip scene" data-start="156.992" data-duration="3.961" data-track-index="2"><div class="kw kw-orange" id="kw029"><span>?</span></div></div>
+        <div id="tag0" class="clip ctag" data-start="0.0" data-duration="44.581" data-track-index="6"><span>HOOK</span></div>
+    <div id="tag1" class="clip ctag" data-start="47.481" data-duration="113.472" data-track-index="6"><span>BAB 1 · LELAKI BERJAKET KULIT</span></div>
+        <div id="cc1" class="clip chcard" data-start="44.581" data-duration="2.9" data-track-index="5"><div class="ccin"><div class="ccn" id="ccn1">BAB 1</div><div class="cct" id="cct1">Lelaki berjaket kulit</div><div class="ccl" id="ccl1"></div></div></div>
+    <div id="flash" class="ab"></div>
+    <div class="bug ab">YUSUF AIMAN</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#flash", { opacity: 0 });
+    function fmtNum(v, dec, pre, suf){ const s = v.toLocaleString('en-US', {minimumFractionDigits: dec, maximumFractionDigits: dec}); return pre + s + suf; }
+        tl.fromTo("#kw001 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 0.35);
+    tl.fromTo("#x002_0", {y: 40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", immediateRender: false}, 8.497);
+    tl.fromTo("#xl002_0", {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: "power3.out", immediateRender: false}, 9.197);
+    tl.fromTo("#x002_1", {y: 40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", immediateRender: false}, 10.353000000000002);
+    tl.fromTo("#xl002_1", {scaleX: 0}, {scaleX: 1, duration: 0.25, ease: "power3.out", immediateRender: false}, 11.053);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 7.309); tl.to("#flash", {opacity: 0, duration: 0.25}, 7.359);
+    tl.fromTo("#gp003", {strokeDashoffset: 1}, {strokeDashoffset: 0, duration: 2.20, ease: "power2.inOut", immediateRender: false}, 11.768);
+    tl.fromTo("#ga003", {opacity: 0}, {opacity: 1, duration: 0.6, immediateRender: false}, 13.088000000000001);
+    tl.fromTo("#gd003", {opacity: 0, scale: 0}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)", transformOrigin: "50% 50%", immediateRender: false}, 13.968);
+    tl.fromTo("#gv003", {scale: 1.8, opacity: 0}, {scale: 1, opacity: 1, duration: 0.25, ease: "power4.in", immediateRender: false}, 14.018);
+    tl.fromTo("#kw003 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 11.868);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 11.468); tl.to("#flash", {opacity: 0, duration: 0.25}, 11.518);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 18.147); tl.to("#flash", {opacity: 0, duration: 0.25}, 18.197);
+    tl.fromTo("#im005", {x: 420, opacity: 0}, {x: 0, opacity: 1, duration: 1.1, ease: "power2.out", immediateRender: false}, 24.150000000000002);
+    tl.to("#im005", {scale: 1.012, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 2}, 22.977999999999998);
+    tl.fromTo("#kw005 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 22.628);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 28.489); tl.to("#flash", {opacity: 0, duration: 0.25}, 28.539);
+    tl.fromTo("#c007_0", {rotationY: 90, opacity: 0}, {rotationY: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)", immediateRender: false}, 33.473);
+    tl.fromTo("#c007_1", {rotationY: 90, opacity: 0}, {rotationY: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)", immediateRender: false}, 33.918);
+    tl.fromTo("#c007_2", {rotationY: 90, opacity: 0}, {rotationY: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)", immediateRender: false}, 35.423);
+    tl.fromTo("#c007_3", {rotationY: 90, opacity: 0}, {rotationY: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)", immediateRender: false}, 37.258);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 32.257000000000005); tl.to("#flash", {opacity: 0, duration: 0.25}, 32.307);
+    tl.fromTo("#k008", {y: -30, opacity: 0}, {y: 0, opacity: 1, duration: 0.4, immediateRender: false}, 38.97);
+    tl.fromTo("#t008", {scale: 1.25, opacity: 0}, {scale: 1, opacity: 1, duration: 0.5, ease: "power4.out", immediateRender: false}, 39.169999999999995);
+    tl.fromTo("#h008", {y: 40, opacity: 0}, {y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.8)", immediateRender: false}, 42.788000000000004);
+    tl.fromTo("#b008", {opacity: 0}, {opacity: 1, duration: 0.6, immediateRender: false}, 40.269999999999996);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 38.82); tl.to("#flash", {opacity: 0, duration: 0.25}, 38.87);
+    tl.fromTo("#im010", {y: 50, opacity: 0, scale: 0.97}, {y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "power3.out", immediateRender: false}, 51.4);
+    tl.to("#im010", {scale: 1.012, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 3}, 51.980000000000004);
+    tl.fromTo("#nc010", {x: -40, opacity: 0}, {x: 0, opacity: 1, duration: 0.45, ease: "power3.out", immediateRender: false}, 51.730000000000004);
+    tl.fromTo("#kw011 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 59.29);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 58.289); tl.to("#flash", {opacity: 0, duration: 0.25}, 58.339);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 62.788000000000004); tl.to("#flash", {opacity: 0, duration: 0.25}, 62.838);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 67.444); tl.to("#flash", {opacity: 0, duration: 0.25}, 67.494);
+    tl.fromTo("#kw014 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 72.53500000000001);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 71.76); tl.to("#flash", {opacity: 0, duration: 0.25}, 71.81);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 79.681); tl.to("#flash", {opacity: 0, duration: 0.25}, 79.731);
+    tl.fromTo("#kw016 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 84.815);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 84.415); tl.to("#flash", {opacity: 0, duration: 0.25}, 84.465);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 90.74300000000001); tl.to("#flash", {opacity: 0, duration: 0.25}, 90.793);
+    tl.fromTo("#rl018", {scaleX: 0}, {scaleX: 0.05, duration: 5.28, ease: "none", immediateRender: false}, 97.356);
+    tl.fromTo("#rr018", {scaleX: 0}, {scaleX: 0.25, duration: 5.28, ease: "none", immediateRender: false}, 97.356);
+    tl.fromTo("#kw018 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 97.70599999999999);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 97.306); tl.to("#flash", {opacity: 0, duration: 0.25}, 97.356);
+    tl.fromTo("#rr019", {scaleX: 0.25}, {scaleX: 1, duration: 2.20, ease: "power2.in", immediateRender: false}, 102.839);
+    tl.fromTo("#rl019", {scaleX: 0.05}, {scaleX: 0.18, duration: 2.2, ease: "none", immediateRender: false}, 102.839);
+    tl.fromTo("#rt019", {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: 0.4, ease: "back.out(2)", immediateRender: false}, 105.664 - 0.2);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 102.589); tl.to("#flash", {opacity: 0, duration: 0.25}, 102.639);
+    tl.fromTo("#kw020 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 109.686);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 107.166); tl.to("#flash", {opacity: 0, duration: 0.25}, 107.216);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 112.304); tl.to("#flash", {opacity: 0, duration: 0.25}, 112.354);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 117.9); tl.to("#flash", {opacity: 0, duration: 0.25}, 117.95);
+    (function(){ const o = {v: 0}; tl.to(o, {v: 5, duration: 2.00, ease: "power2.out", onUpdate: () => { document.getElementById("cn023").textContent = fmtNum(o.v, 0, "$", " TRILION"); }}, 122.827); })();
+    tl.fromTo("#cn023", {scale: 0.8, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)", immediateRender: false}, 122.727);
+    tl.to("#cn023", {scale: 1.08, duration: 0.15, yoyo: true, repeat: 1}, 124.827);
+    tl.fromTo("#cl023", {y: 20, opacity: 0}, {y: 0, opacity: 1, duration: 0.4, immediateRender: false}, 123.127);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 122.477); tl.to("#flash", {opacity: 0, duration: 0.25}, 122.527);
+    tl.fromTo("#im024", {y: 50, opacity: 0, scale: 0.97}, {y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "power3.out", immediateRender: false}, 129.131);
+    tl.to("#im024", {scale: 1.012, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 2}, 129.71099999999998);
+    tl.fromTo("#tg024", {scale: 2.2, opacity: 0, rotation: -14}, {scale: 1, opacity: 1, rotation: -8, duration: 0.22, ease: "power4.in", immediateRender: false}, 129.911);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 128.96099999999998); tl.to("#flash", {opacity: 0, duration: 0.25}, 129.011);
+    tl.fromTo("#bt025_0", {y: 50, opacity: 0, scale: 0.8}, {y: 0, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", immediateRender: false}, 135.322);
+    tl.fromTo("#bt025_1", {y: 50, opacity: 0, scale: 0.8}, {y: 0, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", immediateRender: false}, 136.99900000000002);
+    tl.fromTo("#bt025_2", {y: 50, opacity: 0, scale: 0.8}, {y: 0, opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", immediateRender: false}, 139.781);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 134.66199999999998); tl.to("#flash", {opacity: 0, duration: 0.25}, 134.712);
+    tl.fromTo("#hr026_0", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 141.083);
+    tl.fromTo("#ha026_0", {opacity: 0}, {opacity: 1, duration: 0.2, immediateRender: false}, 141.283);
+    tl.fromTo("#hr026_1", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 141.433);
+    tl.fromTo("#ha026_1", {opacity: 0}, {opacity: 1, duration: 0.2, immediateRender: false}, 141.63299999999998);
+    tl.fromTo("#hr026_2", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 141.783);
+    tl.fromTo("#kw026 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 141.233);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 140.833); tl.to("#flash", {opacity: 0, duration: 0.25}, 140.883);
+    tl.fromTo("#hr027_0", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 146.897);
+    tl.fromTo("#ha027_0", {opacity: 0}, {opacity: 1, duration: 0.2, immediateRender: false}, 147.09699999999998);
+    tl.fromTo("#hr027_1", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 146.897);
+    tl.fromTo("#ha027_1", {opacity: 0}, {opacity: 1, duration: 0.2, immediateRender: false}, 147.09699999999998);
+    tl.fromTo("#hr027_2", {x: -60, opacity: 0}, {x: 0, opacity: 1, duration: 0.35, ease: "power3.out", immediateRender: false}, 146.897);
+    tl.to("#hr027_2", {backgroundColor: "#FF4D5E", color: "#fff", x: 30, duration: 0.25}, 151.424);
+    tl.to("#ha027_1", {color: "#FF4D5E", scale: 1.4, duration: 0.25}, 151.424);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 146.84699999999998); tl.to("#flash", {opacity: 0, duration: 0.25}, 146.897);
+    tl.fromTo("#flash", {opacity: 0}, {opacity: 0.22, duration: 0.05, immediateRender: false}, 152.286); tl.to("#flash", {opacity: 0, duration: 0.25}, 152.336);
+    tl.fromTo("#kw029 span", {y: -30, opacity: 0, scale: 0.85}, {y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false}, 157.34199999999998);
+    tl.fromTo("#ccn1", {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: 0.4, ease: "power3.out", immediateRender: false}, 44.731);
+    tl.fromTo("#cct1", {y: 30, opacity: 0}, {y: 0, opacity: 1, duration: 0.45, ease: "power3.out", immediateRender: false}, 44.931000000000004);
+    tl.fromTo("#ccl1", {scaleX: 0}, {scaleX: 1, duration: 0.8, ease: "power3.inOut", immediateRender: false}, 44.881);
+    tl.to("#cc1 .ccin", {opacity: 0, scale: 1.05, duration: 0.3}, 47.161);
+    window.__timelines["fx"] = tl;
+  </script>
+</template>

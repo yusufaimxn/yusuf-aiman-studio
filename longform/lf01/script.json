@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "001",
+  "chapter": "Hook",
+  "line": "Dua belas November. Syarikat paling penting dalam dunia AI… tiba-tiba hilang CEO dia.",
+  "visual": "Bangunan Nvidia waktu malam (foto HQ jadi isometrik), cahaya hijau, kamera tolak masuk",
+  "format": "3D",
+  "chip": "12 NOV"
+ },
+ {
+  "id": "002",
+  "chapter": "Hook",
+  "line": "Bukan sebab syarikat rugi. Bukan sebab produk gagal.",
+  "visual": "Dua perkataan dipangkah merah satu-satu: RUGI ✗, GAGAL ✗",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "003",
+  "chapter": "Hook",
+  "line": "Dalam beberapa hari je, ratusan bilion dolar lenyap dari pasaran saham. ⏸",
+  "visual": "Carta hijau patah jadi merah, nombor berpusing turun",
+  "format": "GRAF",
+  "chip": "-$855B"
+ },
+ {
+  "id": "004",
+  "chapter": "Hook",
+  "line": "Lembaga pengarah dah buat keputusan. Dia takkan kembali.",
+  "visual": "Pintu bilik lembaga tertutup, dentum",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "005",
+  "chapter": "Hook",
+  "line": "Tapi sebelas hari kemudian… dia masuk balik ikut pintu yang sama. ⏸",
+  "visual": "Pintu terbuka, Jensen (gambar: stand) melangkah masuk dari cahaya",
+  "format": "WATAK",
+  "chip": "11 HARI"
+ },
+ {
+  "id": "006",
+  "chapter": "Hook",
+  "line": "Dan yang bawa dia balik… bukan syarikat dia sendiri.",
+  "visual": "Kamera naik ke atas, Rumah Putih menyala jauh di peta",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "007",
+  "chapter": "Hook",
+  "line": "Ni cerita pasal cinta, rahsia cip, perisik yang didakwa, dan Presiden Amerika.",
+  "visual": "Empat kad terbalik satu-satu: ❤️ CINTA · 🔒 CIP · 🕵️ DIDAKWA · 🏛️ PRESIDEN",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "008",
+  "chapter": "Hook",
+  "line": "Hari ni kita bongkar satu-satu. Apa sebenarnya jadi dalam sebelas hari tu.",
+  "visual": "Tajuk video muncul besar, logo Yusuf Aiman, transisi kilat hijau",
+  "format": "SLIDE",
+  "chip": "11 HARI KELUAR"
+ },
+ {
+  "id": "009",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Tapi sebelum tu, korang kena kenal dulu siapa lelaki ni.",
+  "visual": "Pentas keynote, satu lampu sorot menyala",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "010",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Nama dia Jensen Huang. Rambut kelabu, jaket kulit hitam, dan selalu senyum atas pentas.",
+  "visual": "Jensen (gambar: stand) masuk ke tengah pentas, kad nama meluncur",
+  "format": "WATAK",
+  "chip": "JENSEN HUANG"
+ },
+ {
+  "id": "011",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Dia lahir di Taiwan, dan pindah ke Amerika masa masih budak.",
+  "visual": "Peta isometrik, garis terbang dari Taiwan ke Amerika",
+  "format": "PETA",
+  "chip": "TAIWAN → AS"
+ },
+ {
+  "id": "012",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Masa remaja, dia pernah kerja basuh pinggan dekat restoran Denny's.",
+  "visual": "Dapur restoran kecil isometrik, pinggan bertimbun, buih sabun",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "013",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Lepas belajar kejuruteraan, dia kerja reka cip komputer.",
+  "visual": "Meja kerja, pelan litar bercahaya",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "014",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Tahun 1993, dia dan dua kawan mula satu syarikat kecil. Nama dia, Nvidia.",
+  "visual": "Pejabat kecil, tiga meja, logo Nvidia menyala buat pertama kali",
+  "format": "3D",
+  "chip": "1993"
+ },
+ {
+  "id": "015",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Dan katanya, idea syarikat tu dibincang dekat meja Denny's jugak.",
+  "visual": "Kembali ke meja restoran, tiga cawan kopi, lakaran atas napkin",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "016",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Mula-mula, Nvidia buat cip grafik untuk game. Supaya game nampak cantik dan laju.",
+  "visual": "Skrin game, cip kecil bercahaya, grafik jadi tajam",
+  "format": "3D",
+  "chip": "GPU"
+ },
+ {
+  "id": "017",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Tapi rupanya, cip yang sama ni sangat pandai buat satu benda. Kira banyak benda serentak.",
+  "visual": "Cip zoom masuk, ribuan titik cahaya bergerak serentak",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "018",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Bayangkan satu cikgu matematik, lawan seribu budak yang kira serentak.",
+  "visual": "Split skrin: 1 figura vs 1,000 figura kecil, bar progres berlumba",
+  "format": "SLIDE",
+  "chip": "1 vs 1,000"
+ },
+ {
+  "id": "019",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Seribu budak tu menang. Dan itulah cara GPU berfikir.",
+  "visual": "Bar 1,000 sampai garisan penamat dulu",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "020",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Dan rupanya, itulah benda yang AI paling perlukan. ⏸",
+  "visual": "Titik cahaya bersambung jadi otak AI",
+  "format": "3D",
+  "chip": "AI"
+ },
+ {
+  "id": "021",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "ChatGPT dan banyak lagi AI besar hari ni dilatih guna cip Nvidia.",
+  "visual": "Tiga bangunan data center, semua penuh rak hijau",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "022",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Sebab tu Nvidia jadi antara syarikat paling bernilai dalam dunia.",
+  "visual": "Bangunan Nvidia membesar, menjulang atas bandar",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "023",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Malah, Nvidia pernah jadi syarikat pertama dalam sejarah yang bernilai lima trilion dolar.",
+  "visual": "Nombor kaunter laju naik, berhenti dan berkelip",
+  "format": "GRAF",
+  "chip": "$5 TRILION"
+ },
+ {
+  "id": "024",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Dan selama lebih tiga puluh tahun, orang yang pegang stereng… Jensen sorang.",
+  "visual": "Jensen (gambar: stand) di sebelah roda kemudi kapal besar",
+  "format": "WATAK",
+  "chip": "33 TAHUN"
+ },
+ {
+  "id": "025",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Pelabur percaya dia. Pekerja sayang dia. Dunia tech anggap dia legenda.",
+  "visual": "Tiga perkataan muncul berirama: PERCAYA · SAYANG · LEGENDA",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "026",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Tapi dalam syarikat besar, CEO pun ada bos. Namanya lembaga pengarah.",
+  "visual": "Slide hierarki: PEMEGANG SAHAM → LEMBAGA → CEO, anak panah turun",
+  "format": "SLIDE",
+  "chip": "SIAPA BOS CEO?"
+ },
+ {
+  "id": "027",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Lembaga ni yang lantik CEO. Dan lembaga jugak yang boleh suruh dia keluar.",
+  "visual": "Kotak LEMBAGA menyala, anak panah ke CEO bertukar merah",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "028",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "Bila satu syarikat sebesar ni bergantung pada seorang manusia…",
+  "visual": "Kamera tarik keluar: satu figura kecil menyokong bangunan gergasi",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "029",
+  "chapter": "Bab 1: Lelaki berjaket kulit",
+  "line": "…apa jadi kalau manusia tu tiba-tiba hilang? ⏸",
+  "visual": "Figura hilang, bangunan bergegar",
+  "format": "3D",
+  "chip": "?"
+ },
+ {
+  "id": "030",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Semuanya bermula hujung Oktober. Dengan satu laporan New York Times.",
+  "visual": "Surat khabar isometrik jatuh atas meja, lampu meja berkelip",
+  "format": "3D",
+  "chip": "29 OKT"
+ },
+ {
+  "id": "031",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Laporan tu kata, Jensen ada hubungan rapat dengan seorang ahli perniagaan wanita. Nama dia, Alice Huang. ⏸",
+  "visual": "Gambar Alice Huang (dibekalkan) muncul dalam bingkai, label DIDAKWA kekal di bawah",
+  "format": "WATAK",
+  "chip": "ALICE HUANG"
+ },
+ {
+  "id": "032",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Nvidia kata, pertemuan diorang tu perkara biasa. Tapi media terus menggali.",
+  "visual": "Telefon-telefon menyala satu demi satu, notifikasi bertimbun",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "033",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Hari Ahad, lapan November, Jensen buat pengakuan.",
+  "visual": "Jensen (gambar: worry) berdiri seorang, satu lampu sorot",
+  "format": "WATAK",
+  "chip": "8 NOV"
+ },
+ {
+  "id": "034",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Sebelum syarikat sempat buat apa-apa, Jensen tulis sendiri pada pekerja dia.",
+  "visual": "E-mel isometrik terbang ke ribuan skrin pekerja",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "035",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Dalam surat pada semua pekerja, dia mengaku tak setia pada isteri dia. Dan dia minta maaf.",
+  "visual": "Jensen (gambar: bow) tunduk, lampu malap; petikan surat ditaip atas skrin",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "036",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Kalau setakat isu peribadi, mungkin orang boleh maafkan.",
+  "visual": "Kamera perlahan mengelilingi Jensen",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "037",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Tapi ada satu nama dalam cerita ni yang buat ramai orang berpeluh.",
+  "visual": "Fail sulit di atas meja, lampu berkelip",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "038",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Menurut New York Times, pegawai Amerika percaya Alice Huang ada kaitan dengan perisikan China. ⏸",
+  "visual": "Gambar Alice Huang, cop besar DIDAKWA dihentak, latar merah gelap",
+  "format": "WATAK",
+  "chip": "DIDAKWA"
+ },
+ {
+  "id": "039",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Ingat ya. Ni dakwaan. Belum dibuktikan di mana-mana mahkamah.",
+  "visual": "Slide tenang: 'DAKWAAN ≠ BUKTI' dengan timbangan keadilan kecil",
+  "format": "SLIDE",
+  "chip": "BELUM DIBUKTIKAN"
+ },
+ {
+  "id": "040",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Tapi bila dakwaan macam ni keluar, ni bukan lagi gosip. Ni dah jadi isu keselamatan negara.",
+  "visual": "Bingkai berubah jadi peta, garis merah dari China ke Nvidia",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "041",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Kenapa? Sebab Jensen pegang rahsia cip paling canggih dalam dunia.",
+  "visual": "Bilik kebal, cip Blackwell bercahaya di tengah",
+  "format": "3D",
+  "chip": "RAHSIA CIP"
+ },
+ {
+  "id": "042",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Cip yang Amerika sendiri tak bagi jual ke China.",
+  "visual": "Pagar laser merah antara peta Amerika dan China",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "043",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Sejak 2022, Amerika ketatkan peraturan. Cip AI yang paling laju tak boleh dihantar ke China tanpa lesen.",
+  "visual": "Slide: 'KAWALAN EKSPORT' + ikon cip, kunci, dan peta China",
+  "format": "SLIDE",
+  "chip": "KAWALAN EKSPORT"
+ },
+ {
+  "id": "044",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Sebab sesiapa yang ada cip paling laju… dia yang menang perlumbaan AI.",
+  "visual": "Dua kereta lumba berlogo cip, satu laju ke depan",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "045",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Lembaga pengarah Nvidia terus bentuk satu jawatankuasa khas, untuk siasat.",
+  "visual": "Bilik lembaga, tujuh figura sut gelap duduk serentak",
+  "format": "3D",
+  "chip": "SIASATAN"
+ },
+ {
+  "id": "046",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Dan pasaran saham? Pasaran tak suka benda yang tak pasti.",
+  "visual": "Dinding saham, nombor mula berkelip merah",
+  "format": "GRAF",
+  "chip": "—"
+ },
+ {
+  "id": "047",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Saham Nvidia jatuh sampai sembilan belas peratus.",
+  "visual": "Carta jatuh curam, bunyi ticker laju",
+  "format": "GRAF",
+  "chip": "-19%"
+ },
+ {
+  "id": "048",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Bila saham jatuh, nilai syarikat jatuh. Duit pelabur, termasuk dana pencen, ikut susut.",
+  "visual": "Slide ringkas: SAHAM ↓ = NILAI ↓ = DUIT PELABUR ↓, setiap anak panah muncul ikut rentak",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "049",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Lebih lapan ratus lima puluh lima bilion dolar… hilang. ⏸",
+  "visual": "Angka gergasi memenuhi skrin, kemudian pecah jadi debu",
+  "format": "SLIDE",
+  "chip": "-$855B"
+ },
+ {
+  "id": "050",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Untuk bayang betapa besarnya tu, angka tu lebih besar dari ekonomi banyak negara.",
+  "visual": "Timbunan duit sebelah peta negara-negara kecil",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "051",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Hari Rabu, berita keluar. Lembaga pengarah tengah bermesyuarat.",
+  "visual": "Jam dinding berdetik, pintu bilik lembaga tertutup",
+  "format": "3D",
+  "chip": "11 NOV"
+ },
+ {
+  "id": "052",
+  "chapter": "Bab 2: Pengakuan",
+  "line": "Soalannya cuma satu. Nak simpan Jensen… atau lepaskan dia? ⏸",
+  "visual": "Dua butang di meja: hijau dan merah, kamera zoom perlahan",
+  "format": "3D",
+  "chip": "?"
+ },
+ {
+  "id": "053",
+  "chapter": "Bab 3: 12 November",
+  "line": "Khamis, dua belas November. Pagi di Amerika.",
+  "visual": "Matahari terbit atas ibu pejabat Nvidia, lampu masih hijau",
+  "format": "3D",
+  "chip": "12 NOV"
+ },
+ {
+  "id": "054",
+  "chapter": "Bab 3: 12 November",
+  "line": "Nvidia keluarkan satu kenyataan pendek. Sangat pendek.",
+  "visual": "Kertas kenyataan terbang keluar dari bangunan",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "055",
+  "chapter": "Bab 3: 12 November",
+  "line": "Jensen Huang letak jawatan sebagai CEO, presiden dan ahli lembaga. Berkuat kuasa serta-merta. ⏸",
+  "visual": "Ayat ditaip satu-satu atas skrin hitam, 'SERTA-MERTA' diserlah merah",
+  "format": "SLIDE",
+  "chip": "LETAK JAWATAN"
+ },
+ {
+  "id": "056",
+  "chapter": "Bab 3: 12 November",
+  "line": "Tiga puluh tiga tahun bina syarikat tu. Habis dalam satu perenggan.",
+  "visual": "Jaket kulit tergantung di kerusi kosong atas pentas",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "057",
+  "chapter": "Bab 3: 12 November",
+  "line": "Dan yang paling pelik, kenyataan tu langsung tak bagi sebab.",
+  "visual": "Kertas kenyataan zoom, ruang kosong di bawah, kursor berkelip",
+  "format": "SLIDE",
+  "chip": "TIADA SEBAB"
+ },
+ {
+  "id": "058",
+  "chapter": "Bab 3: 12 November",
+  "line": "Pengganti sementara? Colette Kress, ketua kewangan Nvidia sejak 2013.",
+  "visual": "Kress (gambar dibekalkan) melangkah ke kerusi CEO, kad nama meluncur",
+  "format": "WATAK",
+  "chip": "CEO INTERIM"
+ },
+ {
+  "id": "059",
+  "chapter": "Bab 3: 12 November",
+  "line": "CEO interim maksudnya, ketua sementara. Jaga kapal sampai kapten baru dijumpa.",
+  "visual": "Slide definisi ringkas: INTERIM = SEMENTARA, ikon jam pasir",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "060",
+  "chapter": "Bab 3: 12 November",
+  "line": "Lembaga juga lantik Harvey Jones jadi pengerusi lembaga, kali pertama dalam sejarah Nvidia.",
+  "visual": "Figura lembaga di hujung meja, papan nama menyala",
+  "format": "3D",
+  "chip": "PENGERUSI PERTAMA"
+ },
+ {
+  "id": "061",
+  "chapter": "Bab 3: 12 November",
+  "line": "Lembaga kata, mereka akan mula cari CEO baru. Dari dalam atau luar syarikat.",
+  "visual": "Pintu-pintu terbuka, figura calon beratur",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "062",
+  "chapter": "Bab 3: 12 November",
+  "line": "Bayangkan. Syarikat paling penting dalam dunia AI, tiba-tiba buka iklan jawatan kosong.",
+  "visual": "Papan iklan 'JAWATAN KOSONG: CEO' muncul atas bangunan Nvidia",
+  "format": "SLIDE",
+  "chip": "JAWATAN KOSONG"
+ },
+ {
+  "id": "063",
+  "chapter": "Bab 3: 12 November",
+  "line": "Hari tu, saham Nvidia jatuh lagi. Lebih dua belas peratus dalam beberapa jam.",
+  "visual": "Carta merah, kamera bergegar sedikit",
+  "format": "GRAF",
+  "chip": "-12%"
+ },
+ {
+  "id": "064",
+  "chapter": "Bab 3: 12 November",
+  "line": "Syarikat lain yang bergantung pada Nvidia pun ikut terjatuh.",
+  "visual": "Bangunan-bangunan kecil sekeliling Nvidia malap serentak",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "065",
+  "chapter": "Bab 3: 12 November",
+  "line": "Sebab bila Nvidia batuk, satu pasaran AI boleh demam.",
+  "visual": "Satu domino hijau tolak deretan domino lain",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "066",
+  "chapter": "Bab 3: 12 November",
+  "line": "Tapi tunggu. Siapa sebenarnya Alice Huang ni? ⏸",
+  "visual": "Gambar Alice Huang, latar gelap, label DIDAKWA",
+  "format": "WATAK",
+  "chip": "?"
+ },
+ {
+  "id": "067",
+  "chapter": "Bab 3: 12 November",
+  "line": "Dia pernah jadi CEO sebuah syarikat di Singapura, nama dia Megaspeed.",
+  "visual": "Bangunan pejabat Singapura, papan tanda 'MEGASPEED'",
+  "format": "3D",
+  "chip": "MEGASPEED"
+ },
+ {
+  "id": "068",
+  "chapter": "Bab 3: 12 November",
+  "line": "Megaspeed bina data center. Dan data center perlukan cip. Banyak cip Nvidia.",
+  "visual": "Rak server kosong diisi kotak cip hijau",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "069",
+  "chapter": "Bab 3: 12 November",
+  "line": "Media lapor, Megaspeed beli cip Nvidia bernilai kira-kira empat poin lapan bilion dolar.",
+  "visual": "Kotak cip bertimbun tinggi, kaunter nombor naik",
+  "format": "GRAF",
+  "chip": "$4.8B"
+ },
+ {
+  "id": "070",
+  "chapter": "Bab 3: 12 November",
+  "line": "Kerajaan Amerika dah siasat Megaspeed sejak 2024, atas syak cip disalurkan ke tempat yang tak sepatutnya.",
+  "visual": "Kanta pembesar besar atas peta Asia",
+  "format": "PETA",
+  "chip": "SIASATAN SEJAK 2024"
+ },
+ {
+  "id": "071",
+  "chapter": "Bab 3: 12 November",
+  "line": "Malah, pegawai Amerika dilapor pernah lawat data center Megaspeed di Malaysia…",
+  "visual": "Peta zoom ke Malaysia, data center isometrik",
+  "format": "PETA",
+  "chip": "MALAYSIA"
+ },
+ {
+  "id": "072",
+  "chapter": "Bab 3: 12 November",
+  "line": "…dan jumpa peralatan Nvidia yang masih dalam kotak. Tak pernah dipasang. ⏸",
+  "visual": "Pintu data center terbuka, kotak-kotak hijau belum dibuka",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "073",
+  "chapter": "Bab 3: 12 November",
+  "line": "Beli bilion-bilion dolar cip, tapi tak pasang. Soalannya, kenapa?",
+  "visual": "Slide: tanda soal besar atas kotak hijau",
+  "format": "SLIDE",
+  "chip": "KENAPA?"
+ },
+ {
+  "id": "074",
+  "chapter": "Bab 3: 12 November",
+  "line": "Pertengahan 2025, Nvidia sendiri masukkan Megaspeed dalam senarai 'jangan jual'.",
+  "visual": "Cop merah besar 'NO SELL' atas fail Megaspeed",
+  "format": "SLIDE",
+  "chip": "NO SELL"
+ },
+ {
+  "id": "075",
+  "chapter": "Bab 3: 12 November",
+  "line": "Megaspeed nafikan semua salah laku. Dan setakat hari ni, tiada sesiapa didakwa di mahkamah.",
+  "visual": "Timbangan keadilan, seimbang",
+  "format": "SLIDE",
+  "chip": "BELUM DIDAKWA"
+ },
+ {
+  "id": "076",
+  "chapter": "Bab 3: 12 November",
+  "line": "Jadi Jensen dah keluar. Lembaga dah tutup pintu.",
+  "visual": "Pintu bilik lembaga tertutup rapat",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "077",
+  "chapter": "Bab 3: 12 November",
+  "line": "Tapi ada seseorang di Washington… yang tak setuju langsung. ⏸",
+  "visual": "Kamera terbang ke Rumah Putih waktu malam",
+  "format": "PETA",
+  "chip": "WASHINGTON"
+ },
+ {
+  "id": "078",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Sekarang kita masuk sebelas hari paling pelik dalam sejarah Nvidia.",
+  "visual": "Kalendar isometrik, 11 kotak menyala satu-satu",
+  "format": "SLIDE",
+  "chip": "HARI 1"
+ },
+ {
+  "id": "079",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Tanpa Jensen, Nvidia cuba tunjuk pada dunia yang semuanya terkawal.",
+  "visual": "Kress di bilik kawalan, skrin-skrin hijau stabil",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "080",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Tujuh belas November, lembaga tubuhkan jawatankuasa baru. Khas untuk keselamatan negara dan kawalan eksport.",
+  "visual": "Bilik baru dibuka, papan tanda 'KESELAMATAN NEGARA'",
+  "format": "3D",
+  "chip": "17 NOV"
+ },
+ {
+  "id": "081",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Hari yang sama, Jabatan Kehakiman dan Jabatan Perdagangan Amerika keluarkan kenyataan bersama pasal Megaspeed.",
+  "visual": "Dua cop kerajaan bertemu di tengah skrin",
+  "format": "SLIDE",
+  "chip": "DOJ + COMMERCE"
+ },
+ {
+  "id": "082",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Mereka sahkan, Megaspeed dah disiasat sejak 2024. Dan Alice Huang pernah ditemu bual.",
+  "visual": "Bilik soal siasat isometrik, kerusi kosong, lampu atas",
+  "format": "3D",
+  "chip": "DISIASAT"
+ },
+ {
+  "id": "083",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Maksudnya, Nvidia sendiri mengaku. Cip diorang dah jadi isu negara, bukan isu bisnes je.",
+  "visual": "Cip di tengah meja, bendera-bendera kecil mengelilingi",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "084",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Tapi di luar, ada satu gerakan yang makin kuat.",
+  "visual": "Bandar waktu malam, skrin telefon menyala di setiap tingkap",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "085",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Orang mula sain petisyen. Minta Jensen dibawa balik.",
+  "visual": "Kertas petisyen panjang bergulung keluar, nama bertambah",
+  "format": "3D",
+  "chip": "PETISYEN"
+ },
+ {
+  "id": "086",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Pelabur, pekerja, peminat tech. Semua ada satu mesej yang sama.",
+  "visual": "Tiga kumpulan figura angkat papan tanda hijau",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "087",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Dalam beberapa hari, lebih seratus lapan puluh ribu tandatangan.",
+  "visual": "Pembilang nombor laju naik",
+  "format": "GRAF",
+  "chip": "180,000+"
+ },
+ {
+  "id": "088",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Antara yang sain? Elon Musk. ⏸",
+  "visual": "Satu tandatangan besar menyala, nama 'ELON MUSK' diserlah",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "089",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Jensen pun buka mulut. Dia kata, dia akan rasa 'honored' kalau diminta kembali.",
+  "visual": "Jensen (gambar: stand) di rumah, telefon di tangan, petikan 'honored' muncul",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "090",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Jawapan lembaga? Tak. Mereka tiada niat nak lantik dia semula.",
+  "visual": "Surat balasan dengan cop merah",
+  "format": "SLIDE",
+  "chip": "DITOLAK"
+ },
+ {
+  "id": "091",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Bagi lembaga, isu keselamatan negara bukan benda yang boleh diselesaikan dengan petisyen.",
+  "visual": "Petisyen panjang berhenti di depan pintu besi",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "092",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Jadi pintu dah betul-betul tertutup. Kan? ⏸",
+  "visual": "Pintu bilik lembaga, mangga besar dikunci",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "093",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Di sinilah Rumah Putih masuk.",
+  "visual": "Rumah Putih menyala dalam gelap",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "094",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Dari awal lagi, Presiden Trump dah kata Jensen patut kekal sebagai CEO.",
+  "visual": "Trump (gambar dibekalkan) di podium, kad nama meluncur",
+  "format": "WATAK",
+  "chip": "TRUMP"
+ },
+ {
+  "id": "095",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Bagi Trump, Jensen ialah antara aset paling penting Amerika dalam perlumbaan AI.",
+  "visual": "Trump (gambar dibekalkan), ikon cip hijau berputar di sebelah",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "096",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Media lapor, Naib Presiden JD Vance pun turun padang, bawa mesej yang sama pada lembaga.",
+  "visual": "Vance (gambar dibekalkan) berjalan ke arah bangunan Nvidia",
+  "format": "WATAK",
+  "chip": "DILAPOR"
+ },
+ {
+  "id": "097",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Kenapa kerajaan Amerika peduli sangat siapa jadi CEO sebuah syarikat swasta?",
+  "visual": "Soalan ditaip besar atas skrin, satu perkataan diserlah: SWASTA",
+  "format": "SLIDE",
+  "chip": "?"
+ },
+ {
+  "id": "098",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Sebab Nvidia dah bukan syarikat biasa. Cip dia ialah senjata dalam perlumbaan AI antara Amerika dan China. ⏸",
+  "visual": "Peta dunia: dua blok besar, cip hijau di tengah macam bidak catur",
+  "format": "PETA",
+  "chip": "PERANG CIP"
+ },
+ {
+  "id": "099",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Dan dalam perang ni, Amerika nak orang yang paling faham cip tu… pegang stereng.",
+  "visual": "Bidak catur hijau bertukar jadi Jensen (gambar: stand)",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "100",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Jom kita tengok balik apa yang dah jadi setakat ni.",
+  "visual": "Garis masa melintang muncul: 29 OKT → 8 NOV → 12 NOV → 17 NOV",
+  "format": "SLIDE",
+  "chip": "RECAP"
+ },
+ {
+  "id": "101",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Laporan keluar. Jensen mengaku. Jensen letak jawatan. Kerajaan mula bersuara.",
+  "visual": "Setiap titik garis masa menyala ikut ayat",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "102",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Dan sekarang, semua mata tertumpu pada satu tempat. Washington.",
+  "visual": "Garis masa berhenti, tanda soal di hujung",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "103",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Ahad malam, dua puluh dua November. Trump kata dia sendiri telefon Jensen.",
+  "visual": "Telefon berdering di rumah Jensen, malam",
+  "format": "3D",
+  "chip": "22 NOV"
+ },
+ {
+  "id": "104",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Dan dia terus desak supaya Jensen dibawa balik.",
+  "visual": "Garis cahaya dari Rumah Putih ke bangunan Nvidia",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "105",
+  "chapter": "Bab 4: 11 hari",
+  "line": "Esok pagi, Isnin. Lembaga pengarah Nvidia bermesyuarat sekali lagi. ⏸",
+  "visual": "Bilik lembaga, tujuh kerusi, lampu menyala",
+  "format": "3D",
+  "chip": "23 NOV"
+ },
+ {
+  "id": "106",
+  "chapter": "Bab 5: Kembali",
+  "line": "Isnin, dua puluh tiga November. Keputusan keluar.",
+  "visual": "Pintu bilik lembaga terbuka perlahan, cahaya putih menyilau",
+  "format": "3D",
+  "chip": "23 NOV"
+ },
+ {
+  "id": "107",
+  "chapter": "Bab 5: Kembali",
+  "line": "Lembaga undi sebulat suara. Jensen Huang dilantik semula sebagai CEO. ⏸",
+  "visual": "Tujuh tangan naik serentak, lampu bangunan Nvidia menyala semula",
+  "format": "3D",
+  "chip": "DILANTIK SEMULA"
+ },
+ {
+  "id": "108",
+  "chapter": "Bab 5: Kembali",
+  "line": "Sebelas hari selepas dia keluar. Tepat.",
+  "visual": "Kalendar: 11 kotak, kotak terakhir menyala hijau",
+  "format": "SLIDE",
+  "chip": "11 HARI"
+ },
+ {
+  "id": "109",
+  "chapter": "Bab 5: Kembali",
+  "line": "Tapi ayat paling penting dalam kenyataan Nvidia hari tu bukan pasal Jensen.",
+  "visual": "Kertas kenyataan, satu ayat mula diserlah",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "110",
+  "chapter": "Bab 5: Kembali",
+  "line": "Nvidia kata, lembaga terima input dari peringkat tertinggi kerajaan Amerika.",
+  "visual": "Ayat penuh atas skrin, 'KERAJAAN AMERIKA' diserlah hijau, zoom perlahan",
+  "format": "SLIDE",
+  "chip": "INPUT KERAJAAN AS"
+ },
+ {
+  "id": "111",
+  "chapter": "Bab 5: Kembali",
+  "line": "Dan berdasarkan input tu, mereka yakin Jensen bukan risiko keselamatan negara.",
+  "visual": "Perisai hijau muncul di depan Jensen (gambar: stand)",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "112",
+  "chapter": "Bab 5: Kembali",
+  "line": "Cuba fikir sekejap. Lembaga yang kata 'tak' minggu lepas… sekarang kata 'ya', sebulat suara.",
+  "visual": "Split skrin: cop DITOLAK vs cop DILANTIK SEMULA",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "113",
+  "chapter": "Bab 5: Kembali",
+  "line": "Trump sendiri tak sorok. Dia kata, campur tangan dia sangat penting.",
+  "visual": "Trump (gambar dibekalkan) di podium",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "114",
+  "chapter": "Bab 5: Kembali",
+  "line": "Pasaran saham? Meletup.",
+  "visual": "Dinding saham, carta melonjak, bunga api hijau",
+  "format": "GRAF",
+  "chip": "—"
+ },
+ {
+  "id": "115",
+  "chapter": "Bab 5: Kembali",
+  "line": "Saham Nvidia melonjak lebih tiga puluh tiga peratus. Dalam satu hari. ⏸",
+  "visual": "Carta hijau tegak ke atas, bunyi ticker laju",
+  "format": "GRAF",
+  "chip": "+33%"
+ },
+ {
+  "id": "116",
+  "chapter": "Bab 5: Kembali",
+  "line": "Harga saham tutup sekitar seratus enam puluh lima dolar.",
+  "visual": "Papan harga berpusing, berhenti pada angka",
+  "format": "GRAF",
+  "chip": "$165.57"
+ },
+ {
+  "id": "117",
+  "chapter": "Bab 5: Kembali",
+  "line": "Untuk syarikat sebesar Nvidia, lompatan macam ni sangat jarang berlaku.",
+  "visual": "Graf sejarah, lonjakan hari tu menonjol tinggi",
+  "format": "GRAF",
+  "chip": "—"
+ },
+ {
+  "id": "118",
+  "chapter": "Bab 5: Kembali",
+  "line": "Colette Kress pulang ke kerja asal dia, ketua kewangan.",
+  "visual": "Kress (gambar dibekalkan) serahkan kerusi CEO, berjalan ke pejabat kewangan",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "119",
+  "chapter": "Bab 5: Kembali",
+  "line": "Sebelas hari jadi CEO syarikat paling panas dalam dunia. Lepas tu, balik jaga akaun.",
+  "visual": "Kad nama Kress bertukar: CEO INTERIM → CFO",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "120",
+  "chapter": "Bab 5: Kembali",
+  "line": "Dan Jensen? Dia kata, dia akan jadi CEO yang lebih baik kali kedua ni.",
+  "visual": "Jensen (gambar: stand) kembali ke pentas, lampu sorot",
+  "format": "WATAK",
+  "chip": "—"
+ },
+ {
+  "id": "121",
+  "chapter": "Bab 5: Kembali",
+  "line": "Happy ending, kan? ⏸",
+  "visual": "Konfeti hijau, kemudian berhenti di udara",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "122",
+  "chapter": "Bab 5: Kembali",
+  "line": "Tak semudah tu.",
+  "visual": "Konfeti jatuh, lampu malap",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "123",
+  "chapter": "Bab 5: Kembali",
+  "line": "Ahli politik Amerika marah. Senator Elizabeth Warren panggil keputusan ni 'reckless'. Cuai.",
+  "visual": "Petikan 'RECKLESS' dihentak besar atas skrin, bergegar",
+  "format": "SLIDE",
+  "chip": "'RECKLESS'"
+ },
+ {
+  "id": "124",
+  "chapter": "Bab 5: Kembali",
+  "line": "Sebab persoalannya: kenapa kerajaan boleh tentukan siapa ketua syarikat swasta?",
+  "visual": "Dua tangan tarik kerusi CEO dari dua arah",
+  "format": "3D",
+  "chip": "?"
+ },
+ {
+  "id": "125",
+  "chapter": "Bab 5: Kembali",
+  "line": "Kalau hari ni Nvidia, esok syarikat mana pulak?",
+  "visual": "Deretan bangunan syarikat lain, satu-satu disuluh lampu",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "126",
+  "chapter": "Bab 5: Kembali",
+  "line": "Ada yang kata, ni bahaya untuk pasaran bebas. Ada yang kata, ni perlu sebab cip dah jadi senjata.",
+  "visual": "Split skrin: dua figura berdebat, ikon timbangan di tengah",
+  "format": "SLIDE",
+  "chip": "DUA PANDANGAN"
+ },
+ {
+  "id": "127",
+  "chapter": "Bab 5: Kembali",
+  "line": "Dan siasatan terhadap semua ni? Belum habis. ⏸",
+  "visual": "Fail siasatan masih terbuka, lampu meja menyala",
+  "format": "3D",
+  "chip": "SIASATAN BERJALAN"
+ },
+ {
+  "id": "128",
+  "chapter": "Bab 5: Kembali",
+  "line": "Siasatan bebas Nvidia diteruskan. Kongres nak dengar sendiri dari Jensen.",
+  "visual": "Kerusi saksi kosong di depan panel Kongres",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "129",
+  "chapter": "Bab 5: Kembali",
+  "line": "Dan beberapa hari selepas Jensen kembali, keluar satu lagi laporan yang buat semua orang terdiam. ⏸",
+  "visual": "Kamera terbang merentas lautan ke arah China",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "130",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Dua puluh tujuh November. Bloomberg keluarkan hasil siasatan.",
+  "visual": "Surat khabar isometrik berpusing, tajuk berita menyala",
+  "format": "3D",
+  "chip": "27 NOV"
+ },
+ {
+  "id": "131",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Di Shanghai, ada satu projek data center gergasi.",
+  "visual": "Bandar Shanghai waktu malam, kompleks data center besar",
+  "format": "3D",
+  "chip": "SHANGHAI"
+ },
+ {
+  "id": "132",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Projek ni dilaporkan boleh muatkan sampai lapan ratus ribu server.",
+  "visual": "Kamera terbang atas deretan rak tak berpenghujung",
+  "format": "3D",
+  "chip": "800,000 SERVER"
+ },
+ {
+  "id": "133",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Dan di dalamnya, Bloomberg jumpa sesuatu yang sepatutnya tak ada di situ. ⏸",
+  "visual": "Lampu suluh menyuluh satu rak di hujung lorong",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "134",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Satu rak server Nvidia Blackwell. Antara cip AI paling berkuasa yang Nvidia buat.",
+  "visual": "Rak GB300 bercahaya hijau terang, zoom masuk",
+  "format": "3D",
+  "chip": "BLACKWELL"
+ },
+ {
+  "id": "135",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Masalahnya, Amerika wajibkan lesen untuk hantar cip macam ni ke China.",
+  "visual": "Pagar laser merah muncul keliling rak",
+  "format": "3D",
+  "chip": "PERLU LESEN"
+ },
+ {
+  "id": "136",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Macam mana Bloomberg tahu? Dari satu benda kecil. Nombor siri.",
+  "visual": "Label kecil di belakang rak, zoom sangat dekat",
+  "format": "3D",
+  "chip": "NOMBOR SIRI"
+ },
+ {
+  "id": "137",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Nombor siri tu macam IC untuk mesin. Setiap satu unik.",
+  "visual": "Slide: kad IC ringkas bertukar jadi label nombor siri",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "138",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Bila syarikat jual server, nombor siri didaftar untuk waranti. Dan sesetengah rekod waranti tu boleh disemak awam.",
+  "visual": "Skrin carian waranti ringkas, nombor ditaip, hasil muncul",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "139",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Nombor siri tu dicari dalam pangkalan data waranti awam, dan dijejak ke Gigabyte, pembuat server di Taiwan.",
+  "visual": "Garis cahaya dari label ke kilang di Taiwan",
+  "format": "PETA",
+  "chip": "GIGABYTE"
+ },
+ {
+  "id": "140",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Gigabyte tak beritahu siapa pembeli asal rak tu. Mereka kata semua bisnes mereka ikut undang-undang.",
+  "visual": "Pintu kilang tertutup",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "141",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Dan yang lebih pelik, rak ni dijadikan cagaran untuk pinjaman bank.",
+  "visual": "Rak di atas timbangan, bertukar dengan timbunan duit",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "142",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Sembilan puluh enam juta yuan. Kira-kira empat belas juta dolar Amerika. ⏸",
+  "visual": "Angka besar berpusing atas skrin, dua mata wang bersebelahan",
+  "format": "SLIDE",
+  "chip": "$14 JUTA"
+ },
+ {
+  "id": "143",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Siapa punya data center ni? Bloomberg kata, ia dikaitkan dengan Alice Huang.",
+  "visual": "Gambar Alice Huang di pintu data center, label DIKAITKAN",
+  "format": "WATAK",
+  "chip": "DIKAITKAN"
+ },
+ {
+  "id": "144",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Satu syarikat di situ dilapor rapat dengan Megaspeed. Syarikat tu kata, hubungan diorang cuma urusan bisnes biasa.",
+  "visual": "Dua bangunan, satu jambatan cahaya nipis di antara",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "145",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Dan Bloomberg sendiri kata, tiada bukti Megaspeed yang terus alihkan cip ke situ.",
+  "visual": "Timbangan keadilan, masih seimbang",
+  "format": "SLIDE",
+  "chip": "TIADA BUKTI TERUS"
+ },
+ {
+  "id": "146",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Jadi kita kena adil. Yang kita tahu, cuma ada rak. Siapa yang hantar, belum terjawab.",
+  "visual": "Slide dua kolum: 'YANG KITA TAHU' vs 'BELUM TERJAWAB'",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "147",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Dan sebab tu, kita guna perkataan 'dilapor' dan 'didakwa' dalam video ni.",
+  "visual": "Dua label DILAPOR dan DIDAKWA diletak kemas di skrin",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "148",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Jadi persoalan besar masih tergantung.",
+  "visual": "Tanda soal besar terapung atas peta",
+  "format": "PETA",
+  "chip": "?"
+ },
+ {
+  "id": "149",
+  "chapter": "Bab 6: Rak di Shanghai",
+  "line": "Macam mana cip paling dikawal dalam dunia… boleh sampai ke tempat yang dilarang? ⏸",
+  "visual": "Laluan cip bercahaya dari Taiwan, ke Asia Tenggara, ke China",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "150",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Okay. Mungkin korang tanya. Apa kena-mengena semua ni dengan kita?",
+  "visual": "Studio gelap, lampu hijau, teks soalan muncul",
+  "format": "STUDIO",
+  "chip": "—"
+ },
+ {
+  "id": "151",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Cuba tengok peta ni. Cip dibuat di Taiwan. Dijual oleh syarikat Amerika.",
+  "visual": "Peta isometrik, cip bergerak dari Taiwan ke Amerika",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "152",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Dan banyak data center yang guna cip ni… dibina di Asia Tenggara. Singapura. Malaysia.",
+  "visual": "Peta zoom ke rantau kita, data center menyala satu-satu",
+  "format": "PETA",
+  "chip": "ASIA TENGGARA"
+ },
+ {
+  "id": "153",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Johor sendiri dah jadi antara tempat paling laju bina data center di rantau ni.",
+  "visual": "Peta Johor, kren-kren dan bangunan data center naik",
+  "format": "PETA",
+  "chip": "JOHOR"
+ },
+ {
+  "id": "154",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Maksudnya, rantau kita dah jadi sebahagian dari perang cip dunia. Sama ada kita suka atau tak. ⏸",
+  "visual": "Bidak catur hijau diletak atas peta Malaysia",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "155",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Setiap kali Amerika ketatkan peraturan, data center di rantau kita ikut terkesan.",
+  "visual": "Pagar laser merah muncul keliling rantau",
+  "format": "PETA",
+  "chip": "—"
+ },
+ {
+  "id": "156",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Itu boleh bermaksud pelaburan, kerja, dan harga servis digital yang kita guna hari-hari.",
+  "visual": "Tiga ikon naik: 🏗️ PELABURAN · 💼 KERJA · 📱 SERVIS",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "157",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Dan cerita sebelas hari ni tunjuk satu benda yang menakutkan.",
+  "visual": "Kalendar 11 hari, semua kotak padam",
+  "format": "SLIDE",
+  "chip": "—"
+ },
+ {
+  "id": "158",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Satu syarikat bernilai trilion dolar… boleh bergoyang sebab seorang manusia.",
+  "visual": "Figura kecil Jensen menyokong bangunan gergasi, bangunan bergoyang",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "159",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Dan nasib manusia tu… akhirnya ditentukan oleh kerajaan. Bukan oleh syarikat dia. ⏸",
+  "visual": "Tangan gergasi dari Rumah Putih letak Jensen balik atas bangunan",
+  "format": "3D",
+  "chip": "—"
+ },
+ {
+  "id": "160",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Jadi apa yang kita belajar dari sebelas hari ni? Tiga benda.",
+  "visual": "Slide nombor 1, 2, 3 muncul kosong",
+  "format": "SLIDE",
+  "chip": "3 PENGAJARAN"
+ },
+ {
+  "id": "161",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Satu. Satu syarikat boleh jadi terlalu bergantung pada seorang manusia.",
+  "visual": "Nombor 1 terisi, ikon figura seorang",
+  "format": "SLIDE",
+  "chip": "1"
+ },
+ {
+  "id": "162",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Dua. Cip AI hari ni dah sama penting macam minyak dan senjata.",
+  "visual": "Nombor 2 terisi, ikon cip sebelah tong minyak",
+  "format": "SLIDE",
+  "chip": "2"
+ },
+ {
+  "id": "163",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Tiga. Bila cip dah jadi isu negara, kerajaan akan masuk campur. Walaupun dalam syarikat swasta.",
+  "visual": "Nombor 3 terisi, ikon Rumah Putih",
+  "format": "SLIDE",
+  "chip": "3"
+ },
+ {
+  "id": "164",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Siasatan masih berjalan. Cerita ni belum habis. Dan kita akan terus ikut.",
+  "visual": "Fail terbuka, lampu meja, kamera tarik keluar perlahan",
+  "format": "3D",
+  "chip": "BERSAMBUNG"
+ },
+ {
+  "id": "165",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Sekarang, soalan untuk korang. Patut ke seorang manusia ada kuasa sebesar ni?",
+  "visual": "Yusuf di skrin, pandang kamera",
+  "format": "STUDIO",
+  "chip": "?"
+ },
+ {
+  "id": "166",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Komen bawah. Kita baca semua.",
+  "visual": "Yusuf senyum, tunjuk ke bawah",
+  "format": "STUDIO",
+  "chip": "KOMEN BAWAH"
+ },
+ {
+  "id": "167",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Kalau korang nak faham cerita tech dunia dalam bahasa kita, subscribe. Setiap Sabtu malam ada cerita baru.",
+  "visual": "Butang subscribe ditekan, loceng berbunyi",
+  "format": "SLIDE",
+  "chip": "SETIAP SABTU"
+ },
+ {
+  "id": "168",
+  "chapter": "Bab 7: Kenapa ni penting + CTA",
+  "line": "Minggu depan: macam mana Korea Utara dilapor curi lebih enam bilion dolar dari Binance. Jumpa nanti.",
+  "visual": "Teaser: bilik gelap, skrin kod merah, logo kunci pecah",
+  "format": "3D",
+  "chip": "MINGGU DEPAN"
+ }
+]
