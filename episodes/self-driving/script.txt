@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #12. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #12 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar pagi, kereta bergerak, tempat duduk pemandu kosong
+YUSUF (misteri): Apa Jadi Kalau Semua Kereta Jadi Self-Driving?
+# scene sendiri | Bandar sama, stereng lesap dari semua kereta
+YUSUF (kagum): Bayangkan, esok pagi, takde lagi orang pegang stereng. Semua kereta bergerak sendiri.
+# scene kabin | Kabin kereta cut-away, takde stereng, kerusi menghadap belakang
+YUSUF (seronok): Masuk je kereta, takde stereng, takde pedal. Korang siap boleh tidur, makan, atau siapkan kerja lagi.
+# scene lebuh | Lebuh raya, kereta sejajar bergerak tenang
+YUSUF (tenang): Atas jalan raya pulak, takde potong-memotong, takde brek mengejut. Semua kereta bergerak dengan tenang.
+# scene pejabat | Depan pejabat, kereta hantar lalu pergi
+YUSUF (pelik): Sampai je tempat kerja, kereta tu tak parking. Dia terus pergi ambil orang lain.
+# scene depoh | Depoh lorry dan teksi, kerusi pemandu kosong
+YUSUF (berat): Tapi lorry, teksi dan kereta e-hailing pun dah takde pemandu. Kerja memandu terus hilang.
+# scene hujan | Jalan malam hujan lebat, kereta berhenti tepi
+YUSUF (risau): Dan bila hujan lebat sangat, ada kereta yang terus berhenti tepi jalan, sebab dia tak nampak.
+# scene soalan | Bandar dari atas, satu kereta dengan tanda soal
+YUSUF (suspen): Habis tu, macam mana sebenarnya kereta ni nampak jalan, tanpa mata manusia?
+# scene mata | Kereta besar, robot dipangkah, sensor menyala
+YUSUF (twist): Ramai bayangkan ada robot duduk pegang stereng. Sebenarnya, kereta tu sendiri yang jadi mata.
+# scene scan | Gelang laser, kon kamera, radar, anak panah ramalan
+YUSUF (kagum): Kamera, radar dan laser scan sekeliling tanpa henti, dan komputer dalam kereta teka apa semua orang nak buat.
+# scene pemandu | Tarik keluar ke bandar malam yang mengalir lancar
+YUSUF (kagum): Jadi pemandu baru kita ni dia tak pernah mengantuk, tak pernah main phone, tapi dia masih belajar baca dunia.
+# scene akhir | Yusuf CTA
+YUSUF (ceria): Kalau esok semua kereta takde stereng, korang berani naik tak? Komen bawah!

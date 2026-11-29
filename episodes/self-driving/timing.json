@@ -1,0 +1,1111 @@
+{
+ "total": 74.89,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Semua Kereta Jadi Self-Driving?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.317,
+   "speech_start": 0.2,
+   "speech_end": 3.518,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.482
+    },
+    {
+     "text": "Jadi",
+     "start": 0.482,
+     "end": 0.835
+    },
+    {
+     "text": "Kalau",
+     "start": 0.835,
+     "end": 1.259
+    },
+    {
+     "text": "Semua",
+     "start": 1.259,
+     "end": 1.682
+    },
+    {
+     "text": "Kereta",
+     "start": 1.682,
+     "end": 2.176
+    },
+    {
+     "text": "Jadi",
+     "start": 2.176,
+     "end": 2.529
+    },
+    {
+     "text": "Self-Driving?",
+     "start": 2.529,
+     "end": 3.518
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "sendiri",
+   "text": "Bayangkan, esok pagi, takde lagi orang pegang stereng. Semua kereta bergerak sendiri.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.917,
+   "file_dur": 5.799,
+   "speech_start": 3.917,
+   "speech_end": 9.546,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan,",
+     "start": 3.917,
+     "end": 4.588
+    },
+    {
+     "text": "esok",
+     "start": 4.909,
+     "end": 5.268
+    },
+    {
+     "text": "pagi,",
+     "start": 5.268,
+     "end": 5.7
+    },
+    {
+     "text": "takde",
+     "start": 5.958,
+     "end": 6.222
+    },
+    {
+     "text": "lagi",
+     "start": 6.222,
+     "end": 6.443
+    },
+    {
+     "text": "orang",
+     "start": 6.443,
+     "end": 6.707
+    },
+    {
+     "text": "pegang",
+     "start": 6.707,
+     "end": 7.016
+    },
+    {
+     "text": "stereng.",
+     "start": 7.016,
+     "end": 7.412
+    },
+    {
+     "text": "Semua",
+     "start": 7.695,
+     "end": 8.053
+    },
+    {
+     "text": "kereta",
+     "start": 8.053,
+     "end": 8.471
+    },
+    {
+     "text": "bergerak",
+     "start": 8.471,
+     "end": 9.009
+    },
+    {
+     "text": "sendiri.",
+     "start": 9.009,
+     "end": 9.546
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "kabin",
+   "text": "Masuk je kereta, takde stereng, takde pedal. Korang siap boleh tidur, makan, atau siapkan kerja lagi.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 9.896,
+   "file_dur": 7.314,
+   "speech_start": 9.896,
+   "speech_end": 17.078,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Masuk",
+     "start": 9.896,
+     "end": 10.261
+    },
+    {
+     "text": "je",
+     "start": 10.261,
+     "end": 10.444
+    },
+    {
+     "text": "kereta,",
+     "start": 10.444,
+     "end": 10.931
+    },
+    {
+     "text": "takde",
+     "start": 10.931,
+     "end": 11.533
+    },
+    {
+     "text": "stereng,",
+     "start": 11.533,
+     "end": 12.08
+    },
+    {
+     "text": "takde",
+     "start": 12.08,
+     "end": 12.629
+    },
+    {
+     "text": "pedal.",
+     "start": 12.629,
+     "end": 13.055
+    },
+    {
+     "text": "Korang",
+     "start": 13.055,
+     "end": 13.901
+    },
+    {
+     "text": "siap",
+     "start": 13.901,
+     "end": 14.206
+    },
+    {
+     "text": "boleh",
+     "start": 14.206,
+     "end": 14.571
+    },
+    {
+     "text": "tidur,",
+     "start": 14.571,
+     "end": 14.997
+    },
+    {
+     "text": "makan,",
+     "start": 14.997,
+     "end": 15.557
+    },
+    {
+     "text": "atau",
+     "start": 15.557,
+     "end": 15.861
+    },
+    {
+     "text": "siapkan",
+     "start": 15.861,
+     "end": 16.348
+    },
+    {
+     "text": "kerja",
+     "start": 16.348,
+     "end": 16.713
+    },
+    {
+     "text": "lagi.",
+     "start": 16.713,
+     "end": 17.078
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "lebuh",
+   "text": "Atas jalan raya pulak, takde potong-memotong, takde brek mengejut. Semua kereta bergerak dengan tenang.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 17.428,
+   "file_dur": 6.687,
+   "speech_start": 17.428,
+   "speech_end": 23.972,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Atas",
+     "start": 17.428,
+     "end": 17.723
+    },
+    {
+     "text": "jalan",
+     "start": 17.723,
+     "end": 18.077
+    },
+    {
+     "text": "raya",
+     "start": 18.077,
+     "end": 18.372
+    },
+    {
+     "text": "pulak,",
+     "start": 18.372,
+     "end": 18.785
+    },
+    {
+     "text": "takde",
+     "start": 19.155,
+     "end": 19.498
+    },
+    {
+     "text": "potong-memotong,",
+     "start": 19.498,
+     "end": 20.47
+    },
+    {
+     "text": "takde",
+     "start": 20.593,
+     "end": 20.86
+    },
+    {
+     "text": "brek",
+     "start": 20.86,
+     "end": 21.083
+    },
+    {
+     "text": "mengejut.",
+     "start": 21.083,
+     "end": 21.529
+    },
+    {
+     "text": "Semua",
+     "start": 21.916,
+     "end": 22.249
+    },
+    {
+     "text": "kereta",
+     "start": 22.249,
+     "end": 22.638
+    },
+    {
+     "text": "bergerak",
+     "start": 22.638,
+     "end": 23.138
+    },
+    {
+     "text": "dengan",
+     "start": 23.138,
+     "end": 23.527
+    },
+    {
+     "text": "tenang.",
+     "start": 23.527,
+     "end": 23.972
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "pejabat",
+   "text": "Sampai je tempat kerja, kereta tu tak parking. Dia terus pergi ambil orang lain.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 24.322,
+   "file_dur": 4.833,
+   "speech_start": 24.322,
+   "speech_end": 29.155,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Sampai",
+     "start": 24.322,
+     "end": 24.744
+    },
+    {
+     "text": "je",
+     "start": 24.744,
+     "end": 24.924
+    },
+    {
+     "text": "tempat",
+     "start": 24.924,
+     "end": 25.346
+    },
+    {
+     "text": "kerja,",
+     "start": 25.346,
+     "end": 25.768
+    },
+    {
+     "text": "kereta",
+     "start": 26.04,
+     "end": 26.406
+    },
+    {
+     "text": "tu",
+     "start": 26.406,
+     "end": 26.563
+    },
+    {
+     "text": "tak",
+     "start": 26.563,
+     "end": 26.773
+    },
+    {
+     "text": "parking.",
+     "start": 26.773,
+     "end": 27.244
+    },
+    {
+     "text": "Dia",
+     "start": 27.599,
+     "end": 27.782
+    },
+    {
+     "text": "terus",
+     "start": 27.782,
+     "end": 28.057
+    },
+    {
+     "text": "pergi",
+     "start": 28.057,
+     "end": 28.331
+    },
+    {
+     "text": "ambil",
+     "start": 28.331,
+     "end": 28.606
+    },
+    {
+     "text": "orang",
+     "start": 28.606,
+     "end": 28.88
+    },
+    {
+     "text": "lain.",
+     "start": 28.88,
+     "end": 29.155
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "depoh",
+   "text": "Tapi lorry, teksi dan kereta e-hailing pun dah takde pemandu. Kerja memandu terus hilang.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 29.505,
+   "file_dur": 6.766,
+   "speech_start": 29.505,
+   "speech_end": 36.131,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 29.505,
+     "end": 29.832
+    },
+    {
+     "text": "lorry,",
+     "start": 29.832,
+     "end": 30.289
+    },
+    {
+     "text": "teksi",
+     "start": 30.289,
+     "end": 30.682
+    },
+    {
+     "text": "dan",
+     "start": 30.682,
+     "end": 31.072
+    },
+    {
+     "text": "kereta",
+     "start": 31.072,
+     "end": 31.53
+    },
+    {
+     "text": "e-hailing",
+     "start": 31.53,
+     "end": 32.183
+    },
+    {
+     "text": "pun",
+     "start": 32.183,
+     "end": 32.445
+    },
+    {
+     "text": "dah",
+     "start": 32.445,
+     "end": 32.706
+    },
+    {
+     "text": "takde",
+     "start": 32.706,
+     "end": 33.099
+    },
+    {
+     "text": "pemandu.",
+     "start": 33.099,
+     "end": 33.687
+    },
+    {
+     "text": "Kerja",
+     "start": 33.687,
+     "end": 34.509
+    },
+    {
+     "text": "memandu",
+     "start": 34.509,
+     "end": 35.032
+    },
+    {
+     "text": "terus",
+     "start": 35.032,
+     "end": 35.608
+    },
+    {
+     "text": "hilang.",
+     "start": 35.608,
+     "end": 36.131
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "hujan",
+   "text": "Dan bila hujan lebat sangat, ada kereta yang terus berhenti tepi jalan, sebab dia tak nampak.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 36.481,
+   "file_dur": 5.721,
+   "speech_start": 36.481,
+   "speech_end": 42.202,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 36.481,
+     "end": 36.732
+    },
+    {
+     "text": "bila",
+     "start": 36.732,
+     "end": 37.046
+    },
+    {
+     "text": "hujan",
+     "start": 37.046,
+     "end": 37.423
+    },
+    {
+     "text": "lebat",
+     "start": 37.423,
+     "end": 37.799
+    },
+    {
+     "text": "sangat,",
+     "start": 37.799,
+     "end": 38.301
+    },
+    {
+     "text": "ada",
+     "start": 38.583,
+     "end": 38.789
+    },
+    {
+     "text": "kereta",
+     "start": 38.789,
+     "end": 39.148
+    },
+    {
+     "text": "yang",
+     "start": 39.148,
+     "end": 39.405
+    },
+    {
+     "text": "terus",
+     "start": 39.405,
+     "end": 39.714
+    },
+    {
+     "text": "berhenti",
+     "start": 39.714,
+     "end": 40.176
+    },
+    {
+     "text": "tepi",
+     "start": 40.176,
+     "end": 40.433
+    },
+    {
+     "text": "jalan,",
+     "start": 40.433,
+     "end": 40.793
+    },
+    {
+     "text": "sebab",
+     "start": 41.027,
+     "end": 41.347
+    },
+    {
+     "text": "dia",
+     "start": 41.347,
+     "end": 41.561
+    },
+    {
+     "text": "tak",
+     "start": 41.561,
+     "end": 41.774
+    },
+    {
+     "text": "nampak.",
+     "start": 41.774,
+     "end": 42.202
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Habis tu, macam mana sebenarnya kereta ni nampak jalan, tanpa mata manusia?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 42.652,
+   "file_dur": 4.754,
+   "speech_start": 42.652,
+   "speech_end": 47.221,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Habis",
+     "start": 42.652,
+     "end": 43.095
+    },
+    {
+     "text": "tu,",
+     "start": 43.095,
+     "end": 43.39
+    },
+    {
+     "text": "macam",
+     "start": 43.571,
+     "end": 43.857
+    },
+    {
+     "text": "mana",
+     "start": 43.857,
+     "end": 44.095
+    },
+    {
+     "text": "sebenarnya",
+     "start": 44.095,
+     "end": 44.619
+    },
+    {
+     "text": "kereta",
+     "start": 44.619,
+     "end": 44.953
+    },
+    {
+     "text": "ni",
+     "start": 44.953,
+     "end": 45.096
+    },
+    {
+     "text": "nampak",
+     "start": 45.096,
+     "end": 45.429
+    },
+    {
+     "text": "jalan,",
+     "start": 45.429,
+     "end": 45.763
+    },
+    {
+     "text": "tanpa",
+     "start": 46.058,
+     "end": 46.407
+    },
+    {
+     "text": "mata",
+     "start": 46.407,
+     "end": 46.698
+    },
+    {
+     "text": "manusia?",
+     "start": 46.698,
+     "end": 47.221
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "mata",
+   "text": "Ramai bayangkan ada robot duduk pegang stereng. Sebenarnya, kereta tu sendiri yang jadi mata.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 47.671,
+   "file_dur": 6.687,
+   "speech_start": 47.671,
+   "speech_end": 54.174,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Ramai",
+     "start": 47.671,
+     "end": 48.038
+    },
+    {
+     "text": "bayangkan",
+     "start": 48.038,
+     "end": 48.649
+    },
+    {
+     "text": "ada",
+     "start": 48.649,
+     "end": 49.152
+    },
+    {
+     "text": "robot",
+     "start": 49.152,
+     "end": 49.518
+    },
+    {
+     "text": "duduk",
+     "start": 49.518,
+     "end": 49.885
+    },
+    {
+     "text": "pegang",
+     "start": 49.885,
+     "end": 50.313
+    },
+    {
+     "text": "stereng.",
+     "start": 50.313,
+     "end": 51.221
+    },
+    {
+     "text": "Sebenarnya,",
+     "start": 51.221,
+     "end": 51.954
+    },
+    {
+     "text": "kereta",
+     "start": 51.954,
+     "end": 52.524
+    },
+    {
+     "text": "tu",
+     "start": 52.524,
+     "end": 52.708
+    },
+    {
+     "text": "sendiri",
+     "start": 52.708,
+     "end": 53.196
+    },
+    {
+     "text": "yang",
+     "start": 53.196,
+     "end": 53.502
+    },
+    {
+     "text": "jadi",
+     "start": 53.502,
+     "end": 53.808
+    },
+    {
+     "text": "mata.",
+     "start": 53.808,
+     "end": 54.174
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "scan",
+   "text": "Kamera, radar dan laser scan sekeliling tanpa henti, dan komputer dalam kereta teka apa semua orang nak buat.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 54.524,
+   "file_dur": 7.157,
+   "speech_start": 54.524,
+   "speech_end": 61.425,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kamera,",
+     "start": 54.524,
+     "end": 54.981
+    },
+    {
+     "text": "radar",
+     "start": 54.981,
+     "end": 55.476
+    },
+    {
+     "text": "dan",
+     "start": 55.476,
+     "end": 55.704
+    },
+    {
+     "text": "laser",
+     "start": 55.704,
+     "end": 56.047
+    },
+    {
+     "text": "scan",
+     "start": 56.047,
+     "end": 56.332
+    },
+    {
+     "text": "sekeliling",
+     "start": 56.332,
+     "end": 56.96
+    },
+    {
+     "text": "tanpa",
+     "start": 56.96,
+     "end": 57.302
+    },
+    {
+     "text": "henti,",
+     "start": 57.302,
+     "end": 57.702
+    },
+    {
+     "text": "dan",
+     "start": 57.702,
+     "end": 57.93
+    },
+    {
+     "text": "komputer",
+     "start": 57.93,
+     "end": 58.747
+    },
+    {
+     "text": "dalam",
+     "start": 58.747,
+     "end": 59.09
+    },
+    {
+     "text": "kereta",
+     "start": 59.09,
+     "end": 59.489
+    },
+    {
+     "text": "teka",
+     "start": 59.489,
+     "end": 59.941
+    },
+    {
+     "text": "apa",
+     "start": 59.941,
+     "end": 60.169
+    },
+    {
+     "text": "semua",
+     "start": 60.169,
+     "end": 60.512
+    },
+    {
+     "text": "orang",
+     "start": 60.512,
+     "end": 60.854
+    },
+    {
+     "text": "nak",
+     "start": 60.854,
+     "end": 61.082
+    },
+    {
+     "text": "buat.",
+     "start": 61.082,
+     "end": 61.425
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "pemandu",
+   "text": "Jadi pemandu baru kita ni dia tak pernah mengantuk, tak pernah main phone, tapi dia masih belajar baca dunia.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 61.775,
+   "file_dur": 6.766,
+   "speech_start": 61.775,
+   "speech_end": 68.402,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 61.775,
+     "end": 62.057
+    },
+    {
+     "text": "pemandu",
+     "start": 62.057,
+     "end": 62.509
+    },
+    {
+     "text": "baru",
+     "start": 62.509,
+     "end": 62.792
+    },
+    {
+     "text": "kita",
+     "start": 62.792,
+     "end": 63.074
+    },
+    {
+     "text": "ni",
+     "start": 63.074,
+     "end": 63.244
+    },
+    {
+     "text": "dia",
+     "start": 63.244,
+     "end": 63.47
+    },
+    {
+     "text": "tak",
+     "start": 63.47,
+     "end": 63.696
+    },
+    {
+     "text": "pernah",
+     "start": 63.696,
+     "end": 64.091
+    },
+    {
+     "text": "mengantuk,",
+     "start": 64.091,
+     "end": 64.712
+    },
+    {
+     "text": "tak",
+     "start": 64.983,
+     "end": 65.161
+    },
+    {
+     "text": "pernah",
+     "start": 65.161,
+     "end": 65.473
+    },
+    {
+     "text": "main",
+     "start": 65.473,
+     "end": 65.696
+    },
+    {
+     "text": "phone,",
+     "start": 65.696,
+     "end": 66.008
+    },
+    {
+     "text": "tapi",
+     "start": 66.368,
+     "end": 66.658
+    },
+    {
+     "text": "dia",
+     "start": 66.658,
+     "end": 66.891
+    },
+    {
+     "text": "masih",
+     "start": 66.891,
+     "end": 67.24
+    },
+    {
+     "text": "belajar",
+     "start": 67.24,
+     "end": 67.704
+    },
+    {
+     "text": "baca",
+     "start": 67.704,
+     "end": 67.995
+    },
+    {
+     "text": "dunia.",
+     "start": 67.995,
+     "end": 68.402
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau esok semua kereta takde stereng, korang berani naik tak? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 68.802,
+   "file_dur": 4.754,
+   "speech_start": 68.802,
+   "speech_end": 73.39,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 68.802,
+     "end": 69.153
+    },
+    {
+     "text": "esok",
+     "start": 69.153,
+     "end": 69.446
+    },
+    {
+     "text": "semua",
+     "start": 69.446,
+     "end": 69.798
+    },
+    {
+     "text": "kereta",
+     "start": 69.798,
+     "end": 70.208
+    },
+    {
+     "text": "takde",
+     "start": 70.208,
+     "end": 70.559
+    },
+    {
+     "text": "stereng,",
+     "start": 70.559,
+     "end": 71.086
+    },
+    {
+     "text": "korang",
+     "start": 71.438,
+     "end": 71.698
+    },
+    {
+     "text": "berani",
+     "start": 71.698,
+     "end": 71.959
+    },
+    {
+     "text": "naik",
+     "start": 71.959,
+     "end": 72.145
+    },
+    {
+     "text": "tak?",
+     "start": 72.145,
+     "end": 72.331
+    },
+    {
+     "text": "Komen",
+     "start": 72.819,
+     "end": 73.082
+    },
+    {
+     "text": "bawah!",
+     "start": 73.082,
+     "end": 73.39
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.72
+  },
+  {
+   "id": "sendiri",
+   "start": 3.72,
+   "lines": [
+    2
+   ],
+   "duration": 6.0
+  },
+  {
+   "id": "kabin",
+   "start": 9.72,
+   "lines": [
+    3
+   ],
+   "duration": 7.53
+  },
+  {
+   "id": "lebuh",
+   "start": 17.25,
+   "lines": [
+    4
+   ],
+   "duration": 6.9
+  },
+  {
+   "id": "pejabat",
+   "start": 24.15,
+   "lines": [
+    5
+   ],
+   "duration": 5.18
+  },
+  {
+   "id": "depoh",
+   "start": 29.33,
+   "lines": [
+    6
+   ],
+   "duration": 6.98
+  },
+  {
+   "id": "hujan",
+   "start": 36.31,
+   "lines": [
+    7
+   ],
+   "duration": 6.12
+  },
+  {
+   "id": "soalan",
+   "start": 42.43,
+   "lines": [
+    8
+   ],
+   "duration": 5.02
+  },
+  {
+   "id": "mata",
+   "start": 47.45,
+   "lines": [
+    9
+   ],
+   "duration": 6.9
+  },
+  {
+   "id": "scan",
+   "start": 54.35,
+   "lines": [
+    10
+   ],
+   "duration": 7.25
+  },
+  {
+   "id": "pemandu",
+   "start": 61.6,
+   "lines": [
+    11
+   ],
+   "duration": 7.0
+  },
+  {
+   "id": "akhir",
+   "start": 68.6,
+   "lines": [
+    12
+   ],
+   "duration": 6.29
+  }
+ ]
+}
