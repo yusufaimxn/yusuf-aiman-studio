@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cast lineup</title>
+<style>html,body{margin:0;background:#0B1E3F;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from "../../lib/vendor/three.module.js";
+import { CAST } from "../lowpoly-cast.js";
+
+const q = new URLSearchParams(location.search);
+const view = q.get("view") || "lineup";
+const W = 1920, H = 1080;
+const canvas = document.getElementById("c");
+const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(window.devicePixelRatio || 1); r.setSize(W, H, true);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.1;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#0B1E3F");
+scene.fog = new THREE.Fog("#0B1E3F", 14, 34);
+scene.add(new THREE.HemisphereLight("#9fc3ff", "#0a1222", 0.9));
+const key = new THREE.DirectionalLight("#fff1dc", 2.4); key.position.set(4, 9, 7); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0006; key.shadow.normalBias = 0.03; key.shadow.camera.left = -10; key.shadow.camera.right = 10; key.shadow.camera.top = 10; key.shadow.camera.bottom = -10;
+scene.add(key);
+const rimG = new THREE.DirectionalLight("#76ff9a", 1.6); rimG.position.set(-6, 4, -6); scene.add(rimG);
+const rimB = new THREE.DirectionalLight("#00C2FF", 1.0); rimB.position.set(7, 3, -5); scene.add(rimB);
+const fill = new THREE.DirectionalLight("#cfe0ff", 0.9); fill.position.set(0, 1.5, 10); scene.add(fill);
+
+const floor = new THREE.Mesh(new THREE.CylinderGeometry(9, 9.4, 0.3, 40), new THREE.MeshStandardMaterial({ color: "#13294f", roughness: 0.9, flatShading: true }));
+floor.position.y = -0.15; floor.receiveShadow = true; scene.add(floor);
+const ring = new THREE.Mesh(new THREE.TorusGeometry(9.05, 0.05, 6, 80), new THREE.MeshBasicMaterial({ color: "#5cff8a" }));
+ring.rotation.x = Math.PI / 2; ring.position.y = 0.01; scene.add(ring);
+// soft green glow pool
+const glow = new THREE.Mesh(new THREE.CircleGeometry(5, 40), new THREE.MeshBasicMaterial({ color: "#1fd16b", transparent: true, opacity: 0.08 }));
+glow.rotation.x = -Math.PI / 2; glow.position.y = 0.02; scene.add(glow);
+
+function label(text, sub) {
+  const c = document.createElement("canvas"); c.width = 640; c.height = 160; const g = c.getContext("2d");
+  g.fillStyle = "rgba(11,30,63,0.85)"; g.beginPath(); g.roundRect(20, 20, 600, 120, 24); g.fill();
+  g.strokeStyle = "#5cff8a"; g.lineWidth = 4; g.stroke();
+  g.fillStyle = "#F5F7FA"; g.font = "800 52px Sora, Inter, sans-serif"; g.textAlign = "center"; g.fillText(text, 320, 82);
+  g.fillStyle = "#9fb3d1"; g.font = "600 30px Inter, sans-serif"; g.fillText(sub, 320, 122);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, transparent: true, depthTest: false })); s.scale.set(2.2, 0.55, 1); return s;
+}
+
+const cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 100);
+if (view === "lineup") {
+  const list = [
+    ["jensen", "JENSEN HUANG", "CEO Nvidia", "present"],
+    ["kress", "COLETTE KRESS", "CEO interim", "smile"],
+    ["trump", "DONALD TRUMP", "Presiden AS", "podium"],
+    ["vance", "JD VANCE", "Naib Presiden AS", "idle"],
+    ["board", "LEMBAGA", "pengarah (generik)", "armsCrossed"],
+    ["silhouette", "ALICE HUANG", "siluet, didakwa", "idle"],
+  ];
+  list.forEach(([k, n, s, p], i) => {
+    const rig = (k === "board" ? CAST.board(0) : CAST[k]()).pose(p);
+    const x = (i - (list.length - 1) / 2) * 2.15;
+    rig.root.position.set(x, 0, 0); rig.root.rotation.y = -0.35 + i * 0.0;
+    scene.add(rig.root);
+    const l = label(n, s); l.position.set(x, -0.05, 1.2); l.center.set(0.5, 1); scene.add(l);
+  });
+  cam.position.set(0, 4.2, 15.5); cam.lookAt(0, 1.05, 0);
+} else if (view === "jensen") {
+  const poses = ["present", "shock", "worry", "bow"];
+  poses.forEach((p, i) => {
+    const rig = CAST.jensen().pose(p);
+    const x = (i - 1.5) * 1.9;
+    rig.root.position.set(x, 0, 0); rig.root.rotation.y = -0.3;
+    scene.add(rig.root);
+    const l = label(p.toUpperCase(), "Jensen"); l.scale.set(1.5, 0.375, 1); l.position.set(x, -0.05, 1.2); l.center.set(0.5, 1); scene.add(l);
+  });
+  cam.position.set(0, 3.2, 10.5); cam.lookAt(0, 1.2, 0);
+} else if (view === "board") {
+  for (let i = 0; i < 7; i++) {
+    const rig = CAST.board(i).pose(i % 2 ? "idle" : "armsCrossed");
+    const x = (i - 3) * 1.55; rig.root.position.set(x, 0, 0); rig.root.rotation.y = -0.25; scene.add(rig.root);
+  }
+  cam.position.set(0, 3.6, 13); cam.lookAt(0, 1.1, 0);
+} else if (view === "close") {
+  const who = q.get("who") || "jensen";
+  const rig = CAST[who]().pose(q.get("pose") || "smile");
+  rig.root.rotation.y = -0.45; scene.add(rig.root);
+  cam.fov = 22; cam.updateProjectionMatrix();
+  cam.position.set(1.2, 2.4, 4.4); cam.lookAt(0, 1.75, 0);
+}
+r.render(scene, cam);
+window.READY = true;
+</script></body></html>
