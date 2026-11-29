@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #16. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #16 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar pagi, menara kalendar gergasi flip laju lalu berhenti
+YUSUF (misteri): Apa Jadi Kalau Jam dekat Semua Komputer Salah Tarikh?
+# scene lari | Bandar sama, skrin setiap bangunan tunjuk tarikh lain, berkelip merah
+YUSUF (pelik): Bayangkan esok pagi, jam dalam semua komputer tiba-tiba lari. Ada yang ingat tahun 1970, ada yang ingat tahun depan.
+# scene website | Phone besar, browser keluar perisai merah
+YUSUF (risau): Korang buka website macam biasa, tapi semua keluar amaran merah. Sambungan tak selamat.
+# scene otp | Phone sama, kod OTP pudar, login ditolak
+YUSUF (geram): Nak login bank pun tak lepas, sebab kod OTP tu dikira dah expired.
+# scene kaunter | Kaunter kedai, kad masuk terminal, ditolak
+YUSUF (terkejut): Dekat kaunter, kad bank korang kena tolak, sebab sistem ingat kad tu dah tamat tempoh.
+# scene bilik | Bilik tidur, jam loceng senyap, kalendar lari hari
+YUSUF (panik): Alarm tak berbunyi, dan semua meeting dalam kalendar terus lari hari.
+# scene airport | Terminal airport, papan berlepas flip tanpa henti
+YUSUF (cemas): Dekat airport pulak, papan jadual penerbangan pun jadi kucar-kacir.
+# scene soalan | Bandar dari atas, semua skrin merah, tanda soal
+YUSUF (suspen): Tapi kenapa jam salah sikit je, boleh huru-harakan semua benda?
+# scene semak | Dalam komputer, cip jam banding masa dengan sijil dan kod OTP
+YUSUF (jelas): Sebab komputer guna masa untuk semak semua benda. Sijil website ni masih sah ke tak, kod OTP ni baru ke atau dah expired.
+# scene atom | Menara jam atom, gelombang biru ke semua komputer, satu garis putus
+YUSUF (jelas): Dan jam setiap komputer sentiasa diselaraskan dengan jam atom melalui internet. Bila jam tu lari, komputer dah tak setuju hari ni hari apa.
+# scene kecil | Kembali ke bandar, semua jam selari, bandar biru
+YUSUF (kagum): Jadi sebenarnya, dunia digital kita ni bergantung pada satu jam kecil yang kita tak pernah perasan.
+# scene akhir | Yusuf CTA
+YUSUF (ceria): Kalau jam semua komputer lari sehari, benda apa korang paling risau? Komen bawah!

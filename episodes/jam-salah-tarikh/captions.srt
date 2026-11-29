@@ -1,0 +1,94 @@
+1
+00:00:00,200 --> 00:00:03,886
+Apa Jadi Kalau Jam dekat Semua Komputer
+Salah Tarikh?
+
+2
+00:00:04,086 --> 00:00:08,366
+Bayangkan esok pagi, jam dalam semua
+komputer tiba-tiba lari.
+
+3
+00:00:08,686 --> 00:00:13,272
+Ada yang ingat tahun 1970, ada yang ingat
+tahun depan.
+
+4
+00:00:13,422 --> 00:00:17,628
+Korang buka website macam biasa, tapi
+semua keluar amaran merah.
+
+5
+00:00:17,777 --> 00:00:19,221
+Sambungan tak selamat.
+
+6
+00:00:19,371 --> 00:00:23,907
+Nak login bank pun tak lepas, sebab kod
+OTP tu dikira dah expired.
+
+7
+00:00:24,057 --> 00:00:28,530
+Dekat kaunter, kad bank korang kena tolak,
+sebab sistem ingat kad
+
+8
+00:00:28,330 --> 00:00:29,664
+tu dah tamat tempoh.
+
+9
+00:00:29,814 --> 00:00:34,511
+Alarm tak berbunyi, dan semua meeting
+dalam kalendar terus lari hari.
+
+10
+00:00:34,661 --> 00:00:38,910
+Dekat airport pulak, papan jadual
+penerbangan pun jadi kucar-kacir.
+
+11
+00:00:39,160 --> 00:00:43,805
+Tapi kenapa jam salah sikit je, boleh
+huru-harakan semua benda?
+
+12
+00:00:44,055 --> 00:00:47,148
+Sebab komputer guna masa untuk semak semua
+benda.
+
+13
+00:00:47,355 --> 00:00:52,898
+Sijil website ni masih sah ke tak, kod OTP
+ni baru ke atau dah expired.
+
+14
+00:00:53,048 --> 00:00:56,800
+Dan jam setiap komputer sentiasa
+diselaraskan dengan jam
+
+15
+00:00:56,600 --> 00:00:58,139
+atom melalui internet.
+
+16
+00:00:57,939 --> 00:01:02,312
+Bila jam tu lari, komputer dah tak setuju
+hari ni hari apa.
+
+17
+00:01:02,462 --> 00:01:06,659
+Jadi sebenarnya, dunia digital kita ni
+bergantung pada satu jam
+
+18
+00:01:06,459 --> 00:01:08,931
+kecil yang kita tak pernah perasan.
+
+19
+00:01:09,131 --> 00:01:13,453
+Kalau jam semua komputer lari sehari,
+benda apa korang paling risau?
+
+20
+00:01:13,253 --> 00:01:14,570
+Komen bawah!

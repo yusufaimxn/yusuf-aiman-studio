@@ -1,0 +1,1141 @@
+{
+ "total": 75.87,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Jam dekat Semua Komputer Salah Tarikh?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.631,
+   "speech_start": 0.2,
+   "speech_end": 3.686,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.458
+    },
+    {
+     "text": "Jadi",
+     "start": 0.458,
+     "end": 0.781
+    },
+    {
+     "text": "Kalau",
+     "start": 0.781,
+     "end": 1.168
+    },
+    {
+     "text": "Jam",
+     "start": 1.168,
+     "end": 1.427
+    },
+    {
+     "text": "dekat",
+     "start": 1.427,
+     "end": 1.814
+    },
+    {
+     "text": "Semua",
+     "start": 1.814,
+     "end": 2.201
+    },
+    {
+     "text": "Komputer",
+     "start": 2.201,
+     "end": 2.782
+    },
+    {
+     "text": "Salah",
+     "start": 2.782,
+     "end": 3.17
+    },
+    {
+     "text": "Tarikh?",
+     "start": 3.17,
+     "end": 3.686
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "lari",
+   "text": "Bayangkan esok pagi, jam dalam semua komputer tiba-tiba lari. Ada yang ingat tahun 1970, ada yang ingat tahun depan.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 4.086,
+   "file_dur": 9.169,
+   "speech_start": 4.086,
+   "speech_end": 13.072,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 4.086,
+     "end": 4.711
+    },
+    {
+     "text": "esok",
+     "start": 4.711,
+     "end": 5.023
+    },
+    {
+     "text": "pagi,",
+     "start": 5.023,
+     "end": 5.398
+    },
+    {
+     "text": "jam",
+     "start": 5.664,
+     "end": 5.908
+    },
+    {
+     "text": "dalam",
+     "start": 5.908,
+     "end": 6.274
+    },
+    {
+     "text": "semua",
+     "start": 6.274,
+     "end": 6.64
+    },
+    {
+     "text": "komputer",
+     "start": 6.64,
+     "end": 7.189
+    },
+    {
+     "text": "tiba-tiba",
+     "start": 7.189,
+     "end": 7.8
+    },
+    {
+     "text": "lari.",
+     "start": 7.8,
+     "end": 8.166
+    },
+    {
+     "text": "Ada",
+     "start": 8.686,
+     "end": 9.068
+    },
+    {
+     "text": "yang",
+     "start": 9.068,
+     "end": 9.545
+    },
+    {
+     "text": "ingat",
+     "start": 9.545,
+     "end": 10.118
+    },
+    {
+     "text": "tahun",
+     "start": 10.118,
+     "end": 10.69
+    },
+    {
+     "text": "1970,",
+     "start": 10.69,
+     "end": 11.263
+    },
+    {
+     "text": "ada",
+     "start": 11.629,
+     "end": 11.835
+    },
+    {
+     "text": "yang",
+     "start": 11.835,
+     "end": 12.093
+    },
+    {
+     "text": "ingat",
+     "start": 12.093,
+     "end": 12.402
+    },
+    {
+     "text": "tahun",
+     "start": 12.402,
+     "end": 12.711
+    },
+    {
+     "text": "depan.",
+     "start": 12.711,
+     "end": 13.072
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "website",
+   "text": "Korang buka website macam biasa, tapi semua keluar amaran merah. Sambungan tak selamat.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 13.422,
+   "file_dur": 5.799,
+   "speech_start": 13.422,
+   "speech_end": 19.021,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Korang",
+     "start": 13.422,
+     "end": 13.774
+    },
+    {
+     "text": "buka",
+     "start": 13.774,
+     "end": 14.026
+    },
+    {
+     "text": "website",
+     "start": 14.026,
+     "end": 14.429
+    },
+    {
+     "text": "macam",
+     "start": 14.429,
+     "end": 14.731
+    },
+    {
+     "text": "biasa,",
+     "start": 14.731,
+     "end": 15.084
+    },
+    {
+     "text": "tapi",
+     "start": 15.453,
+     "end": 15.761
+    },
+    {
+     "text": "semua",
+     "start": 15.761,
+     "end": 16.132
+    },
+    {
+     "text": "keluar",
+     "start": 16.132,
+     "end": 16.564
+    },
+    {
+     "text": "amaran",
+     "start": 16.564,
+     "end": 16.996
+    },
+    {
+     "text": "merah.",
+     "start": 16.996,
+     "end": 17.428
+    },
+    {
+     "text": "Sambungan",
+     "start": 17.777,
+     "end": 18.317
+    },
+    {
+     "text": "tak",
+     "start": 18.317,
+     "end": 18.534
+    },
+    {
+     "text": "selamat.",
+     "start": 18.534,
+     "end": 19.021
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "otp",
+   "text": "Nak login bank pun tak lepas, sebab kod OTP tu dikira dah expired.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 19.371,
+   "file_dur": 4.519,
+   "speech_start": 19.371,
+   "speech_end": 23.707,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Nak",
+     "start": 19.371,
+     "end": 19.608
+    },
+    {
+     "text": "login",
+     "start": 19.608,
+     "end": 19.963
+    },
+    {
+     "text": "bank",
+     "start": 19.963,
+     "end": 20.259
+    },
+    {
+     "text": "pun",
+     "start": 20.259,
+     "end": 20.495
+    },
+    {
+     "text": "tak",
+     "start": 20.495,
+     "end": 20.732
+    },
+    {
+     "text": "lepas,",
+     "start": 20.732,
+     "end": 21.146
+    },
+    {
+     "text": "sebab",
+     "start": 21.388,
+     "end": 21.764
+    },
+    {
+     "text": "kod",
+     "start": 21.764,
+     "end": 22.015
+    },
+    {
+     "text": "OTP",
+     "start": 22.015,
+     "end": 22.265
+    },
+    {
+     "text": "tu",
+     "start": 22.265,
+     "end": 22.453
+    },
+    {
+     "text": "dikira",
+     "start": 22.453,
+     "end": 22.892
+    },
+    {
+     "text": "dah",
+     "start": 22.892,
+     "end": 23.143
+    },
+    {
+     "text": "expired.",
+     "start": 23.143,
+     "end": 23.707
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "kaunter",
+   "text": "Dekat kaunter, kad bank korang kena tolak, sebab sistem ingat kad tu dah tamat tempoh.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 24.057,
+   "file_dur": 5.564,
+   "speech_start": 24.057,
+   "speech_end": 29.464,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 24.057,
+     "end": 24.381
+    },
+    {
+     "text": "kaunter,",
+     "start": 24.381,
+     "end": 24.867
+    },
+    {
+     "text": "kad",
+     "start": 24.867,
+     "end": 25.311
+    },
+    {
+     "text": "bank",
+     "start": 25.311,
+     "end": 25.581
+    },
+    {
+     "text": "korang",
+     "start": 25.581,
+     "end": 25.959
+    },
+    {
+     "text": "kena",
+     "start": 25.959,
+     "end": 26.229
+    },
+    {
+     "text": "tolak,",
+     "start": 26.229,
+     "end": 26.607
+    },
+    {
+     "text": "sebab",
+     "start": 26.607,
+     "end": 27.282
+    },
+    {
+     "text": "sistem",
+     "start": 27.282,
+     "end": 27.66
+    },
+    {
+     "text": "ingat",
+     "start": 27.66,
+     "end": 27.984
+    },
+    {
+     "text": "kad",
+     "start": 27.984,
+     "end": 28.33
+    },
+    {
+     "text": "tu",
+     "start": 28.33,
+     "end": 28.492
+    },
+    {
+     "text": "dah",
+     "start": 28.492,
+     "end": 28.708
+    },
+    {
+     "text": "tamat",
+     "start": 28.708,
+     "end": 29.032
+    },
+    {
+     "text": "tempoh.",
+     "start": 29.032,
+     "end": 29.464
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "bilik",
+   "text": "Alarm tak berbunyi, dan semua meeting dalam kalendar terus lari hari.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 29.814,
+   "file_dur": 4.676,
+   "speech_start": 29.814,
+   "speech_end": 34.311,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Alarm",
+     "start": 29.814,
+     "end": 30.155
+    },
+    {
+     "text": "tak",
+     "start": 30.155,
+     "end": 30.382
+    },
+    {
+     "text": "berbunyi,",
+     "start": 30.382,
+     "end": 30.949
+    },
+    {
+     "text": "dan",
+     "start": 30.949,
+     "end": 31.532
+    },
+    {
+     "text": "semua",
+     "start": 31.532,
+     "end": 31.873
+    },
+    {
+     "text": "meeting",
+     "start": 31.873,
+     "end": 32.327
+    },
+    {
+     "text": "dalam",
+     "start": 32.327,
+     "end": 32.668
+    },
+    {
+     "text": "kalendar",
+     "start": 32.668,
+     "end": 33.346
+    },
+    {
+     "text": "terus",
+     "start": 33.346,
+     "end": 33.687
+    },
+    {
+     "text": "lari",
+     "start": 33.687,
+     "end": 33.971
+    },
+    {
+     "text": "hari.",
+     "start": 33.971,
+     "end": 34.311
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "airport",
+   "text": "Dekat airport pulak, papan jadual penerbangan pun jadi kucar-kacir.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 34.661,
+   "file_dur": 4.206,
+   "speech_start": 34.661,
+   "speech_end": 38.71,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 34.661,
+     "end": 34.977
+    },
+    {
+     "text": "airport",
+     "start": 34.977,
+     "end": 35.398
+    },
+    {
+     "text": "pulak,",
+     "start": 35.398,
+     "end": 35.767
+    },
+    {
+     "text": "papan",
+     "start": 36.144,
+     "end": 36.471
+    },
+    {
+     "text": "jadual",
+     "start": 36.471,
+     "end": 36.854
+    },
+    {
+     "text": "penerbangan",
+     "start": 36.854,
+     "end": 37.509
+    },
+    {
+     "text": "pun",
+     "start": 37.509,
+     "end": 37.727
+    },
+    {
+     "text": "jadi",
+     "start": 37.727,
+     "end": 38.0
+    },
+    {
+     "text": "kucar-kacir.",
+     "start": 38.0,
+     "end": 38.71
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi kenapa jam salah sikit je, boleh huru-harakan semua benda?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 39.16,
+   "file_dur": 4.598,
+   "speech_start": 39.16,
+   "speech_end": 43.605,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 39.16,
+     "end": 39.464
+    },
+    {
+     "text": "kenapa",
+     "start": 39.464,
+     "end": 40.096
+    },
+    {
+     "text": "jam",
+     "start": 40.096,
+     "end": 40.339
+    },
+    {
+     "text": "salah",
+     "start": 40.339,
+     "end": 40.704
+    },
+    {
+     "text": "sikit",
+     "start": 40.704,
+     "end": 41.237
+    },
+    {
+     "text": "je,",
+     "start": 41.237,
+     "end": 41.48
+    },
+    {
+     "text": "boleh",
+     "start": 41.48,
+     "end": 42.023
+    },
+    {
+     "text": "huru-harakan",
+     "start": 42.023,
+     "end": 42.814
+    },
+    {
+     "text": "semua",
+     "start": 42.814,
+     "end": 43.179
+    },
+    {
+     "text": "benda?",
+     "start": 43.179,
+     "end": 43.605
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "semak",
+   "text": "Sebab komputer guna masa untuk semak semua benda. Sijil website ni masih sah ke tak, kod OTP ni baru ke atau dah expired.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 44.055,
+   "file_dur": 8.829,
+   "speech_start": 44.055,
+   "speech_end": 52.698,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Sebab",
+     "start": 44.055,
+     "end": 44.402
+    },
+    {
+     "text": "komputer",
+     "start": 44.402,
+     "end": 44.923
+    },
+    {
+     "text": "guna",
+     "start": 44.923,
+     "end": 45.212
+    },
+    {
+     "text": "masa",
+     "start": 45.212,
+     "end": 45.501
+    },
+    {
+     "text": "untuk",
+     "start": 45.501,
+     "end": 45.849
+    },
+    {
+     "text": "semak",
+     "start": 45.849,
+     "end": 46.196
+    },
+    {
+     "text": "semua",
+     "start": 46.196,
+     "end": 46.543
+    },
+    {
+     "text": "benda.",
+     "start": 46.543,
+     "end": 46.948
+    },
+    {
+     "text": "Sijil",
+     "start": 47.355,
+     "end": 47.697
+    },
+    {
+     "text": "website",
+     "start": 47.697,
+     "end": 48.153
+    },
+    {
+     "text": "ni",
+     "start": 48.153,
+     "end": 48.324
+    },
+    {
+     "text": "masih",
+     "start": 48.324,
+     "end": 48.666
+    },
+    {
+     "text": "sah",
+     "start": 48.666,
+     "end": 48.894
+    },
+    {
+     "text": "ke",
+     "start": 48.894,
+     "end": 49.065
+    },
+    {
+     "text": "tak,",
+     "start": 49.065,
+     "end": 49.35
+    },
+    {
+     "text": "kod",
+     "start": 49.767,
+     "end": 50.084
+    },
+    {
+     "text": "OTP",
+     "start": 50.084,
+     "end": 50.401
+    },
+    {
+     "text": "ni",
+     "start": 50.401,
+     "end": 50.638
+    },
+    {
+     "text": "baru",
+     "start": 50.638,
+     "end": 51.035
+    },
+    {
+     "text": "ke",
+     "start": 51.035,
+     "end": 51.272
+    },
+    {
+     "text": "atau",
+     "start": 51.272,
+     "end": 51.668
+    },
+    {
+     "text": "dah",
+     "start": 51.668,
+     "end": 51.985
+    },
+    {
+     "text": "expired.",
+     "start": 51.985,
+     "end": 52.698
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "atom",
+   "text": "Dan jam setiap komputer sentiasa diselaraskan dengan jam atom melalui internet. Bila jam tu lari, komputer dah tak setuju hari ni hari apa.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 53.048,
+   "file_dur": 9.247,
+   "speech_start": 53.048,
+   "speech_end": 62.112,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 53.048,
+     "end": 53.281
+    },
+    {
+     "text": "jam",
+     "start": 53.281,
+     "end": 53.514
+    },
+    {
+     "text": "setiap",
+     "start": 53.514,
+     "end": 54.155
+    },
+    {
+     "text": "komputer",
+     "start": 54.155,
+     "end": 54.679
+    },
+    {
+     "text": "sentiasa",
+     "start": 54.679,
+     "end": 55.203
+    },
+    {
+     "text": "diselaraskan",
+     "start": 55.203,
+     "end": 55.96
+    },
+    {
+     "text": "dengan",
+     "start": 55.96,
+     "end": 56.367
+    },
+    {
+     "text": "jam",
+     "start": 56.367,
+     "end": 56.6
+    },
+    {
+     "text": "atom",
+     "start": 56.6,
+     "end": 56.891
+    },
+    {
+     "text": "melalui",
+     "start": 56.891,
+     "end": 57.357
+    },
+    {
+     "text": "internet.",
+     "start": 57.357,
+     "end": 57.939
+    },
+    {
+     "text": "Bila",
+     "start": 57.939,
+     "end": 58.685
+    },
+    {
+     "text": "jam",
+     "start": 58.685,
+     "end": 58.917
+    },
+    {
+     "text": "tu",
+     "start": 58.917,
+     "end": 59.092
+    },
+    {
+     "text": "lari,",
+     "start": 59.092,
+     "end": 59.441
+    },
+    {
+     "text": "komputer",
+     "start": 59.441,
+     "end": 60.191
+    },
+    {
+     "text": "dah",
+     "start": 60.191,
+     "end": 60.424
+    },
+    {
+     "text": "tak",
+     "start": 60.424,
+     "end": 60.657
+    },
+    {
+     "text": "setuju",
+     "start": 60.657,
+     "end": 61.064
+    },
+    {
+     "text": "hari",
+     "start": 61.064,
+     "end": 61.355
+    },
+    {
+     "text": "ni",
+     "start": 61.355,
+     "end": 61.53
+    },
+    {
+     "text": "hari",
+     "start": 61.53,
+     "end": 61.821
+    },
+    {
+     "text": "apa.",
+     "start": 61.821,
+     "end": 62.112
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "kecil",
+   "text": "Jadi sebenarnya, dunia digital kita ni bergantung pada satu jam kecil yang kita tak pernah perasan.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 62.462,
+   "file_dur": 6.269,
+   "speech_start": 62.462,
+   "speech_end": 68.731,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 62.462,
+     "end": 62.76
+    },
+    {
+     "text": "sebenarnya,",
+     "start": 62.76,
+     "end": 63.475
+    },
+    {
+     "text": "dunia",
+     "start": 63.475,
+     "end": 64.016
+    },
+    {
+     "text": "digital",
+     "start": 64.016,
+     "end": 64.492
+    },
+    {
+     "text": "kita",
+     "start": 64.492,
+     "end": 64.79
+    },
+    {
+     "text": "ni",
+     "start": 64.79,
+     "end": 64.969
+    },
+    {
+     "text": "bergantung",
+     "start": 64.969,
+     "end": 65.624
+    },
+    {
+     "text": "pada",
+     "start": 65.624,
+     "end": 65.922
+    },
+    {
+     "text": "satu",
+     "start": 65.922,
+     "end": 66.22
+    },
+    {
+     "text": "jam",
+     "start": 66.22,
+     "end": 66.459
+    },
+    {
+     "text": "kecil",
+     "start": 66.459,
+     "end": 66.816
+    },
+    {
+     "text": "yang",
+     "start": 66.816,
+     "end": 67.114
+    },
+    {
+     "text": "kita",
+     "start": 67.114,
+     "end": 67.412
+    },
+    {
+     "text": "tak",
+     "start": 67.412,
+     "end": 67.778
+    },
+    {
+     "text": "pernah",
+     "start": 67.778,
+     "end": 68.195
+    },
+    {
+     "text": "perasan.",
+     "start": 68.195,
+     "end": 68.731
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau jam semua komputer lari sehari, benda apa korang paling risau? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 69.131,
+   "file_dur": 5.407,
+   "speech_start": 69.131,
+   "speech_end": 74.37,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 69.131,
+     "end": 69.452
+    },
+    {
+     "text": "jam",
+     "start": 69.452,
+     "end": 69.666
+    },
+    {
+     "text": "semua",
+     "start": 69.666,
+     "end": 69.987
+    },
+    {
+     "text": "komputer",
+     "start": 69.987,
+     "end": 70.469
+    },
+    {
+     "text": "lari",
+     "start": 70.469,
+     "end": 70.736
+    },
+    {
+     "text": "sehari,",
+     "start": 70.736,
+     "end": 71.164
+    },
+    {
+     "text": "benda",
+     "start": 71.164,
+     "end": 71.486
+    },
+    {
+     "text": "apa",
+     "start": 71.486,
+     "end": 72.001
+    },
+    {
+     "text": "korang",
+     "start": 72.001,
+     "end": 72.504
+    },
+    {
+     "text": "paling",
+     "start": 72.504,
+     "end": 72.879
+    },
+    {
+     "text": "risau?",
+     "start": 72.879,
+     "end": 73.253
+    },
+    {
+     "text": "Komen",
+     "start": 73.253,
+     "end": 73.995
+    },
+    {
+     "text": "bawah!",
+     "start": 73.995,
+     "end": 74.37
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.89
+  },
+  {
+   "id": "lari",
+   "start": 3.89,
+   "lines": [
+    2
+   ],
+   "duration": 9.36
+  },
+  {
+   "id": "website",
+   "start": 13.25,
+   "lines": [
+    3
+   ],
+   "duration": 5.95
+  },
+  {
+   "id": "otp",
+   "start": 19.2,
+   "lines": [
+    4
+   ],
+   "duration": 4.68
+  },
+  {
+   "id": "kaunter",
+   "start": 23.88,
+   "lines": [
+    5
+   ],
+   "duration": 5.76
+  },
+  {
+   "id": "bilik",
+   "start": 29.64,
+   "lines": [
+    6
+   ],
+   "duration": 4.85
+  },
+  {
+   "id": "airport",
+   "start": 34.49,
+   "lines": [
+    7
+   ],
+   "duration": 4.45
+  },
+  {
+   "id": "soalan",
+   "start": 38.94,
+   "lines": [
+    8
+   ],
+   "duration": 4.89
+  },
+  {
+   "id": "semak",
+   "start": 43.83,
+   "lines": [
+    9
+   ],
+   "duration": 9.04
+  },
+  {
+   "id": "atom",
+   "start": 52.87,
+   "lines": [
+    10
+   ],
+   "duration": 9.42
+  },
+  {
+   "id": "kecil",
+   "start": 62.29,
+   "lines": [
+    11
+   ],
+   "duration": 6.64
+  },
+  {
+   "id": "akhir",
+   "start": 68.93,
+   "lines": [
+    12
+   ],
+   "duration": 6.94
+  }
+ ]
+}
