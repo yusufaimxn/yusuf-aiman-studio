@@ -178,7 +178,7 @@ def slide(i, l, o, s0, s1):
         h += f'<div class="center col"><div class="bigv" id="bv{i}" style="color:{o.get("color", RD)}">{esc(o["value"])}</div><div class="bigs" id="bs{i}">{esc(o["sub"])}</div>{f"<div class=src2>Sumber: {esc(o["note"])}</div>" if o.get("note") else ""}</div>'
         t = frac_t(l, 0.35) if "855" in o["value"] else st + 0.4
         J(f'tl.fromTo("#bv{i}", {{scale: 2.4, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.3, ease: "power4.in", immediateRender: false}}, {t});'); sfx(t - 0.9, "riser", 0.3, 1.0)
-        KIN(f"#bv{i}", t - 0.05, "slam"); IMPACT(i, t + 0.3); J(f'tl.fromTo("#bs{i}", {{letterSpacing: "0.4em"}}, {{letterSpacing: "0em", duration: 0.8, ease: "expo.out", immediateRender: false}}, {t + 0.5});')
+        KIN(f"#bv{i}", t - 0.05, "slam"); IMPACT(i, t + 0.3); J(f'tl.fromTo("#bs{i}", {{scaleX: 1.5, opacity: 0}}, {{scaleX: 1, opacity: 1, duration: 0.8, ease: "expo.out", immediateRender: false}}, {t + 0.5});')
         J(f'tl.fromTo("#bs{i}", {{y: 20, opacity: 0}}, {{y: 0, opacity: 1, duration: 0.4, immediateRender: false}}, {t + 0.5});')
         if "855" in o["value"]: J(f'tl.to("#bv{i}", {{opacity: 0.25, filter: "blur(6px)", y: 30, duration: 1.2, ease: "power2.in"}}, {R(l["speech_end"]) + 0.1});')
     elif sub == "type":
