@@ -468,6 +468,10 @@ for l in LINES:
     elif first_in_ch and l is not LINES[0]:
         J(f'trans("bars", {tc:.3f});'); sfx(tc - 0.42, "whoosh-cinematic", 0.3)
     prev_set = cur
+    if th:
+        inner = f'<div class="v3"></div><div class="leak" id="lk{i}"></div><div class="lsweep" id="lw{i}"></div>' + inner
+        J(f'tl.fromTo("#lk{i}", {{x: {-500 if int(i) % 2 else 500}, opacity: 0.0}}, {{x: {400 if int(i) % 2 else -400}, opacity: 0.55, duration: {round(s1 - s0, 3)}, ease: "sine.inOut", immediateRender: false}}, {tc});')
+        J(f'tl.fromTo("#lw{i}", {{xPercent: -120}}, {{xPercent: 220, duration: 1.1, ease: "power2.inOut", immediateRender: false}}, {tc + 0.25});')
     if inner:
         sd = round(s1 - s0, 3)
         if 'class="bgfull' in inner:
@@ -541,7 +545,7 @@ fx = f"""<template>
   </div>
   <script>
     const tl = gsap.timeline({{ paused: true }});
-    gsap.set("#flash", {{ opacity: 0 }}); gsap.set(".wb", {{ xPercent: -130, skewX: -18 }}); gsap.set(".sl0", {{}}); gsap.set("#gl", {{ opacity: 0 }}); gsap.set(".irc", {{ scale: 0 }}); gsap.set(".shr", {{ scale: 0, opacity: 0 }});
+    gsap.set("#flash", {{ opacity: 0 }}); gsap.set(".wb", {{ xPercent: -130, skewX: -18 }}); gsap.set(".lsweep", {{ skewX: -20, xPercent: -120 }}); gsap.set(".sl0", {{}}); gsap.set("#gl", {{ opacity: 0 }}); gsap.set(".irc", {{ scale: 0 }}); gsap.set(".shr", {{ scale: 0, opacity: 0 }});
 {RUNTIME}
     {fmt_num_js()}
     {chr(10).join("    " + x for x in JS)}

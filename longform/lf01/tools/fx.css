@@ -196,3 +196,8 @@
     .shr { position: absolute; width: 520px; height: 520px; border-radius: 50%; border: 10px solid rgba(255,255,255,0.85); box-shadow: 0 0 40px rgba(0,194,255,0.8); }
     .shr.s2 { border-color: rgba(92,255,138,0.8); }
     #flash { z-index: 42; }
+    .v3 { position: absolute; inset: 0; background: radial-gradient(75% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(2,8,22,0.55) 100%); }
+    .leak { position: absolute; left: 50%; top: -300px; width: 1100px; height: 1100px; margin-left: -550px; border-radius: 50%; mix-blend-mode: screen;
+      background: radial-gradient(closest-side, rgba(92,255,138,0.22), rgba(0,194,255,0.10) 55%, rgba(0,194,255,0)); }
+    .lsweep { position: absolute; top: -20%; bottom: -20%; left: 0; width: 420px; mix-blend-mode: screen;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(220,250,255,0.16), rgba(255,255,255,0)); }

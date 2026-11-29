@@ -32,6 +32,35 @@ place("map", buildMap, 2000); place("stage", buildStage, 1200); place("diner", b
 place("office", buildOffice, 1700); place("chip", buildChip, 1800); place("dc", buildDC, 2600); place("ext", buildExt, 2900);
 
 const scenes = LF.lines;
+scenes.forEach((x, k) => { x.k = k; const pv = scenes[k - 1]; x.newSet = !pv || !pv.three || !x.three || pv.three.set !== x.three.set; });
+// floating glow particles around the camera target (deterministic in t)
+const PN = 260, pGeo = new THREE.BufferGeometry(), pPos = new Float32Array(PN * 3);
+pGeo.setAttribute("position", new THREE.BufferAttribute(pPos, 3));
+const dotTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 64; const g = c.getContext("2d"); const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.35, "rgba(160,240,255,0.7)"); gr.addColorStop(1, "rgba(160,240,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); const t = new THREE.CanvasTexture(c); return t; })();
+const pMat = new THREE.PointsMaterial({ size: 9, sizeAttenuation: false, map: dotTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, color: "#bff6ff", opacity: 0.75 });
+const parts = new THREE.Points(pGeo, pMat); parts.frustumCulled = false; parts.renderOrder = 9; scene.add(parts);
+const PR = Array.from({ length: PN }, (_, k) => [((k * 0.6180339) % 1), ((k * 0.7548776) % 1), ((k * 0.5698403) % 1), 0.4 + ((k * 0.3247) % 1) * 0.8]);
+function updParts(target, h, t) {
+  const w = h * 1.9;
+  for (let k = 0; k < PN; k++) { const [a, b, c, sp] = PR[k];
+    pPos[k * 3] = target.x + (a - 0.5) * w + Math.sin(t * 0.4 * sp + k) * h * 0.02;
+    pPos[k * 3 + 1] = target.y + ((b + t * 0.025 * sp) % 1) * h * 0.9 - h * 0.25;
+    pPos[k * 3 + 2] = target.z + (c - 0.5) * w; }
+  pGeo.attributes.position.needsUpdate = true;
+}
+// impact moments per action -> camera shake
+function autoShake(s) {
+  const a = s.three.a || {}, act = s.three.act; const out = [];
+  if (act === "doorClose") out.push([(a.at ?? 0.6) + 0.4, 1.2]);
+  if (act === "fdoorClose") out.push([1.2, 1.2]);
+  if (act === "paper") out.push([0.8, 0.8]);
+  if (act === "padlock") out.push([1.2, 0.8]);
+  if (act === "stamp" || a.stamp !== undefined) out.push([(a.stamp ?? 0.6) + 0.18, 1.4]);
+  if (a.pawn) out.push([(a.pawn[1] ?? 0.5) + 0.6, 1.2]);
+  if (a.wall !== undefined) out.push([a.wall + 0.5, 0.6]);
+  if (act === "allDark" || act === "vanish") out.push([1.2, 0.7]);
+  return out;
+}
 function sceneAt(t) { let s = null; for (const x of scenes) { if (t >= x.s0 - 0.001) s = x; else break; } return s; }
 const toView = (set, v) => (typeof v === "string" ? set.views[v] : v);
 
@@ -45,12 +74,18 @@ function frame(set, s, t) {
   const h = A.h * Math.pow(B.h / A.h, k);
   const da = V(...A.dir).normalize(), db = V(...B.dir).normalize();
   camDir.copy(da.lerp(db, k)).normalize();
-  const orb = s.three.orbit || 0; if (orb) camDir.applyAxisAngle(V(0, 1, 0), orb * (k - 0.5));
-  const sh = s.three.shake; if (sh) { const e = t - s.s0 - sh[0]; if (e > 0 && e < sh[2]) { const amp = sh[1] * Math.exp(-e * 4) * h * 0.02; target.add(V(Math.sin(e * 61) * amp, Math.sin(e * 47 + 1) * amp, Math.cos(e * 53) * amp)); } }
+  const orb = s.three.orbit || (s.k % 2 ? 0.16 : -0.16); camDir.applyAxisAngle(V(0, 1, 0), orb * (k - 0.5));
+  // swoop-in: extra yaw + zoom that settle in the first second of every scene
+  const age = t - s.s0, sw = Math.pow(1 - clamp01(age / 1.0), 3);
+  camDir.applyAxisAngle(V(0, 1, 0), (s.k % 2 ? -1 : 1) * (s.newSet ? 0.22 : 0.08) * sw);
+  let hz = h * (1 + (s.newSet ? 0.28 : 0.1) * sw);
+  const shs = autoShake(s); if (s.three.shake) shs.push([s.three.shake[0], s.three.shake[1]]);
+  for (const [at, mag] of shs) { const e = t - s.s0 - at; if (e > 0 && e < 0.6) { const amp = mag * Math.exp(-e * 7) * h * 0.018; target.add(V(Math.sin(e * 61) * amp, Math.sin(e * 47 + 1) * amp, Math.cos(e * 53) * amp)); hz *= 1 - 0.04 * mag * Math.exp(-e * 9); } }
   cam.position.copy(target).addScaledVector(camDir, 800); cam.up.set(0, 1, 0); cam.lookAt(target);
-  const w = (h * W) / H; cam.left = -w / 2; cam.right = w / 2; cam.top = h / 2; cam.bottom = -h / 2; cam.updateProjectionMatrix();
+  const w = (hz * W) / H; cam.left = -w / 2; cam.right = w / 2; cam.top = hz / 2; cam.bottom = -hz / 2; cam.updateProjectionMatrix();
+  updParts(target, hz, t);
   sun.position.copy(target).add(V(-40, 70, 35)); sun.target.position.copy(target);
-  rim.position.copy(target).add(V(50, 30, -60)); rim.target.position.copy(target);
+  const ra = -0.9 + 1.6 * u; rim.position.copy(target).add(V(Math.cos(ra) * 70, 30, Math.sin(ra) * 70 - 20)); rim.target.position.copy(target);
   const sc = sun.shadow.camera, r = Math.max(h, w) * 0.8; sc.left = -r; sc.right = r; sc.top = r; sc.bottom = -r; sc.near = 1; sc.far = 1600; sc.updateProjectionMatrix();
 }
 
@@ -66,7 +101,8 @@ function draw(rootT) {
   frame(set, s, t);
   scene.background.set(look.bg || "#0a1733");
   const night = look.night ?? 0.6;
-  hemi.intensity = lerp(1.25, 0.55, night); sun.intensity = lerp(2.6, 0.9, night); rim.intensity = look.warm ? 0.3 : 0.9;
+  hemi.intensity = lerp(1.25, 0.55, night); sun.intensity = lerp(2.6, 0.9, night); rim.intensity = look.warm ? 0.45 : 1.25;
+  pMat.opacity = look.noParticles ? 0 : 0.42 + 0.2 * night;
   hemi.color.set(look.warm ? "#ffe9cf" : "#cfe2ff");
   renderer.render(scene, cam);
 }
