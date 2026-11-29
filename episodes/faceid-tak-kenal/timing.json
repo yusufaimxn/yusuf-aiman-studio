@@ -1,0 +1,1006 @@
+{
+ "total": 66.82,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Face ID Tak Kenal Muka Sesiapa?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 3.317,
+   "speech_start": 0.2,
+   "speech_end": 3.396,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.472
+    },
+    {
+     "text": "Jadi",
+     "start": 0.472,
+     "end": 0.812
+    },
+    {
+     "text": "Kalau",
+     "start": 0.812,
+     "end": 1.22
+    },
+    {
+     "text": "Face",
+     "start": 1.22,
+     "end": 1.56
+    },
+    {
+     "text": "ID",
+     "start": 1.56,
+     "end": 1.764
+    },
+    {
+     "text": "Tak",
+     "start": 1.764,
+     "end": 2.036
+    },
+    {
+     "text": "Kenal",
+     "start": 2.036,
+     "end": 2.444
+    },
+    {
+     "text": "Muka",
+     "start": 2.444,
+     "end": 2.784
+    },
+    {
+     "text": "Sesiapa?",
+     "start": 2.784,
+     "end": 3.396
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "bilik",
+   "text": "Bayangkan, pagi ni korang angkat phone... dan phone buat-buat tak kenal korang.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.796,
+   "file_dur": 5.146,
+   "speech_start": 3.796,
+   "speech_end": 8.821,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan,",
+     "start": 3.796,
+     "end": 4.466
+    },
+    {
+     "text": "pagi",
+     "start": 4.794,
+     "end": 5.054
+    },
+    {
+     "text": "ni",
+     "start": 5.054,
+     "end": 5.21
+    },
+    {
+     "text": "korang",
+     "start": 5.21,
+     "end": 5.574
+    },
+    {
+     "text": "angkat",
+     "start": 5.574,
+     "end": 5.937
+    },
+    {
+     "text": "phone...",
+     "start": 5.937,
+     "end": 6.405
+    },
+    {
+     "text": "dan",
+     "start": 6.7,
+     "end": 6.923
+    },
+    {
+     "text": "phone",
+     "start": 6.923,
+     "end": 7.258
+    },
+    {
+     "text": "buat-buat",
+     "start": 7.258,
+     "end": 7.816
+    },
+    {
+     "text": "tak",
+     "start": 7.816,
+     "end": 8.04
+    },
+    {
+     "text": "kenal",
+     "start": 8.04,
+     "end": 8.375
+    },
+    {
+     "text": "korang.",
+     "start": 8.375,
+     "end": 8.821
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "kunci3",
+   "text": "Dekat lagi. Cuba lagi. Tetap terkunci. Kena taip passcode yang dah lama lupa.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 9.171,
+   "file_dur": 5.721,
+   "speech_start": 9.171,
+   "speech_end": 14.637,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 9.171,
+     "end": 9.501
+    },
+    {
+     "text": "lagi.",
+     "start": 9.501,
+     "end": 9.831
+    },
+    {
+     "text": "Cuba",
+     "start": 9.831,
+     "end": 10.397
+    },
+    {
+     "text": "lagi.",
+     "start": 10.397,
+     "end": 10.727
+    },
+    {
+     "text": "Tetap",
+     "start": 10.727,
+     "end": 11.597
+    },
+    {
+     "text": "terkunci.",
+     "start": 11.597,
+     "end": 12.147
+    },
+    {
+     "text": "Kena",
+     "start": 12.147,
+     "end": 12.767
+    },
+    {
+     "text": "taip",
+     "start": 12.767,
+     "end": 13.042
+    },
+    {
+     "text": "passcode",
+     "start": 13.042,
+     "end": 13.537
+    },
+    {
+     "text": "yang",
+     "start": 13.537,
+     "end": 13.812
+    },
+    {
+     "text": "dah",
+     "start": 13.812,
+     "end": 14.032
+    },
+    {
+     "text": "lama",
+     "start": 14.032,
+     "end": 14.307
+    },
+    {
+     "text": "lupa.",
+     "start": 14.307,
+     "end": 14.637
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "kedai",
+   "text": "Nak bayar kat kedai, app bank minta scan muka. Gagal.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 14.987,
+   "file_dur": 3.971,
+   "speech_start": 14.987,
+   "speech_end": 18.8,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Nak",
+     "start": 14.987,
+     "end": 15.204
+    },
+    {
+     "text": "bayar",
+     "start": 15.204,
+     "end": 15.531
+    },
+    {
+     "text": "kat",
+     "start": 15.531,
+     "end": 15.748
+    },
+    {
+     "text": "kedai,",
+     "start": 15.748,
+     "end": 16.129
+    },
+    {
+     "text": "app",
+     "start": 16.394,
+     "end": 16.617
+    },
+    {
+     "text": "bank",
+     "start": 16.617,
+     "end": 16.895
+    },
+    {
+     "text": "minta",
+     "start": 16.895,
+     "end": 17.229
+    },
+    {
+     "text": "scan",
+     "start": 17.229,
+     "end": 17.507
+    },
+    {
+     "text": "muka.",
+     "start": 17.507,
+     "end": 17.841
+    },
+    {
+     "text": "Gagal.",
+     "start": 18.194,
+     "end": 18.8
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "ofis",
+   "text": "Sampai ofis, pintu yang selalu kenal korang, kali ni kekal tertutup.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 19.15,
+   "file_dur": 4.911,
+   "speech_start": 19.15,
+   "speech_end": 23.847,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Sampai",
+     "start": 19.15,
+     "end": 19.546
+    },
+    {
+     "text": "ofis,",
+     "start": 19.546,
+     "end": 19.885
+    },
+    {
+     "text": "pintu",
+     "start": 19.885,
+     "end": 20.487
+    },
+    {
+     "text": "yang",
+     "start": 20.487,
+     "end": 20.769
+    },
+    {
+     "text": "selalu",
+     "start": 20.769,
+     "end": 21.165
+    },
+    {
+     "text": "kenal",
+     "start": 21.165,
+     "end": 21.505
+    },
+    {
+     "text": "korang,",
+     "start": 21.505,
+     "end": 21.957
+    },
+    {
+     "text": "kali",
+     "start": 21.957,
+     "end": 22.484
+    },
+    {
+     "text": "ni",
+     "start": 22.484,
+     "end": 22.654
+    },
+    {
+     "text": "kekal",
+     "start": 22.654,
+     "end": 23.282
+    },
+    {
+     "text": "tertutup.",
+     "start": 23.282,
+     "end": 23.847
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "airport",
+   "text": "Dekat airport, semua gate imbas muka jadi merah. Barisan panjang berjela.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 24.197,
+   "file_dur": 5.956,
+   "speech_start": 24.197,
+   "speech_end": 29.961,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 24.197,
+     "end": 24.523
+    },
+    {
+     "text": "airport,",
+     "start": 24.523,
+     "end": 25.012
+    },
+    {
+     "text": "semua",
+     "start": 25.266,
+     "end": 25.673
+    },
+    {
+     "text": "gate",
+     "start": 25.673,
+     "end": 26.013
+    },
+    {
+     "text": "imbas",
+     "start": 26.013,
+     "end": 26.421
+    },
+    {
+     "text": "muka",
+     "start": 26.421,
+     "end": 26.761
+    },
+    {
+     "text": "jadi",
+     "start": 26.761,
+     "end": 27.101
+    },
+    {
+     "text": "merah.",
+     "start": 27.101,
+     "end": 27.577
+    },
+    {
+     "text": "Barisan",
+     "start": 27.957,
+     "end": 28.598
+    },
+    {
+     "text": "panjang",
+     "start": 28.598,
+     "end": 29.239
+    },
+    {
+     "text": "berjela.",
+     "start": 29.239,
+     "end": 29.961
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "bandar",
+   "text": "Tiba-tiba, kita semua jadi orang asing pada mesin sendiri.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 30.311,
+   "file_dur": 3.971,
+   "speech_start": 30.311,
+   "speech_end": 34.095,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Tiba-tiba,",
+     "start": 30.311,
+     "end": 31.193
+    },
+    {
+     "text": "kita",
+     "start": 31.442,
+     "end": 31.719
+    },
+    {
+     "text": "semua",
+     "start": 31.719,
+     "end": 32.05
+    },
+    {
+     "text": "jadi",
+     "start": 32.05,
+     "end": 32.327
+    },
+    {
+     "text": "orang",
+     "start": 32.327,
+     "end": 32.658
+    },
+    {
+     "text": "asing",
+     "start": 32.658,
+     "end": 32.99
+    },
+    {
+     "text": "pada",
+     "start": 32.99,
+     "end": 33.266
+    },
+    {
+     "text": "mesin",
+     "start": 33.266,
+     "end": 33.597
+    },
+    {
+     "text": "sendiri.",
+     "start": 33.597,
+     "end": 34.095
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi macam mana sebenarnya phone kenal muka korang? Dia ambil gambar ke?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 34.545,
+   "file_dur": 4.989,
+   "speech_start": 34.545,
+   "speech_end": 39.354,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 34.545,
+     "end": 34.833
+    },
+    {
+     "text": "macam",
+     "start": 34.833,
+     "end": 35.363
+    },
+    {
+     "text": "mana",
+     "start": 35.363,
+     "end": 35.651
+    },
+    {
+     "text": "sebenarnya",
+     "start": 35.651,
+     "end": 36.285
+    },
+    {
+     "text": "phone",
+     "start": 36.285,
+     "end": 36.631
+    },
+    {
+     "text": "kenal",
+     "start": 36.631,
+     "end": 36.977
+    },
+    {
+     "text": "muka",
+     "start": 36.977,
+     "end": 37.266
+    },
+    {
+     "text": "korang?",
+     "start": 37.266,
+     "end": 38.143
+    },
+    {
+     "text": "Dia",
+     "start": 38.143,
+     "end": 38.374
+    },
+    {
+     "text": "ambil",
+     "start": 38.374,
+     "end": 38.72
+    },
+    {
+     "text": "gambar",
+     "start": 38.72,
+     "end": 39.123
+    },
+    {
+     "text": "ke?",
+     "start": 39.123,
+     "end": 39.354
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "titik",
+   "text": "Bukan. Dia sembur titik cahaya inframerah yang mata kita tak nampak, dan baca bentuk 3D muka korang.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 39.804,
+   "file_dur": 7.079,
+   "speech_start": 39.804,
+   "speech_end": 46.75,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bukan.",
+     "start": 39.804,
+     "end": 40.497
+    },
+    {
+     "text": "Dia",
+     "start": 40.801,
+     "end": 41.012
+    },
+    {
+     "text": "sembur",
+     "start": 41.012,
+     "end": 41.381
+    },
+    {
+     "text": "titik",
+     "start": 41.381,
+     "end": 41.697
+    },
+    {
+     "text": "cahaya",
+     "start": 41.697,
+     "end": 42.066
+    },
+    {
+     "text": "inframerah",
+     "start": 42.066,
+     "end": 42.646
+    },
+    {
+     "text": "yang",
+     "start": 42.646,
+     "end": 42.91
+    },
+    {
+     "text": "mata",
+     "start": 42.91,
+     "end": 43.173
+    },
+    {
+     "text": "kita",
+     "start": 43.173,
+     "end": 43.437
+    },
+    {
+     "text": "tak",
+     "start": 43.437,
+     "end": 43.648
+    },
+    {
+     "text": "nampak,",
+     "start": 43.648,
+     "end": 44.07
+    },
+    {
+     "text": "dan",
+     "start": 44.469,
+     "end": 44.754
+    },
+    {
+     "text": "baca",
+     "start": 44.754,
+     "end": 45.11
+    },
+    {
+     "text": "bentuk",
+     "start": 45.11,
+     "end": 45.609
+    },
+    {
+     "text": "3D",
+     "start": 45.609,
+     "end": 45.823
+    },
+    {
+     "text": "muka",
+     "start": 45.823,
+     "end": 46.18
+    },
+    {
+     "text": "korang.",
+     "start": 46.18,
+     "end": 46.75
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "kod",
+   "text": "Bentuk tu jadi kod matematik, disimpan dalam cip berkunci, dan dibanding setiap kali korang pandang.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 47.1,
+   "file_dur": 6.348,
+   "speech_start": 47.1,
+   "speech_end": 53.324,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bentuk",
+     "start": 47.1,
+     "end": 47.53
+    },
+    {
+     "text": "tu",
+     "start": 47.53,
+     "end": 47.714
+    },
+    {
+     "text": "jadi",
+     "start": 47.714,
+     "end": 48.021
+    },
+    {
+     "text": "kod",
+     "start": 48.021,
+     "end": 48.267
+    },
+    {
+     "text": "matematik,",
+     "start": 48.267,
+     "end": 48.942
+    },
+    {
+     "text": "disimpan",
+     "start": 49.327,
+     "end": 49.839
+    },
+    {
+     "text": "dalam",
+     "start": 49.839,
+     "end": 50.18
+    },
+    {
+     "text": "cip",
+     "start": 50.18,
+     "end": 50.407
+    },
+    {
+     "text": "berkunci,",
+     "start": 50.407,
+     "end": 50.975
+    },
+    {
+     "text": "dan",
+     "start": 51.211,
+     "end": 51.412
+    },
+    {
+     "text": "dibanding",
+     "start": 51.412,
+     "end": 51.916
+    },
+    {
+     "text": "setiap",
+     "start": 51.916,
+     "end": 52.268
+    },
+    {
+     "text": "kali",
+     "start": 52.268,
+     "end": 52.519
+    },
+    {
+     "text": "korang",
+     "start": 52.519,
+     "end": 52.871
+    },
+    {
+     "text": "pandang.",
+     "start": 52.871,
+     "end": 53.324
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "lama",
+   "text": "Bila kod tak sepadan, kunci paling canggih ni bergantung balik pada kunci paling lama: nombor dalam kepala korang.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 53.674,
+   "file_dur": 7.393,
+   "speech_start": 53.674,
+   "speech_end": 60.935,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Bila",
+     "start": 53.674,
+     "end": 53.959
+    },
+    {
+     "text": "kod",
+     "start": 53.959,
+     "end": 54.186
+    },
+    {
+     "text": "tak",
+     "start": 54.186,
+     "end": 54.414
+    },
+    {
+     "text": "sepadan,",
+     "start": 54.414,
+     "end": 54.926
+    },
+    {
+     "text": "kunci",
+     "start": 54.926,
+     "end": 55.582
+    },
+    {
+     "text": "paling",
+     "start": 55.582,
+     "end": 55.98
+    },
+    {
+     "text": "canggih",
+     "start": 55.98,
+     "end": 56.436
+    },
+    {
+     "text": "ni",
+     "start": 56.436,
+     "end": 56.606
+    },
+    {
+     "text": "bergantung",
+     "start": 56.606,
+     "end": 57.233
+    },
+    {
+     "text": "balik",
+     "start": 57.233,
+     "end": 57.574
+    },
+    {
+     "text": "pada",
+     "start": 57.574,
+     "end": 57.859
+    },
+    {
+     "text": "kunci",
+     "start": 57.859,
+     "end": 58.2
+    },
+    {
+     "text": "paling",
+     "start": 58.2,
+     "end": 58.599
+    },
+    {
+     "text": "lama:",
+     "start": 58.599,
+     "end": 59.341
+    },
+    {
+     "text": "nombor",
+     "start": 59.341,
+     "end": 59.74
+    },
+    {
+     "text": "dalam",
+     "start": 59.74,
+     "end": 60.081
+    },
+    {
+     "text": "kepala",
+     "start": 60.081,
+     "end": 60.48
+    },
+    {
+     "text": "korang.",
+     "start": 60.48,
+     "end": 60.935
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Jujur, korang ingat lagi tak passcode phone sendiri? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 61.335,
+   "file_dur": 4.127,
+   "speech_start": 61.335,
+   "speech_end": 65.319,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Jujur,",
+     "start": 61.335,
+     "end": 61.876
+    },
+    {
+     "text": "korang",
+     "start": 62.216,
+     "end": 62.531
+    },
+    {
+     "text": "ingat",
+     "start": 62.531,
+     "end": 62.8
+    },
+    {
+     "text": "lagi",
+     "start": 62.8,
+     "end": 63.025
+    },
+    {
+     "text": "tak",
+     "start": 63.025,
+     "end": 63.205
+    },
+    {
+     "text": "passcode",
+     "start": 63.205,
+     "end": 63.61
+    },
+    {
+     "text": "phone",
+     "start": 63.61,
+     "end": 63.88
+    },
+    {
+     "text": "sendiri?",
+     "start": 63.88,
+     "end": 64.284
+    },
+    {
+     "text": "Komen",
+     "start": 64.682,
+     "end": 64.976
+    },
+    {
+     "text": "bawah!",
+     "start": 64.976,
+     "end": 65.319
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.6
+  },
+  {
+   "id": "bilik",
+   "start": 3.6,
+   "lines": [
+    2
+   ],
+   "duration": 5.4
+  },
+  {
+   "id": "kunci3",
+   "start": 9.0,
+   "lines": [
+    3
+   ],
+   "duration": 5.81
+  },
+  {
+   "id": "kedai",
+   "start": 14.81,
+   "lines": [
+    4
+   ],
+   "duration": 4.17
+  },
+  {
+   "id": "ofis",
+   "start": 18.98,
+   "lines": [
+    5
+   ],
+   "duration": 5.04
+  },
+  {
+   "id": "airport",
+   "start": 24.02,
+   "lines": [
+    6
+   ],
+   "duration": 6.12
+  },
+  {
+   "id": "bandar",
+   "start": 30.14,
+   "lines": [
+    7
+   ],
+   "duration": 4.18
+  },
+  {
+   "id": "soalan",
+   "start": 34.32,
+   "lines": [
+    8
+   ],
+   "duration": 5.26
+  },
+  {
+   "id": "titik",
+   "start": 39.58,
+   "lines": [
+    9
+   ],
+   "duration": 7.34
+  },
+  {
+   "id": "kod",
+   "start": 46.92,
+   "lines": [
+    10
+   ],
+   "duration": 6.58
+  },
+  {
+   "id": "lama",
+   "start": 53.5,
+   "lines": [
+    11
+   ],
+   "duration": 7.64
+  },
+  {
+   "id": "akhir",
+   "start": 61.14,
+   "lines": [
+    12
+   ],
+   "duration": 5.68
+  }
+ ]
+}

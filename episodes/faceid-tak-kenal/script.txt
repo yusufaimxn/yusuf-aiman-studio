@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #13. Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc #13 (versi user). Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Bandar pagi, bingkai imbas muka gergasi berdenyut, jadi merah
+YUSUF (misteri): Apa Jadi Kalau Face ID Tak Kenal Muka Sesiapa?
+# scene bilik | Bilik pagi, orang angkat phone, imbas muka gagal
+YUSUF (pelik): Bayangkan, pagi ni korang angkat phone... dan phone buat-buat tak kenal korang.
+# scene kunci3 | Tempat sama: dekat lagi, mangga goyang, keypad passcode + ?
+YUSUF (geram): Dekat lagi. Cuba lagi. Tetap terkunci. Kena taip passcode yang dah lama lupa.
+# scene kedai | Kaunter kedai, mesin bayar, imbas muka gagal
+YUSUF (cemas): Nak bayar kat kedai, app bank minta scan muka. Gagal.
+# scene ofis | Pintu kaca ofis, pengimbas merah, pintu kekal tutup
+YUSUF (terkejut): Sampai ofis, pintu yang selalu kenal korang, kali ni kekal tertutup.
+# scene airport | Deretan gate jadi merah satu-satu, barisan panjang
+YUSUF (tegang): Dekat airport, semua gate imbas muka jadi merah. Barisan panjang berjela.
+# scene bandar | Bandar penuh orang, setiap kepala ada ikon muka pangkah
+YUSUF (dramatik): Tiba-tiba, kita semua jadi orang asing pada mesin sendiri.
+# scene soalan | Phone besar dalam gelap, tanda soal atas kamera depan
+YUSUF (ingin tahu): Tapi macam mana sebenarnya phone kenal muka korang? Dia ambil gambar ke?
+# scene titik | Titik inframerah tersembur ke kepala, jadi jaring 3D
+YUSUF (teruja): Bukan. Dia sembur titik cahaya inframerah yang mata kita tak nampak, dan baca bentuk 3D muka korang.
+# scene kod | Jaring jadi aliran kod, masuk cip berkunci
+YUSUF (yakin): Bentuk tu jadi kod matematik, disimpan dalam cip berkunci, dan dibanding setiap kali korang pandang.
+# scene lama | Kod tak sepadan, keypad menyala, nombor ditaip, kunci terbuka hijau
+YUSUF (twist): Bila kod tak sepadan, kunci paling canggih ni bergantung balik pada kunci paling lama: nombor dalam kepala korang.
+# scene akhir | Bandar menyala balik, Yusuf CTA
+YUSUF (mesra): Jujur, korang ingat lagi tak passcode phone sendiri? Komen bawah!

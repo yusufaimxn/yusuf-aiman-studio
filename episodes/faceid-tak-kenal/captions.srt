@@ -1,0 +1,105 @@
+1
+00:00:00,200 --> 00:00:03,596
+Apa Jadi Kalau Face ID Tak Kenal Muka
+Sesiapa?
+
+2
+00:00:03,796 --> 00:00:06,605
+Bayangkan, pagi ni korang angkat phone...
+
+3
+00:00:06,700 --> 00:00:09,021
+dan phone buat-buat tak kenal korang.
+
+4
+00:00:09,171 --> 00:00:10,031
+Dekat lagi.
+
+5
+00:00:09,831 --> 00:00:10,927
+Cuba lagi.
+
+6
+00:00:10,727 --> 00:00:12,347
+Tetap terkunci.
+
+7
+00:00:12,147 --> 00:00:14,837
+Kena taip passcode yang dah lama lupa.
+
+8
+00:00:14,987 --> 00:00:18,041
+Nak bayar kat kedai, app bank minta scan
+muka.
+
+9
+00:00:18,194 --> 00:00:19,000
+Gagal.
+
+10
+00:00:19,150 --> 00:00:24,047
+Sampai ofis, pintu yang selalu kenal
+korang, kali ni kekal tertutup.
+
+11
+00:00:24,197 --> 00:00:27,777
+Dekat airport, semua gate imbas muka jadi
+merah.
+
+12
+00:00:27,957 --> 00:00:30,161
+Barisan panjang berjela.
+
+13
+00:00:30,311 --> 00:00:34,295
+Tiba-tiba, kita semua jadi orang asing
+pada mesin sendiri.
+
+14
+00:00:34,545 --> 00:00:38,343
+Tapi macam mana sebenarnya phone kenal
+muka korang?
+
+15
+00:00:38,143 --> 00:00:39,554
+Dia ambil gambar ke?
+
+16
+00:00:39,804 --> 00:00:40,697
+Bukan.
+
+17
+00:00:40,801 --> 00:00:46,023
+Dia sembur titik cahaya inframerah yang
+mata kita tak nampak, dan baca bentuk 3D
+
+18
+00:00:45,823 --> 00:00:46,950
+muka korang.
+
+19
+00:00:47,100 --> 00:00:51,175
+Bentuk tu jadi kod matematik, disimpan
+dalam cip berkunci,
+
+20
+00:00:51,211 --> 00:00:53,524
+dan dibanding setiap kali korang pandang.
+
+21
+00:00:53,674 --> 00:00:58,400
+Bila kod tak sepadan, kunci paling canggih
+ni bergantung balik pada kunci
+
+22
+00:00:58,200 --> 00:01:01,135
+paling lama: nombor dalam kepala korang.
+
+23
+00:01:01,335 --> 00:01:04,484
+Jujur, korang ingat lagi tak passcode
+phone sendiri?
+
+24
+00:01:04,682 --> 00:01:05,519
+Komen bawah!
