@@ -1,0 +1,109 @@
+1
+00:00:00,200 --> 00:00:03,093
+Apa Jadi Kalau Komputer Tak Faham Huruf?
+
+2
+00:00:03,293 --> 00:00:05,126
+Bayangkan korang taip "hai"...
+
+3
+00:00:05,291 --> 00:00:07,400
+tapi skrin keluar kotak-kotak pelik.
+
+4
+00:00:07,550 --> 00:00:09,072
+Mesej family dalam group?
+
+5
+00:00:09,261 --> 00:00:10,801
+Semua jadi simbol.
+
+6
+00:00:10,894 --> 00:00:12,447
+Tak boleh baca langsung.
+
+7
+00:00:12,597 --> 00:00:15,037
+Nak search apa-apa pun, kosong.
+
+8
+00:00:15,152 --> 00:00:17,347
+Komputer tak faham apa yang korang cari.
+
+9
+00:00:17,497 --> 00:00:18,344
+Nak login?
+
+10
+00:00:18,542 --> 00:00:22,321
+Password ditolak, sebab huruf yang korang
+taip tu dah jadi lain.
+
+11
+00:00:22,471 --> 00:00:25,877
+Dekat airport, papan jadual semua jadi
+simbol.
+
+12
+00:00:26,075 --> 00:00:28,475
+Orang pun tak tahu flight mana nak naik.
+
+13
+00:00:28,625 --> 00:00:32,730
+Dekat hospital, nama ubat dalam rekod pun
+tak boleh dibaca.
+
+14
+00:00:32,530 --> 00:00:34,125
+Doktor terpaksa berhenti.
+
+15
+00:00:34,375 --> 00:00:35,497
+Tapi tunggu...
+
+16
+00:00:35,603 --> 00:00:38,572
+macam mana sebenarnya komputer baca huruf
+selama ni?
+
+17
+00:00:38,822 --> 00:00:42,870
+Rahsianya, komputer memang tak pernah
+faham huruf.
+
+18
+00:00:42,670 --> 00:00:45,776
+Dia cuma kenal nombor, kosong dan satu.
+
+19
+00:00:45,926 --> 00:00:49,576
+Setiap huruf ada nombor sendiri dalam satu
+kamus.
+
+20
+00:00:49,376 --> 00:00:52,852
+Huruf A tu sebenarnya nombor 65.
+
+21
+00:00:52,652 --> 00:00:56,223
+Jadi kalau kamus tu hilang, nombor tinggal
+nombor.
+
+22
+00:00:56,373 --> 00:00:59,354
+Maksudnya, setiap mesej yang korang taip
+tu...
+
+23
+00:00:59,458 --> 00:01:02,324
+sebenarnya nombor yang menyamar jadi
+huruf.
+
+24
+00:01:02,524 --> 00:01:07,384
+Kalau esok semua skrin jadi simbol pelik,
+mesej siapa korang paling nak baca dulu?
+
+25
+00:01:07,552 --> 00:01:08,476
+Komen bawah!

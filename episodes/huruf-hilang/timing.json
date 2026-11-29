@@ -1,0 +1,1056 @@
+{
+ "total": 69.78,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "YUSUF",
+   "scene": "tajuk",
+   "text": "Apa Jadi Kalau Komputer Tak Faham Huruf?",
+   "file": "assets/audio/voice/supplied/01.mp3",
+   "start": 0.2,
+   "file_dur": 2.847,
+   "speech_start": 0.2,
+   "speech_end": 2.893,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Apa",
+     "start": 0.2,
+     "end": 0.463
+    },
+    {
+     "text": "Jadi",
+     "start": 0.463,
+     "end": 0.791
+    },
+    {
+     "text": "Kalau",
+     "start": 0.791,
+     "end": 1.185
+    },
+    {
+     "text": "Komputer",
+     "start": 1.185,
+     "end": 1.776
+    },
+    {
+     "text": "Tak",
+     "start": 1.776,
+     "end": 2.039
+    },
+    {
+     "text": "Faham",
+     "start": 2.039,
+     "end": 2.433
+    },
+    {
+     "text": "Huruf?",
+     "start": 2.433,
+     "end": 2.893
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "speaker": "YUSUF",
+   "scene": "taip",
+   "text": "Bayangkan korang taip \"hai\"... tapi skrin keluar kotak-kotak pelik.",
+   "file": "assets/audio/voice/supplied/02.mp3",
+   "start": 3.293,
+   "file_dur": 4.127,
+   "speech_start": 3.293,
+   "speech_end": 7.2,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Bayangkan",
+     "start": 3.293,
+     "end": 3.82
+    },
+    {
+     "text": "korang",
+     "start": 3.82,
+     "end": 4.189
+    },
+    {
+     "text": "taip",
+     "start": 4.189,
+     "end": 4.452
+    },
+    {
+     "text": "\"hai\"...",
+     "start": 4.452,
+     "end": 4.926
+    },
+    {
+     "text": "tapi",
+     "start": 5.291,
+     "end": 5.549
+    },
+    {
+     "text": "skrin",
+     "start": 5.549,
+     "end": 5.858
+    },
+    {
+     "text": "keluar",
+     "start": 5.858,
+     "end": 6.22
+    },
+    {
+     "text": "kotak-kotak",
+     "start": 6.22,
+     "end": 6.838
+    },
+    {
+     "text": "pelik.",
+     "start": 6.838,
+     "end": 7.2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "speaker": "YUSUF",
+   "scene": "chat",
+   "text": "Mesej family dalam group? Semua jadi simbol. Tak boleh baca langsung.",
+   "file": "assets/audio/voice/supplied/03.mp3",
+   "start": 7.55,
+   "file_dur": 4.833,
+   "speech_start": 7.55,
+   "speech_end": 12.247,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Mesej",
+     "start": 7.55,
+     "end": 7.855
+    },
+    {
+     "text": "family",
+     "start": 7.855,
+     "end": 8.211
+    },
+    {
+     "text": "dalam",
+     "start": 8.211,
+     "end": 8.516
+    },
+    {
+     "text": "group?",
+     "start": 8.516,
+     "end": 8.872
+    },
+    {
+     "text": "Semua",
+     "start": 9.261,
+     "end": 9.684
+    },
+    {
+     "text": "jadi",
+     "start": 9.684,
+     "end": 10.037
+    },
+    {
+     "text": "simbol.",
+     "start": 10.037,
+     "end": 10.601
+    },
+    {
+     "text": "Tak",
+     "start": 10.894,
+     "end": 11.111
+    },
+    {
+     "text": "boleh",
+     "start": 11.111,
+     "end": 11.435
+    },
+    {
+     "text": "baca",
+     "start": 11.435,
+     "end": 11.706
+    },
+    {
+     "text": "langsung.",
+     "start": 11.706,
+     "end": 12.247
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "speaker": "YUSUF",
+   "scene": "search",
+   "text": "Nak search apa-apa pun, kosong. Komputer tak faham apa yang korang cari.",
+   "file": "assets/audio/voice/supplied/04.mp3",
+   "start": 12.597,
+   "file_dur": 4.676,
+   "speech_start": 12.597,
+   "speech_end": 17.147,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Nak",
+     "start": 12.597,
+     "end": 12.822
+    },
+    {
+     "text": "search",
+     "start": 12.822,
+     "end": 13.215
+    },
+    {
+     "text": "apa-apa",
+     "start": 13.215,
+     "end": 13.665
+    },
+    {
+     "text": "pun,",
+     "start": 13.665,
+     "end": 13.946
+    },
+    {
+     "text": "kosong.",
+     "start": 14.263,
+     "end": 14.837
+    },
+    {
+     "text": "Komputer",
+     "start": 15.152,
+     "end": 15.59
+    },
+    {
+     "text": "tak",
+     "start": 15.59,
+     "end": 15.785
+    },
+    {
+     "text": "faham",
+     "start": 15.785,
+     "end": 16.077
+    },
+    {
+     "text": "apa",
+     "start": 16.077,
+     "end": 16.271
+    },
+    {
+     "text": "yang",
+     "start": 16.271,
+     "end": 16.514
+    },
+    {
+     "text": "korang",
+     "start": 16.514,
+     "end": 16.855
+    },
+    {
+     "text": "cari.",
+     "start": 16.855,
+     "end": 17.147
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "speaker": "YUSUF",
+   "scene": "login",
+   "text": "Nak login? Password ditolak, sebab huruf yang korang taip tu dah jadi lain.",
+   "file": "assets/audio/voice/supplied/05.mp3",
+   "start": 17.497,
+   "file_dur": 4.754,
+   "speech_start": 17.497,
+   "speech_end": 22.121,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Nak",
+     "start": 17.497,
+     "end": 17.732
+    },
+    {
+     "text": "login?",
+     "start": 17.732,
+     "end": 18.144
+    },
+    {
+     "text": "Password",
+     "start": 18.542,
+     "end": 18.977
+    },
+    {
+     "text": "ditolak,",
+     "start": 18.977,
+     "end": 19.412
+    },
+    {
+     "text": "sebab",
+     "start": 19.754,
+     "end": 20.056
+    },
+    {
+     "text": "huruf",
+     "start": 20.056,
+     "end": 20.358
+    },
+    {
+     "text": "yang",
+     "start": 20.358,
+     "end": 20.61
+    },
+    {
+     "text": "korang",
+     "start": 20.61,
+     "end": 20.963
+    },
+    {
+     "text": "taip",
+     "start": 20.963,
+     "end": 21.215
+    },
+    {
+     "text": "tu",
+     "start": 21.215,
+     "end": 21.366
+    },
+    {
+     "text": "dah",
+     "start": 21.366,
+     "end": 21.567
+    },
+    {
+     "text": "jadi",
+     "start": 21.567,
+     "end": 21.819
+    },
+    {
+     "text": "lain.",
+     "start": 21.819,
+     "end": 22.121
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "speaker": "YUSUF",
+   "scene": "airport",
+   "text": "Dekat airport, papan jadual semua jadi simbol. Orang pun tak tahu flight mana nak naik.",
+   "file": "assets/audio/voice/supplied/06.mp3",
+   "start": 22.471,
+   "file_dur": 5.956,
+   "speech_start": 22.471,
+   "speech_end": 28.275,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 22.471,
+     "end": 22.789
+    },
+    {
+     "text": "airport,",
+     "start": 22.789,
+     "end": 23.267
+    },
+    {
+     "text": "papan",
+     "start": 23.56,
+     "end": 23.957
+    },
+    {
+     "text": "jadual",
+     "start": 23.957,
+     "end": 24.42
+    },
+    {
+     "text": "semua",
+     "start": 24.42,
+     "end": 24.817
+    },
+    {
+     "text": "jadi",
+     "start": 24.817,
+     "end": 25.148
+    },
+    {
+     "text": "simbol.",
+     "start": 25.148,
+     "end": 25.677
+    },
+    {
+     "text": "Orang",
+     "start": 26.075,
+     "end": 26.397
+    },
+    {
+     "text": "pun",
+     "start": 26.397,
+     "end": 26.611
+    },
+    {
+     "text": "tak",
+     "start": 26.611,
+     "end": 26.826
+    },
+    {
+     "text": "tahu",
+     "start": 26.826,
+     "end": 27.094
+    },
+    {
+     "text": "flight",
+     "start": 27.094,
+     "end": 27.47
+    },
+    {
+     "text": "mana",
+     "start": 27.47,
+     "end": 27.738
+    },
+    {
+     "text": "nak",
+     "start": 27.738,
+     "end": 27.953
+    },
+    {
+     "text": "naik.",
+     "start": 27.953,
+     "end": 28.275
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "speaker": "YUSUF",
+   "scene": "hospital",
+   "text": "Dekat hospital, nama ubat dalam rekod pun tak boleh dibaca. Doktor terpaksa berhenti.",
+   "file": "assets/audio/voice/supplied/07.mp3",
+   "start": 28.625,
+   "file_dur": 5.486,
+   "speech_start": 28.625,
+   "speech_end": 33.925,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Dekat",
+     "start": 28.625,
+     "end": 28.947
+    },
+    {
+     "text": "hospital,",
+     "start": 28.947,
+     "end": 29.484
+    },
+    {
+     "text": "nama",
+     "start": 29.484,
+     "end": 29.925
+    },
+    {
+     "text": "ubat",
+     "start": 29.925,
+     "end": 30.194
+    },
+    {
+     "text": "dalam",
+     "start": 30.194,
+     "end": 30.516
+    },
+    {
+     "text": "rekod",
+     "start": 30.516,
+     "end": 30.973
+    },
+    {
+     "text": "pun",
+     "start": 30.973,
+     "end": 31.188
+    },
+    {
+     "text": "tak",
+     "start": 31.188,
+     "end": 31.403
+    },
+    {
+     "text": "boleh",
+     "start": 31.403,
+     "end": 31.725
+    },
+    {
+     "text": "dibaca.",
+     "start": 31.725,
+     "end": 32.53
+    },
+    {
+     "text": "Doktor",
+     "start": 32.53,
+     "end": 32.905
+    },
+    {
+     "text": "terpaksa",
+     "start": 32.905,
+     "end": 33.389
+    },
+    {
+     "text": "berhenti.",
+     "start": 33.389,
+     "end": 33.925
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "speaker": "YUSUF",
+   "scene": "soalan",
+   "text": "Tapi tunggu... macam mana sebenarnya komputer baca huruf selama ni?",
+   "file": "assets/audio/voice/supplied/08.mp3",
+   "start": 34.375,
+   "file_dur": 4.127,
+   "speech_start": 34.375,
+   "speech_end": 38.372,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 34.375,
+     "end": 34.682
+    },
+    {
+     "text": "tunggu...",
+     "start": 34.682,
+     "end": 35.297
+    },
+    {
+     "text": "macam",
+     "start": 35.603,
+     "end": 35.917
+    },
+    {
+     "text": "mana",
+     "start": 35.917,
+     "end": 36.178
+    },
+    {
+     "text": "sebenarnya",
+     "start": 36.178,
+     "end": 36.753
+    },
+    {
+     "text": "komputer",
+     "start": 36.753,
+     "end": 37.223
+    },
+    {
+     "text": "baca",
+     "start": 37.223,
+     "end": 37.484
+    },
+    {
+     "text": "huruf",
+     "start": 37.484,
+     "end": 37.798
+    },
+    {
+     "text": "selama",
+     "start": 37.798,
+     "end": 38.163
+    },
+    {
+     "text": "ni?",
+     "start": 38.163,
+     "end": 38.372
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "speaker": "YUSUF",
+   "scene": "bit",
+   "text": "Rahsianya, komputer memang tak pernah faham huruf. Dia cuma kenal nombor, kosong dan satu.",
+   "file": "assets/audio/voice/supplied/09.mp3",
+   "start": 38.822,
+   "file_dur": 6.922,
+   "speech_start": 38.822,
+   "speech_end": 45.576,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Rahsianya,",
+     "start": 38.822,
+     "end": 39.488
+    },
+    {
+     "text": "komputer",
+     "start": 39.488,
+     "end": 40.382
+    },
+    {
+     "text": "memang",
+     "start": 40.382,
+     "end": 40.806
+    },
+    {
+     "text": "tak",
+     "start": 40.806,
+     "end": 41.048
+    },
+    {
+     "text": "pernah",
+     "start": 41.048,
+     "end": 41.472
+    },
+    {
+     "text": "faham",
+     "start": 41.472,
+     "end": 41.835
+    },
+    {
+     "text": "huruf.",
+     "start": 41.835,
+     "end": 42.67
+    },
+    {
+     "text": "Dia",
+     "start": 42.67,
+     "end": 42.912
+    },
+    {
+     "text": "cuma",
+     "start": 42.912,
+     "end": 43.215
+    },
+    {
+     "text": "kenal",
+     "start": 43.215,
+     "end": 43.578
+    },
+    {
+     "text": "nombor,",
+     "start": 43.578,
+     "end": 44.426
+    },
+    {
+     "text": "kosong",
+     "start": 44.426,
+     "end": 44.97
+    },
+    {
+     "text": "dan",
+     "start": 44.97,
+     "end": 45.212
+    },
+    {
+     "text": "satu.",
+     "start": 45.212,
+     "end": 45.576
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "speaker": "YUSUF",
+   "scene": "kamus",
+   "text": "Setiap huruf ada nombor sendiri dalam satu kamus. Huruf A tu sebenarnya nombor enam puluh lima. Jadi kalau kamus tu hilang, nombor tinggal nombor.",
+   "file": "assets/audio/voice/supplied/10.mp3",
+   "start": 45.926,
+   "file_dur": 10.266,
+   "speech_start": 45.926,
+   "speech_end": 56.023,
+   "segments_matched": false,
+   "words": [
+    {
+     "text": "Setiap",
+     "start": 45.926,
+     "end": 46.352
+    },
+    {
+     "text": "huruf",
+     "start": 46.352,
+     "end": 46.717
+    },
+    {
+     "text": "ada",
+     "start": 46.717,
+     "end": 46.961
+    },
+    {
+     "text": "nombor",
+     "start": 46.961,
+     "end": 47.387
+    },
+    {
+     "text": "sendiri",
+     "start": 47.387,
+     "end": 47.874
+    },
+    {
+     "text": "dalam",
+     "start": 47.874,
+     "end": 48.239
+    },
+    {
+     "text": "satu",
+     "start": 48.239,
+     "end": 48.544
+    },
+    {
+     "text": "kamus.",
+     "start": 48.544,
+     "end": 49.376
+    },
+    {
+     "text": "Huruf",
+     "start": 49.376,
+     "end": 49.893
+    },
+    {
+     "text": "A",
+     "start": 49.893,
+     "end": 50.014
+    },
+    {
+     "text": "tu",
+     "start": 50.014,
+     "end": 50.197
+    },
+    {
+     "text": "sebenarnya",
+     "start": 50.197,
+     "end": 50.867
+    },
+    {
+     "text": "nombor",
+     "start": 50.867,
+     "end": 51.293
+    },
+    {
+     "text": "enam",
+     "start": 51.293,
+     "end": 51.597
+    },
+    {
+     "text": "puluh",
+     "start": 51.597,
+     "end": 51.962
+    },
+    {
+     "text": "lima.",
+     "start": 51.962,
+     "end": 52.652
+    },
+    {
+     "text": "Jadi",
+     "start": 52.652,
+     "end": 52.956
+    },
+    {
+     "text": "kalau",
+     "start": 52.956,
+     "end": 53.321
+    },
+    {
+     "text": "kamus",
+     "start": 53.321,
+     "end": 53.686
+    },
+    {
+     "text": "tu",
+     "start": 53.686,
+     "end": 53.869
+    },
+    {
+     "text": "hilang,",
+     "start": 53.869,
+     "end": 54.356
+    },
+    {
+     "text": "nombor",
+     "start": 54.356,
+     "end": 55.049
+    },
+    {
+     "text": "tinggal",
+     "start": 55.049,
+     "end": 55.536
+    },
+    {
+     "text": "nombor.",
+     "start": 55.536,
+     "end": 56.023
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "speaker": "YUSUF",
+   "scene": "samar",
+   "text": "Maksudnya, setiap mesej yang korang taip tu... sebenarnya nombor yang menyamar jadi huruf.",
+   "file": "assets/audio/voice/supplied/11.mp3",
+   "start": 56.373,
+   "file_dur": 5.878,
+   "speech_start": 56.373,
+   "speech_end": 62.124,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Maksudnya,",
+     "start": 56.373,
+     "end": 57.186
+    },
+    {
+     "text": "setiap",
+     "start": 57.309,
+     "end": 57.668
+    },
+    {
+     "text": "mesej",
+     "start": 57.668,
+     "end": 57.975
+    },
+    {
+     "text": "yang",
+     "start": 57.975,
+     "end": 58.232
+    },
+    {
+     "text": "korang",
+     "start": 58.232,
+     "end": 58.59
+    },
+    {
+     "text": "taip",
+     "start": 58.59,
+     "end": 58.846
+    },
+    {
+     "text": "tu...",
+     "start": 58.846,
+     "end": 59.154
+    },
+    {
+     "text": "sebenarnya",
+     "start": 59.458,
+     "end": 60.124
+    },
+    {
+     "text": "nombor",
+     "start": 60.124,
+     "end": 60.548
+    },
+    {
+     "text": "yang",
+     "start": 60.548,
+     "end": 60.851
+    },
+    {
+     "text": "menyamar",
+     "start": 60.851,
+     "end": 61.397
+    },
+    {
+     "text": "jadi",
+     "start": 61.397,
+     "end": 61.7
+    },
+    {
+     "text": "huruf.",
+     "start": 61.7,
+     "end": 62.124
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "speaker": "YUSUF",
+   "scene": "akhir",
+   "text": "Kalau esok semua skrin jadi simbol pelik, mesej siapa korang paling nak baca dulu? Komen bawah!",
+   "file": "assets/audio/voice/supplied/12.mp3",
+   "start": 62.399,
+   "file_dur": 5.878,
+   "speech_start": 62.524,
+   "speech_end": 68.276,
+   "segments_matched": true,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 62.524,
+     "end": 62.856
+    },
+    {
+     "text": "esok",
+     "start": 62.856,
+     "end": 63.132
+    },
+    {
+     "text": "semua",
+     "start": 63.132,
+     "end": 63.464
+    },
+    {
+     "text": "skrin",
+     "start": 63.464,
+     "end": 63.797
+    },
+    {
+     "text": "jadi",
+     "start": 63.797,
+     "end": 64.073
+    },
+    {
+     "text": "simbol",
+     "start": 64.073,
+     "end": 64.461
+    },
+    {
+     "text": "pelik,",
+     "start": 64.461,
+     "end": 64.848
+    },
+    {
+     "text": "mesej",
+     "start": 65.235,
+     "end": 65.52
+    },
+    {
+     "text": "siapa",
+     "start": 65.52,
+     "end": 65.805
+    },
+    {
+     "text": "korang",
+     "start": 65.805,
+     "end": 66.138
+    },
+    {
+     "text": "paling",
+     "start": 66.138,
+     "end": 66.471
+    },
+    {
+     "text": "nak",
+     "start": 66.471,
+     "end": 66.661
+    },
+    {
+     "text": "baca",
+     "start": 66.661,
+     "end": 66.898
+    },
+    {
+     "text": "dulu?",
+     "start": 66.898,
+     "end": 67.184
+    },
+    {
+     "text": "Komen",
+     "start": 67.552,
+     "end": 67.886
+    },
+    {
+     "text": "bawah!",
+     "start": 67.886,
+     "end": 68.276
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "tajuk",
+   "start": 0.0,
+   "lines": [
+    1
+   ],
+   "duration": 3.09
+  },
+  {
+   "id": "taip",
+   "start": 3.09,
+   "lines": [
+    2
+   ],
+   "duration": 4.29
+  },
+  {
+   "id": "chat",
+   "start": 7.38,
+   "lines": [
+    3
+   ],
+   "duration": 5.04
+  },
+  {
+   "id": "search",
+   "start": 12.42,
+   "lines": [
+    4
+   ],
+   "duration": 4.9
+  },
+  {
+   "id": "login",
+   "start": 17.32,
+   "lines": [
+    5
+   ],
+   "duration": 4.98
+  },
+  {
+   "id": "airport",
+   "start": 22.3,
+   "lines": [
+    6
+   ],
+   "duration": 6.15
+  },
+  {
+   "id": "hospital",
+   "start": 28.45,
+   "lines": [
+    7
+   ],
+   "duration": 5.7
+  },
+  {
+   "id": "soalan",
+   "start": 34.15,
+   "lines": [
+    8
+   ],
+   "duration": 4.45
+  },
+  {
+   "id": "bit",
+   "start": 38.6,
+   "lines": [
+    9
+   ],
+   "duration": 7.15
+  },
+  {
+   "id": "kamus",
+   "start": 45.75,
+   "lines": [
+    10
+   ],
+   "duration": 10.45
+  },
+  {
+   "id": "samar",
+   "start": 56.2,
+   "lines": [
+    11
+   ],
+   "duration": 6.06
+  },
+  {
+   "id": "akhir",
+   "start": 62.26,
+   "lines": [
+    12
+   ],
+   "duration": 7.52
+  }
+ ]
+}

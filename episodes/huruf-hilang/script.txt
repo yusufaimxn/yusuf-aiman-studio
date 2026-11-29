@@ -1,0 +1,25 @@
+// Siri "Apa Jadi Kalau…?" #11 (huruf). Satu baris = satu MP3 (01.mp3 ... 12.mp3), ikut Doc versi user. Yusuf sahaja. Pacing steady: satu baris = satu scene.
+# scene tajuk | Meja malam, laptop menyala, kad tajuk
+YUSUF (ingin tahu): Apa Jadi Kalau Komputer Tak Faham Huruf?
+# scene taip | Laptop close-up, "hai" ditaip jadi kotak
+YUSUF (hairan): Bayangkan korang taip "hai"... tapi skrin keluar kotak-kotak pelik.
+# scene chat | Phone atas meja sama, bubble chat jadi simbol
+YUSUF (terkejut): Mesej family dalam group? Semua jadi simbol. Tak boleh baca langsung.
+# scene search | Laptop: carian kosong
+YUSUF (kecewa): Nak search apa-apa pun, kosong. Komputer tak faham apa yang korang cari.
+# scene login | Laptop: login, password ditolak
+YUSUF (geram): Nak login? Password ditolak, sebab huruf yang korang taip tu dah jadi lain.
+# scene airport | Dewan airport, papan jadual jadi simbol
+YUSUF (kelam-kabut): Dekat airport, papan jadual semua jadi simbol. Orang pun tak tahu flight mana nak naik.
+# scene hospital | Wad, rekod ubat jadi simbol, doktor berhenti
+YUSUF (cemas): Dekat hospital, nama ubat dalam rekod pun tak boleh dibaca. Doktor terpaksa berhenti.
+# scene soalan | Zoom masuk ke skrin laptop, tanda soal
+YUSUF (misteri): Tapi tunggu... macam mana sebenarnya komputer baca huruf selama ni?
+# scene bit | Dunia dalam cip, aliran 0 dan 1
+YUSUF (dedah): Rahsianya, komputer memang tak pernah faham huruf. Dia cuma kenal nombor, kosong dan satu.
+# scene kamus | Kekunci A = 65 = 01000001, rak kamus
+YUSUF (jelas): Setiap huruf ada nombor sendiri dalam satu kamus. Huruf A tu sebenarnya nombor enam puluh lima. Jadi kalau kamus tu hilang, nombor tinggal nombor.
+# scene samar | Nombor terbang jadi huruf, tarik keluar ke laptop
+YUSUF (kagum): Maksudnya, setiap mesej yang korang taip tu... sebenarnya nombor yang menyamar jadi huruf.
+# scene akhir | Meja, tulisan pulih, Yusuf CTA
+YUSUF (ceria): Kalau esok semua skrin jadi simbol pelik, mesej siapa korang paling nak baca dulu? Komen bawah!
